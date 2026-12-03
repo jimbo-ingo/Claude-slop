@@ -1,10 +1,10 @@
 {
- "fetched_at_utc": "2026-12-03T01:49:18Z",
+ "fetched_at_utc": "2026-12-03T01:52:21Z",
  "window_hours": 48,
  "summary": {
   "sources": 55,
-  "ok": 42,
-  "items": 83
+  "ok": 43,
+  "items": 84
  },
  "sources": [
   {
@@ -17,7 +17,7 @@
    "status": "ok",
    "note": "feed ok (1 entries)",
    "fallback": "",
-   "seconds": 0.8,
+   "seconds": 0.7,
    "items": []
   },
   {
@@ -30,7 +30,7 @@
    "status": "ok",
    "note": "feed ok (1 entries)",
    "fallback": "",
-   "seconds": 1.2,
+   "seconds": 0.7,
    "items": []
   },
   {
@@ -43,7 +43,7 @@
    "status": "ok",
    "note": "page ok (21 links, 0 new)",
    "fallback": "",
-   "seconds": 0.3,
+   "seconds": 0.5,
    "items": []
   },
   {
@@ -56,7 +56,7 @@
    "status": "ok",
    "note": "page ok (10 links, 0 new)",
    "fallback": "",
-   "seconds": 0.7,
+   "seconds": 0.6,
    "items": []
   },
   {
@@ -84,7 +84,7 @@
    "status": "ok",
    "note": "page ok (10 links, 0 new)",
    "fallback": "",
-   "seconds": 0.5,
+   "seconds": 0.6,
    "items": []
   },
   {
@@ -97,7 +97,7 @@
    "status": "error",
    "note": "ConnectionError: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')) | ConnectionError: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))",
    "fallback": "search",
-   "seconds": 1.0,
+   "seconds": 1.3,
    "items": []
   },
   {
@@ -111,7 +111,7 @@
    "status": "ok",
    "note": "feed ok (50 entries)",
    "fallback": "",
-   "seconds": 7.9,
+   "seconds": 8.5,
    "items": []
   },
   {
@@ -124,7 +124,7 @@
    "status": "ok",
    "note": "feed ok (20 entries)",
    "fallback": "",
-   "seconds": 0.1,
+   "seconds": 0.2,
    "items": [
     {
      "title": "Federal Reserve Board finalizes rule that will allow U.S. banks and credit unions to use intermediaries to transfer funds through the FedNow® Service, the Federal Reserve’s instant payments infrastruc…",
@@ -172,7 +172,7 @@
    "status": "ok",
    "note": "feed ok (654 entries); matched 'Exchanges' by Goldman Sachs",
    "fallback": "",
-   "seconds": 1.3,
+   "seconds": 1.1,
    "items": [
     {
      "title": "How AI Is Reshaping the Workplace at Goldman Sachs",
@@ -191,9 +191,9 @@
    "access": "free",
    "home": "",
    "status": "error",
-   "note": "HTTPError: 404 Client Error: Not Found for url: https://am.jpmorgan.com/us/en/asset-management/adv/404/ | ValueError: podcast 'Eye on the Market' by 'J.P. Morgan' not found on Apple Podcasts",
+   "note": "HTTPError: 404 Client Error: Not Found for url: https://am.jpmorgan.com/us/en/asset-management/adv/404/ | ValueError: podcast 'Eye on the Market' by 'Morgan' not found on Apple Podcasts",
    "fallback": "",
-   "seconds": 1.6,
+   "seconds": 1.1,
    "items": []
   },
   {
@@ -207,7 +207,7 @@
    "status": "ok",
    "note": "page ok (15 links, 0 new)",
    "fallback": "",
-   "seconds": 0.5,
+   "seconds": 0.3,
    "items": []
   },
   {
@@ -220,7 +220,7 @@
    "status": "ok",
    "note": "feed ok (1767 entries); matched 'Thoughts on the Market' by Morgan Stanley",
    "fallback": "",
-   "seconds": 6.7,
+   "seconds": 9.6,
    "items": [
     {
      "title": "U.S.-China Tech Tensions Move Into New Territory",
@@ -248,7 +248,7 @@
    "status": "ok",
    "note": "page ok (4 links, 0 new)",
    "fallback": "",
-   "seconds": 0.6,
+   "seconds": 0.4,
    "items": []
   },
   {
@@ -261,7 +261,7 @@
    "status": "ok",
    "note": "page ok (5 links, 0 new)",
    "fallback": "",
-   "seconds": 2.0,
+   "seconds": 0.9,
    "items": []
   },
   {
@@ -275,7 +275,7 @@
    "status": "ok",
    "note": "feed ok (300 entries); matched 'The Brookings Current' by The Brookings Institution",
    "fallback": "",
-   "seconds": 4.5,
+   "seconds": 3.2,
    "items": []
   },
   {
@@ -288,7 +288,7 @@
    "status": "ok",
    "note": "page ok (14 links, 0 new)",
    "fallback": "",
-   "seconds": 1.5,
+   "seconds": 0.7,
    "items": []
   },
   {
@@ -316,7 +316,7 @@
    "status": "ok",
    "note": "feed ok (1317 entries); matched 'Odd Lots' by Bloomberg",
    "fallback": "",
-   "seconds": 7.3,
+   "seconds": 2.3,
    "items": []
   },
   {
@@ -325,12 +325,19 @@
     "us"
    ],
    "access": "free",
-   "home": "https://kyla.substack.com/feed",
-   "status": "error",
-   "note": "HTTPError: 403 Client Error: Forbidden for url: https://kyla.substack.com/feed",
+   "home": "",
+   "status": "ok",
+   "note": "feed ok (7 entries); matched 'Best of Luck with Kyla Scanlon' by Vox Media Podcast Network",
    "fallback": "search",
-   "seconds": 6.4,
-   "items": []
+   "seconds": 7.4,
+   "items": [
+    {
+     "title": "You have more time than you think (ft. Ben Cahn & Emil DeRosa)",
+     "url": "",
+     "published": "2026-12-01T09:00:00+00:00",
+     "summary": "Ben Cahn and Emil DeRosa both quit stable jobs to follow their passions. In this episode: an honest conversation about what that cost them, and how they got through their lowest lows. Ben and Emil co-host the very funny comedy news podcast, The Ben and Emil Show. Ben is a Wall Street trader, and Emil is a writer and co…"
+    }
+   ]
   },
   {
    "name": "Derek Thompson",
@@ -344,7 +351,7 @@
    "status": "ok",
    "note": "feed ok (20 entries)",
    "fallback": "",
-   "seconds": 1.4,
+   "seconds": 1.2,
    "items": []
   },
   {
@@ -358,7 +365,7 @@
    "status": "ok",
    "note": "feed ok (423 entries); matched 'Plain English with Derek Thompson' by The Ringer",
    "fallback": "",
-   "seconds": 2.9,
+   "seconds": 0.9,
    "items": [
     {
      "title": "Why Gen Z Hates the Economy",
@@ -379,7 +386,7 @@
    "status": "error",
    "note": "HTTPError: 403 Client Error: Forbidden for url: https://data.sec.gov/submissions/CIK0001536411.json | HTTPError: 403 Client Error: Forbidden for url: https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001536411&type=13F-",
    "fallback": "search",
-   "seconds": 13.2,
+   "seconds": 12.5,
    "items": []
   },
   {
@@ -392,7 +399,7 @@
    "status": "ok",
    "note": "feed ok (10 entries)",
    "fallback": "",
-   "seconds": 0.5,
+   "seconds": 0.2,
    "items": [
     {
      "title": "AWS re:Invent, Structural Security, Containing Agents",
@@ -418,7 +425,7 @@
    "status": "error",
    "note": "HTTPError: 404 Client Error: Not Found for url: https://a16z.com/feed/ | ValueError: no article links found on page (may need JavaScript)",
    "fallback": "search",
-   "seconds": 0.8,
+   "seconds": 0.6,
    "items": []
   },
   {
@@ -431,7 +438,7 @@
    "status": "ok",
    "note": "feed ok (1000 entries); matched 'The a16z Show' by Andreessen Horowitz",
    "fallback": "",
-   "seconds": 4.7,
+   "seconds": 8.4,
    "items": [
     {
      "title": "Is AI Breaking Cryptography? What the Latest Results Actually Mean | a16z Frontier",
@@ -458,7 +465,7 @@
    "status": "ok",
    "note": "feed ok (20 entries)",
    "fallback": "",
-   "seconds": 1.6,
+   "seconds": 1.7,
    "items": [
     {
      "title": "The Indonesians Paid $1 to Open Claude Accounts for Chinese Strangers",
@@ -612,7 +619,7 @@
    "status": "error",
    "note": "HTTPError: 403 Client Error: Forbidden for url: https://www.iea.org/rss/news.xml | HTTPError: 404 Client Error: Not Found for url: https://www.iea.org/api/rss/news",
    "fallback": "search",
-   "seconds": 7.2,
+   "seconds": 6.9,
    "items": []
   },
   {
@@ -625,7 +632,7 @@
    "status": "ok",
    "note": "feed ok (14 entries)",
    "fallback": "",
-   "seconds": 0.4,
+   "seconds": 0.2,
    "items": [
     {
      "title": "Nevada relies on neighboring states for its transport fuels",
@@ -651,7 +658,7 @@
    "status": "error",
    "note": "HTTPError: 403 Client Error: Forbidden for url: https://www.aemo.com.au/rss | HTTPError: 403 Client Error: Forbidden for url: https://www.aemo.com.au/newsroom/media-release",
    "fallback": "search",
-   "seconds": 13.2,
+   "seconds": 12.7,
    "items": []
   },
   {
@@ -677,7 +684,7 @@
    "status": "error",
    "note": "ReadTimeout: HTTPSConnectionPool(host='www.industry.gov.au', port=443): Read timed out. (read timeout=40)",
    "fallback": "search",
-   "seconds": 41.1,
+   "seconds": 40.5,
    "items": []
   },
   {
@@ -690,7 +697,7 @@
    "status": "ok",
    "note": "feed ok (20 entries)",
    "fallback": "",
-   "seconds": 0.1,
+   "seconds": 0.5,
    "items": [
     {
      "title": "CDC director says agency will release plan to regain U.S. measles elimination status",
@@ -776,7 +783,7 @@
    "status": "ok",
    "note": "feed ok (24 entries)",
    "fallback": "",
-   "seconds": 0.3,
+   "seconds": 0.1,
    "items": [
     {
      "title": "How Luke Miels is driving dealmaking at GSK",
@@ -862,7 +869,7 @@
    "status": "ok",
    "note": "feed ok (100 entries)",
    "fallback": "search",
-   "seconds": 5.4,
+   "seconds": 8.6,
    "items": [
     {
      "title": "AC and DC Electrochemistry, Revised",
@@ -882,7 +889,7 @@
    "status": "error",
    "note": "HTTPError: 403 Client Error: Forbidden for url: http://www.bom.gov.au/rss/ | HTTPError: 403 Client Error: Forbidden for url: https://beta.bom.gov.au/news-and-media",
    "fallback": "search",
-   "seconds": 14.2,
+   "seconds": 13.4,
    "items": []
   },
   {
@@ -895,7 +902,7 @@
    "status": "error",
    "note": "ValueError: feed has no entries | ValueError: no article links found on page (may need JavaScript)",
    "fallback": "search",
-   "seconds": 0.3,
+   "seconds": 0.2,
    "items": []
   },
   {
@@ -908,7 +915,7 @@
    "status": "ok",
    "note": "feed ok (12 entries)",
    "fallback": "",
-   "seconds": 0.4,
+   "seconds": 0.1,
    "items": [
     {
      "title": "Michigan has ignored faulty septic systems for decades. The bill is coming due",
@@ -940,7 +947,7 @@
    "status": "ok",
    "note": "feed ok (20 entries)",
    "fallback": "",
-   "seconds": 0.3,
+   "seconds": 0.2,
    "items": []
   },
   {
@@ -953,7 +960,7 @@
    "status": "ok",
    "note": "feed ok (20 entries)",
    "fallback": "",
-   "seconds": 0.8,
+   "seconds": 0.6,
    "items": []
   },
   {
@@ -966,7 +973,7 @@
    "status": "ok",
    "note": "found feed https://epoch.ai/atom.xml; feed ok (50 entries)",
    "fallback": "",
-   "seconds": 0.6,
+   "seconds": 0.4,
    "items": []
   },
   {
@@ -979,7 +986,7 @@
    "status": "ok",
    "note": "feed ok (20 entries)",
    "fallback": "",
-   "seconds": 0.2,
+   "seconds": 0.1,
    "items": [
     {
      "title": "🗞️ The Substack bears are wrong",
@@ -1000,7 +1007,7 @@
    "status": "ok",
    "note": "feed ok (100 entries)",
    "fallback": "",
-   "seconds": 0.8,
+   "seconds": 1.4,
    "items": [
     {
      "title": "Australia’s intelligence watchdogs are understaffed, just as their remit grows",
@@ -1170,7 +1177,7 @@
    "status": "ok",
    "note": "feed ok (10 entries)",
    "fallback": "",
-   "seconds": 0.6,
+   "seconds": 0.4,
    "items": [
     {
      "title": "Huang vows to ‘keep national security in mind’ after Washington grilling",
@@ -1245,7 +1252,7 @@
    "status": "error",
    "note": "HTTPError: 403 Client Error: Forbidden for url: https://www.cnbc.com/id/20910258/device/rss/rss.html | HTTPError: 403 Client Error: Forbidden for url: https://www.cnbc.com/id/10000664/device/rss/rss.html",
    "fallback": "search",
-   "seconds": 12.2,
+   "seconds": 12.3,
    "items": []
   },
   {
