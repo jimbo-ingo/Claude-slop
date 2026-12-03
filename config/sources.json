@@ -124,7 +124,7 @@
     },
     {
      "podcast": "Eye on the Market",
-     "by": "J.P. Morgan"
+     "by": "Morgan"
     }
    ]
   },
@@ -217,9 +217,20 @@
    "sections": [
     "us"
    ],
-   "feed": "https://kyla.substack.com/feed",
    "access": "free",
-   "fallback": "search"
+   "fallback": "search",
+   "try": [
+    {
+     "feed": "https://kyla.substack.com/feed"
+    },
+    {
+     "feed": "https://www.kylascanlon.com/feed"
+    },
+    {
+     "podcast": "Kyla Scanlon",
+     "by": "Kyla"
+    }
+   ]
   },
   {
    "name": "Derek Thompson",
