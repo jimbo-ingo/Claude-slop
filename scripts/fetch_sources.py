@@ -141,6 +141,25 @@ def from_page(url, seen):
     return new[:MAX_ITEMS], f"page ok ({len(links)} links, {len(new)} new)"
 
 
+def from_gnews(query):
+    """Google News search RSS for the last two days: reaches sites that block direct reading."""
+    url = "https://news.google.com/rss/search"
+    r = requests.get(url, params={"q": f"{query} when:2d", "hl": "en-AU", "gl": "AU", "ceid": "AU:en"},
+                     headers=UA, timeout=30)
+    r.raise_for_status()
+    feed = feedparser.parse(r.content)
+    items = []
+    for e in feed.entries[:MAX_ITEMS]:
+        when = entry_time(e)
+        src = (e.get("source") or {}).get("title", "")
+        title = text(e.get("title", ""), 220)
+        if src and title.endswith(" - " + src):
+            title = title[: -len(src) - 3]
+        items.append({"title": title, "url": e.get("link", ""), "published": when.isoformat() if when else None,
+                      "summary": "", "publisher": src, "via": "google-news"})
+    return items, f"google news ok ({len(feed.entries)} results)"
+
+
 def attempt(a, seen):
     if "feed" in a:
         return from_feed(a["feed"], SEC_UA if a.get("sec") else UA)
@@ -150,6 +169,8 @@ def attempt(a, seen):
         return from_sec(a["sec_cik"])
     if "page" in a:
         return from_page(a["page"], seen)
+    if "gnews" in a:
+        return from_gnews(a["gnews"])
     raise ValueError("no feed, page, podcast or sec_cik given")
 
 
@@ -170,7 +191,7 @@ def sweep(src, seen):
             items, note, status = [], " | ".join(errors), "error"
     return {"name": src["name"], "sections": src.get("sections", []), "access": src.get("access", "free"),
             "home": src.get("page") or src.get("feed") or "", "status": status, "note": note,
-            "fallback": src.get("fallback", ""),
+            "fallback": src.get("fallback", ""), "tier": src.get("tier", "news"),
             "seconds": round(time.time() - started, 1), "items": items}
 
 

@@ -1,5 +1,5 @@
 {
- "_help": "Each source: name, sections, and one of: feed (RSS/Atom URL), page (web page: the sweep looks for an RSS link on it, else lists new article links), podcast (Apple Podcasts search term), sec_cik (SEC filer). access says how to open it: free, NYT, Apple News+, PressReader, Gmail, paywalled. A source may instead list several attempts under try (first that works wins), set gmail:true (read from Gmail only), or set fallback:search (the brief should search the site if the sweep can't reach it).",
+ "_help": "Each source: name, sections, and one of: feed (RSS/Atom URL), page (web page: the sweep looks for an RSS link on it, else lists new article links), podcast (Apple Podcasts search term), sec_cik (SEC filer). access says how to open it: free, NYT, Apple News+, PressReader, Gmail, paywalled. A source may instead list several attempts under try (first that works wins), set gmail:true (read from Gmail only), or set fallback:search (the brief should search the site if the sweep can't reach it). tier: primary (official source), news (established newsroom), research (bank, think tank or institute research), commentary (named analysts' newsletters and podcasts). gnews: a Google News search (e.g. site:wsj.com) for sites that block direct reading or have no working feed.",
  "sources": [
   {
    "name": "RBA media releases",
@@ -7,7 +7,8 @@
     "au"
    ],
    "feed": "https://www.rba.gov.au/rss/rss-cb-media-releases.xml",
-   "access": "free"
+   "access": "free",
+   "tier": "primary"
   },
   {
    "name": "RBA speeches",
@@ -15,7 +16,8 @@
     "au"
    ],
    "feed": "https://www.rba.gov.au/rss/rss-cb-speeches.xml",
-   "access": "free"
+   "access": "free",
+   "tier": "primary"
   },
   {
    "name": "ABS media releases",
@@ -23,7 +25,8 @@
     "au"
    ],
    "page": "https://www.abs.gov.au/media-centre/media-releases",
-   "access": "free"
+   "access": "free",
+   "tier": "primary"
   },
   {
    "name": "Australian Treasury",
@@ -31,7 +34,8 @@
     "au"
    ],
    "page": "https://treasury.gov.au/media-release",
-   "access": "free"
+   "access": "free",
+   "tier": "primary"
   },
   {
    "name": "Westpac IQ",
@@ -40,7 +44,8 @@
     "commodities"
    ],
    "page": "https://www.westpaciq.com.au/economics",
-   "access": "free"
+   "access": "free",
+   "tier": "research"
   },
   {
    "name": "CommBank economic insights",
@@ -49,7 +54,8 @@
     "commodities"
    ],
    "page": "https://www.commbank.com.au/articles/newsroom.html",
-   "access": "free"
+   "access": "free",
+   "tier": "research"
   },
   {
    "name": "e61 Institute",
@@ -62,10 +68,10 @@
      "feed": "https://e61.in/feed/"
     },
     {
-     "page": "https://e61.in/research/"
+     "gnews": "site:e61.in"
     }
    ],
-   "fallback": "search"
+   "tier": "research"
   },
   {
    "name": "Grattan Institute",
@@ -74,7 +80,8 @@
     "health"
    ],
    "feed": "https://grattan.edu.au/feed/",
-   "access": "free"
+   "access": "free",
+   "tier": "research"
   },
   {
    "name": "Federal Reserve press releases",
@@ -82,7 +89,8 @@
     "us"
    ],
    "feed": "https://www.federalreserve.gov/feeds/press_all.xml",
-   "access": "free"
+   "access": "free",
+   "tier": "primary"
   },
   {
    "name": "Federal Reserve speeches",
@@ -90,7 +98,8 @@
     "us"
    ],
    "feed": "https://www.federalreserve.gov/feeds/speeches.xml",
-   "access": "free"
+   "access": "free",
+   "tier": "primary"
   },
   {
    "name": "Goldman Sachs insights",
@@ -99,7 +108,8 @@
     "signals"
    ],
    "page": "https://www.goldmansachs.com/insights",
-   "access": "free"
+   "access": "free",
+   "tier": "research"
   },
   {
    "name": "Goldman Sachs Exchanges",
@@ -109,7 +119,8 @@
    ],
    "podcast": "Goldman Sachs Exchanges",
    "access": "free",
-   "by": "Goldman"
+   "by": "Goldman",
+   "tier": "research"
   },
   {
    "name": "JPMorgan Eye on the Market",
@@ -120,14 +131,14 @@
    "access": "free",
    "try": [
     {
-     "page": "https://am.jpmorgan.com/us/en/asset-management/adv/insights/market-insights/eye-on-the-market/"
-    },
-    {
      "podcast": "Eye on the Market",
      "by": "Morgan"
+    },
+    {
+     "gnews": "\"Eye on the Market\" Cembalest"
     }
    ],
-   "fallback": "search"
+   "tier": "research"
   },
   {
    "name": "Morgan Stanley Ideas",
@@ -136,7 +147,8 @@
     "signals"
    ],
    "page": "https://www.morganstanley.com/ideas",
-   "access": "free"
+   "access": "free",
+   "tier": "research"
   },
   {
    "name": "Morgan Stanley Thoughts on the Market",
@@ -145,7 +157,8 @@
    ],
    "podcast": "Thoughts on the Market",
    "access": "free",
-   "by": "Morgan Stanley"
+   "by": "Morgan Stanley",
+   "tier": "research"
   },
   {
    "name": "KKR Insights",
@@ -155,7 +168,8 @@
     "signals"
    ],
    "page": "https://www.kkr.com/insights",
-   "access": "free"
+   "access": "free",
+   "tier": "research"
   },
   {
    "name": "HSBC Global Research insights",
@@ -163,7 +177,8 @@
     "china"
    ],
    "page": "https://www.gbm.hsbc.com/en-gb/insights",
-   "access": "free"
+   "access": "free",
+   "tier": "research"
   },
   {
    "name": "Brookings",
@@ -177,13 +192,10 @@
      "feed": "https://www.brookings.edu/feed/"
     },
     {
-     "page": "https://www.brookings.edu/research-commentary/"
-    },
-    {
-     "podcast": "Brookings",
-     "by": "Brookings"
+     "gnews": "site:brookings.edu"
     }
-   ]
+   ],
+   "tier": "research"
   },
   {
    "name": "Apollo Daily Spark (Torsten Slok)",
@@ -191,7 +203,8 @@
     "us"
    ],
    "page": "https://www.apolloacademy.com/the-daily-spark/",
-   "access": "free"
+   "access": "free",
+   "tier": "research"
   },
   {
    "name": "Matt Levine, Money Stuff",
@@ -200,7 +213,8 @@
    ],
    "page": "https://www.bloomberg.com/account/newsletters/money-stuff",
    "access": "Gmail",
-   "gmail": true
+   "gmail": true,
+   "tier": "commentary"
   },
   {
    "name": "Odd Lots",
@@ -211,7 +225,8 @@
    ],
    "podcast": "Odd Lots",
    "access": "free",
-   "by": "Bloomberg"
+   "by": "Bloomberg",
+   "tier": "commentary"
   },
   {
    "name": "Kyla Scanlon",
@@ -231,7 +246,8 @@
      "podcast": "Kyla Scanlon",
      "by": "Kyla"
     }
-   ]
+   ],
+   "tier": "commentary"
   },
   {
    "name": "Derek Thompson",
@@ -241,7 +257,8 @@
     "signals"
    ],
    "feed": "https://www.derekthompson.org/feed",
-   "access": "free"
+   "access": "free",
+   "tier": "commentary"
   },
   {
    "name": "Plain English with Derek Thompson",
@@ -251,7 +268,8 @@
    ],
    "podcast": "Plain English Derek Thompson",
    "access": "free",
-   "by": "Ringer"
+   "by": "Ringer",
+   "tier": "commentary"
   },
   {
    "name": "Stan Druckenmiller (Duquesne 13F)",
@@ -265,11 +283,10 @@
      "sec_cik": "0001536411"
     },
     {
-     "feed": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001536411&type=13F-HR&dateb=&owner=include&count=10&output=atom",
-     "sec": true
+     "gnews": "Druckenmiller"
     }
    ],
-   "fallback": "search"
+   "tier": "primary"
   },
   {
    "name": "Stratechery",
@@ -277,7 +294,8 @@
     "signals"
    ],
    "feed": "https://stratechery.com/feed/",
-   "access": "free"
+   "access": "free",
+   "tier": "commentary"
   },
   {
    "name": "a16z",
@@ -287,13 +305,10 @@
    "access": "free",
    "try": [
     {
-     "feed": "https://a16z.com/feed/"
-    },
-    {
-     "page": "https://a16z.com/news-content/"
+     "gnews": "site:a16z.com"
     }
    ],
-   "fallback": "search"
+   "tier": "commentary"
   },
   {
    "name": "a16z Podcast",
@@ -302,7 +317,8 @@
    ],
    "podcast": "a16z",
    "access": "free",
-   "by": "a16z"
+   "by": "a16z",
+   "tier": "commentary"
   },
   {
    "name": "ChinaTalk",
@@ -311,7 +327,8 @@
     "signals"
    ],
    "feed": "https://www.chinatalk.media/feed",
-   "access": "free"
+   "access": "free",
+   "tier": "commentary"
   },
   {
    "name": "Sinocism",
@@ -319,23 +336,8 @@
     "china"
    ],
    "feed": "https://sinocism.com/feed",
-   "access": "free"
-  },
-  {
-   "name": "Kevin Rudd / Asia Society Center for China Analysis",
-   "sections": [
-    "china"
-   ],
    "access": "free",
-   "try": [
-    {
-     "page": "https://asiasociety.org/policy-institute/publications"
-    },
-    {
-     "podcast": "Asia Society",
-     "by": "Asia Society"
-    }
-   ]
+   "tier": "commentary"
   },
   {
    "name": "Trivium China podcast",
@@ -344,7 +346,8 @@
    ],
    "podcast": "Trivium China",
    "access": "free",
-   "by": "Trivium"
+   "by": "Trivium",
+   "tier": "commentary"
   },
   {
    "name": "MERICS",
@@ -352,7 +355,8 @@
     "china"
    ],
    "page": "https://merics.org/en/analysis",
-   "access": "free"
+   "access": "free",
+   "tier": "research"
   },
   {
    "name": "Lowy Institute, The Interpreter",
@@ -371,7 +375,8 @@
     {
      "podcast": "Lowy Institute"
     }
-   ]
+   ],
+   "tier": "research"
   },
   {
    "name": "IEA news",
@@ -381,13 +386,10 @@
    "access": "free",
    "try": [
     {
-     "feed": "https://www.iea.org/rss/news.xml"
-    },
-    {
-     "feed": "https://www.iea.org/api/rss/news"
+     "gnews": "site:iea.org"
     }
    ],
-   "fallback": "search"
+   "tier": "primary"
   },
   {
    "name": "US EIA Today in Energy",
@@ -395,7 +397,8 @@
     "energy"
    ],
    "feed": "https://www.eia.gov/rss/todayinenergy.xml",
-   "access": "free"
+   "access": "free",
+   "tier": "primary"
   },
   {
    "name": "AEMO media releases",
@@ -405,13 +408,10 @@
    "access": "free",
    "try": [
     {
-     "feed": "https://aemo.com.au/rss"
-    },
-    {
-     "page": "https://aemo.com.au/newsroom/media-release"
+     "gnews": "site:aemo.com.au"
     }
    ],
-   "fallback": "search"
+   "tier": "primary"
   },
   {
    "name": "Ember",
@@ -421,22 +421,23 @@
    "access": "free",
    "try": [
     {
-     "feed": "https://ember-energy.org/feed/"
-    },
-    {
-     "page": "https://ember-energy.org/latest-insights/"
+     "gnews": "site:ember-energy.org"
     }
    ],
-   "fallback": "search"
+   "tier": "research"
   },
   {
    "name": "Resources and Energy Quarterly",
    "sections": [
     "commodities"
    ],
-   "page": "https://www.industry.gov.au/publications/resources-and-energy-quarterly",
    "access": "free",
-   "fallback": "search"
+   "tier": "primary",
+   "try": [
+    {
+     "gnews": "\"Resources and Energy Quarterly\""
+    }
+   ]
   },
   {
    "name": "STAT News",
@@ -444,7 +445,8 @@
     "health"
    ],
    "feed": "https://www.statnews.com/feed/",
-   "access": "free"
+   "access": "free",
+   "tier": "news"
   },
   {
    "name": "Endpoints News",
@@ -452,7 +454,8 @@
     "health"
    ],
    "feed": "https://endpts.com/feed/",
-   "access": "free"
+   "access": "free",
+   "tier": "news"
   },
   {
    "name": "In the Pipeline (Derek Lowe)",
@@ -462,13 +465,10 @@
    "access": "free",
    "try": [
     {
-     "feed": "https://www.science.org/blogs/pipeline/feed"
-    },
-    {
-     "feed": "https://blogs.sciencemag.org/pipeline/feed"
+     "gnews": "site:science.org \"In the Pipeline\""
     }
    ],
-   "fallback": "search"
+   "tier": "news"
   },
   {
    "name": "Bureau of Meteorology",
@@ -478,13 +478,10 @@
    "access": "free",
    "try": [
     {
-     "feed": "http://www.bom.gov.au/rss/"
-    },
-    {
-     "page": "https://media.bom.gov.au/releases/"
+     "gnews": "site:bom.gov.au"
     }
    ],
-   "fallback": "search"
+   "tier": "primary"
   },
   {
    "name": "Murray-Darling Basin Authority",
@@ -494,13 +491,10 @@
    "access": "free",
    "try": [
     {
-     "feed": "https://www.mdba.gov.au/rss.xml"
-    },
-    {
-     "page": "https://www.mdba.gov.au/news-and-events/newsroom"
+     "gnews": "site:mdba.gov.au"
     }
    ],
-   "fallback": "search"
+   "tier": "primary"
   },
   {
    "name": "Circle of Blue",
@@ -508,7 +502,8 @@
     "water"
    ],
    "feed": "https://www.circleofblue.org/feed/",
-   "access": "free"
+   "access": "free",
+   "tier": "research"
   },
   {
    "name": "Citrini Research",
@@ -516,7 +511,8 @@
     "signals"
    ],
    "feed": "https://www.citriniresearch.com/feed",
-   "access": "free"
+   "access": "free",
+   "tier": "commentary"
   },
   {
    "name": "SemiAnalysis",
@@ -524,7 +520,8 @@
     "signals"
    ],
    "feed": "https://newsletter.semianalysis.com/feed",
-   "access": "free"
+   "access": "free",
+   "tier": "commentary"
   },
   {
    "name": "Epoch AI",
@@ -532,7 +529,8 @@
     "signals"
    ],
    "page": "https://epoch.ai/latest",
-   "access": "free"
+   "access": "free",
+   "tier": "research"
   },
   {
    "name": "Exponential View",
@@ -540,7 +538,8 @@
     "signals"
    ],
    "feed": "https://www.exponentialview.co/feed",
-   "access": "free"
+   "access": "free",
+   "tier": "commentary"
   },
   {
    "name": "ASPI The Strategist",
@@ -549,7 +548,8 @@
     "china"
    ],
    "feed": "https://www.aspistrategist.org.au/feed/",
-   "access": "free"
+   "access": "free",
+   "tier": "research"
   },
   {
    "name": "NYT Business",
@@ -558,7 +558,8 @@
     "all"
    ],
    "feed": "https://rss.nytimes.com/services/xml/rss/nyt/Business.xml",
-   "access": "NYT"
+   "access": "NYT",
+   "tier": "news"
   },
   {
    "name": "NYT Economy",
@@ -567,7 +568,8 @@
     "all"
    ],
    "feed": "https://rss.nytimes.com/services/xml/rss/nyt/Economy.xml",
-   "access": "NYT"
+   "access": "NYT",
+   "tier": "news"
   },
   {
    "name": "FT headlines",
@@ -575,24 +577,8 @@
     "all"
    ],
    "feed": "https://www.ft.com/rss/home",
-   "access": "paywalled"
-  },
-  {
-   "name": "CNBC Economy",
-   "sections": [
-    "us",
-    "all"
-   ],
-   "access": "free",
-   "try": [
-    {
-     "feed": "https://www.cnbc.com/id/20910258/device/rss/rss.html"
-    },
-    {
-     "feed": "https://www.cnbc.com/id/10000664/device/rss/rss.html"
-    }
-   ],
-   "fallback": "search"
+   "access": "paywalled",
+   "tier": "news"
   },
   {
    "name": "ABC News Business",
@@ -601,15 +587,8 @@
     "all"
    ],
    "page": "https://www.abc.net.au/news/business",
-   "access": "free"
-  },
-  {
-   "name": "MacroBusiness",
-   "sections": [
-    "au"
-   ],
-   "feed": "https://www.macrobusiness.com.au/feed/",
-   "access": "free"
+   "access": "free",
+   "tier": "news"
   },
   {
    "name": "The Conversation (business, AU)",
@@ -617,17 +596,8 @@
     "au"
    ],
    "feed": "https://theconversation.com/au/business/articles.atom",
-   "access": "free"
-  },
-  {
-   "name": "Stockhead",
-   "sections": [
-    "commodities",
-    "signals",
-    "au"
-   ],
-   "feed": "https://stockhead.com.au/feed/",
-   "access": "free"
+   "access": "free",
+   "tier": "news"
   },
   {
    "name": "RenewEconomy",
@@ -636,7 +606,8 @@
     "au"
    ],
    "feed": "https://reneweconomy.com.au/feed/",
-   "access": "free"
+   "access": "free",
+   "tier": "news"
   },
   {
    "name": "Croakey Health Media",
@@ -645,7 +616,8 @@
     "au"
    ],
    "feed": "https://www.croakey.org/feed/",
-   "access": "free"
+   "access": "free",
+   "tier": "news"
   },
   {
    "name": "Australian Journal of Pharmacy",
@@ -654,7 +626,8 @@
     "au"
    ],
    "feed": "https://ajp.com.au/feed/",
-   "access": "free"
+   "access": "free",
+   "tier": "news"
   },
   {
    "name": "Utility Magazine",
@@ -664,17 +637,8 @@
     "au"
    ],
    "feed": "https://utilitymagazine.com.au/feed/",
-   "access": "free"
-  },
-  {
-   "name": "Water Source (Australian Water Association)",
-   "sections": [
-    "water",
-    "au"
-   ],
-   "feed": "https://watersource.awa.asn.au/feed/",
    "access": "free",
-   "fallback": "search"
+   "tier": "news"
   },
   {
    "name": "Calculated Risk",
@@ -682,7 +646,8 @@
     "us"
    ],
    "feed": "https://www.calculatedriskblog.com/feeds/posts/default",
-   "access": "free"
+   "access": "free",
+   "tier": "research"
   },
   {
    "name": "Liberty Street Economics (NY Fed)",
@@ -690,7 +655,8 @@
     "us"
    ],
    "feed": "https://libertystreeteconomics.newyorkfed.org/feed/",
-   "access": "free"
+   "access": "free",
+   "tier": "research"
   },
   {
    "name": "WSJ Markets headlines",
@@ -698,8 +664,16 @@
     "us",
     "all"
    ],
-   "feed": "https://feeds.a.dj.com/rss/RSSMarketsMain.xml",
-   "access": "paywalled"
+   "access": "paywalled",
+   "tier": "news",
+   "try": [
+    {
+     "feed": "https://feeds.a.dj.com/rss/RSSMarketsMain.xml"
+    },
+    {
+     "gnews": "site:wsj.com markets"
+    }
+   ]
   },
   {
    "name": "WSJ Business headlines",
@@ -707,8 +681,16 @@
     "us",
     "all"
    ],
-   "feed": "https://feeds.a.dj.com/rss/WSJcomUSBusiness.xml",
-   "access": "paywalled"
+   "access": "paywalled",
+   "tier": "news",
+   "try": [
+    {
+     "feed": "https://feeds.a.dj.com/rss/WSJcomUSBusiness.xml"
+    },
+    {
+     "gnews": "site:wsj.com business OR economy"
+    }
+   ]
   },
   {
    "name": "Bloomberg Markets headlines",
@@ -716,7 +698,8 @@
     "all"
    ],
    "feed": "https://feeds.bloomberg.com/markets/news.rss",
-   "access": "paywalled"
+   "access": "paywalled",
+   "tier": "news"
   },
   {
    "name": "Noahpinion",
@@ -725,16 +708,8 @@
     "signals"
    ],
    "feed": "https://www.noahpinion.blog/feed",
-   "access": "free"
-  },
-  {
-   "name": "Marginal Revolution",
-   "sections": [
-    "us",
-    "signals"
-   ],
-   "feed": "https://marginalrevolution.com/feed",
-   "access": "free"
+   "access": "free",
+   "tier": "commentary"
   },
   {
    "name": "KFF Health News",
@@ -743,7 +718,8 @@
     "us"
    ],
    "feed": "https://kffhealthnews.org/feed/",
-   "access": "free"
+   "access": "free",
+   "tier": "news"
   },
   {
    "name": "ECB press releases",
@@ -751,7 +727,8 @@
     "world"
    ],
    "feed": "https://www.ecb.europa.eu/rss/press.html",
-   "access": "free"
+   "access": "free",
+   "tier": "primary"
   },
   {
    "name": "Bank of Japan what's new",
@@ -759,25 +736,34 @@
     "world"
    ],
    "feed": "https://www.boj.or.jp/en/rss/whatsnew.xml",
-   "access": "free"
+   "access": "free",
+   "tier": "primary"
   },
   {
    "name": "IMF blog",
    "sections": [
     "world"
    ],
-   "feed": "https://www.imf.org/en/Blogs/rss",
    "access": "free",
-   "fallback": "search"
+   "tier": "research",
+   "try": [
+    {
+     "gnews": "site:imf.org"
+    }
+   ]
   },
   {
    "name": "BIS publications",
    "sections": [
     "world"
    ],
-   "feed": "https://www.bis.org/doclist/all_rss.rss",
    "access": "free",
-   "fallback": "search"
+   "tier": "research",
+   "try": [
+    {
+     "gnews": "site:bis.org"
+    }
+   ]
   },
   {
    "name": "The Economist finance and economics",
@@ -786,7 +772,8 @@
     "all"
    ],
    "feed": "https://www.economist.com/finance-and-economics/rss.xml",
-   "access": "paywalled"
+   "access": "paywalled",
+   "tier": "news"
   },
   {
    "name": "Nikkei Asia",
@@ -795,7 +782,8 @@
     "china"
    ],
    "feed": "https://asia.nikkei.com/rss/feed/nar",
-   "access": "paywalled"
+   "access": "paywalled",
+   "tier": "news"
   },
   {
    "name": "Economic Times (India) markets",
@@ -803,15 +791,8 @@
     "world"
    ],
    "feed": "https://economictimes.indiatimes.com/markets/rssfeeds/1977021501.cms",
-   "access": "free"
-  },
-  {
-   "name": "Al Jazeera economy",
-   "sections": [
-    "world"
-   ],
-   "feed": "https://www.aljazeera.com/xml/rss/all.xml",
-   "access": "free"
+   "access": "free",
+   "tier": "news"
   },
   {
    "name": "Rest of World",
@@ -820,16 +801,21 @@
     "signals"
    ],
    "feed": "https://restofworld.org/feed/latest",
-   "access": "free"
+   "access": "free",
+   "tier": "news"
   },
   {
    "name": "Bruegel",
    "sections": [
     "world"
    ],
-   "feed": "https://www.bruegel.org/rss.xml",
    "access": "free",
-   "fallback": "search"
+   "tier": "research",
+   "try": [
+    {
+     "gnews": "site:bruegel.org"
+    }
+   ]
   },
   {
    "name": "SCMP China economy",
@@ -837,7 +823,8 @@
     "china"
    ],
    "feed": "https://www.scmp.com/rss/318421/feed",
-   "access": "free"
+   "access": "free",
+   "tier": "news"
   },
   {
    "name": "SCMP China politics",
@@ -845,16 +832,21 @@
     "china"
    ],
    "feed": "https://www.scmp.com/rss/4/feed",
-   "access": "free"
+   "access": "free",
+   "tier": "news"
   },
   {
    "name": "Caixin Global",
    "sections": [
     "china"
    ],
-   "feed": "https://www.caixinglobal.com/rss.xml",
    "access": "paywalled",
-   "fallback": "search"
+   "tier": "news",
+   "try": [
+    {
+     "gnews": "site:caixinglobal.com"
+    }
+   ]
   },
   {
    "name": "Pekingnology",
@@ -862,7 +854,8 @@
     "china"
    ],
    "feed": "https://www.pekingnology.com/feed",
-   "access": "free"
+   "access": "free",
+   "tier": "commentary"
   },
   {
    "name": "China Media Project",
@@ -870,15 +863,8 @@
     "china"
    ],
    "feed": "https://chinamediaproject.org/feed/",
-   "access": "free"
-  },
-  {
-   "name": "OilPrice.com",
-   "sections": [
-    "energy"
-   ],
-   "feed": "https://oilprice.com/rss/main",
-   "access": "free"
+   "access": "free",
+   "tier": "commentary"
   },
   {
    "name": "Utility Dive",
@@ -886,7 +872,8 @@
     "energy"
    ],
    "feed": "https://www.utilitydive.com/feeds/news/",
-   "access": "free"
+   "access": "free",
+   "tier": "news"
   },
   {
    "name": "Carbon Brief",
@@ -894,7 +881,8 @@
     "energy"
    ],
    "feed": "https://www.carbonbrief.org/feed",
-   "access": "free"
+   "access": "free",
+   "tier": "research"
   },
   {
    "name": "World Nuclear News",
@@ -903,7 +891,8 @@
     "signals"
    ],
    "feed": "https://www.world-nuclear-news.org/rss",
-   "access": "free"
+   "access": "free",
+   "tier": "news"
   },
   {
    "name": "Energy-Storage.news",
@@ -912,7 +901,8 @@
     "signals"
    ],
    "feed": "https://www.energy-storage.news/feed/",
-   "access": "free"
+   "access": "free",
+   "tier": "news"
   },
   {
    "name": "Canary Media",
@@ -920,7 +910,8 @@
     "energy"
    ],
    "feed": "https://www.canarymedia.com/rss.rss",
-   "access": "free"
+   "access": "free",
+   "tier": "news"
   },
   {
    "name": "Mining.com",
@@ -928,25 +919,8 @@
     "commodities"
    ],
    "feed": "https://www.mining.com/feed/",
-   "access": "free"
-  },
-  {
-   "name": "Discovery Alert",
-   "sections": [
-    "commodities"
-   ],
-   "feed": "https://discoveryalert.com.au/feed/",
    "access": "free",
-   "fallback": "search"
-  },
-  {
-   "name": "Kitco news",
-   "sections": [
-    "commodities"
-   ],
-   "feed": "https://www.kitco.com/news/category/mining/rss",
-   "access": "free",
-   "fallback": "search"
+   "tier": "news"
   },
   {
    "name": "AgFunderNews",
@@ -955,7 +929,8 @@
     "signals"
    ],
    "feed": "https://agfundernews.com/feed",
-   "access": "free"
+   "access": "free",
+   "tier": "news"
   },
   {
    "name": "Fierce Biotech",
@@ -963,7 +938,8 @@
     "health"
    ],
    "feed": "https://www.fiercebiotech.com/rss/xml",
-   "access": "free"
+   "access": "free",
+   "tier": "news"
   },
   {
    "name": "BioPharma Dive",
@@ -971,7 +947,8 @@
     "health"
    ],
    "feed": "https://www.biopharmadive.com/feeds/news/",
-   "access": "free"
+   "access": "free",
+   "tier": "news"
   },
   {
    "name": "MedTech Dive",
@@ -980,7 +957,8 @@
     "signals"
    ],
    "feed": "https://www.medtechdive.com/feeds/news/",
-   "access": "free"
+   "access": "free",
+   "tier": "news"
   },
   {
    "name": "Fierce Healthcare",
@@ -988,26 +966,8 @@
     "health"
    ],
    "feed": "https://www.fiercehealthcare.com/rss/xml",
-   "access": "free"
-  },
-  {
-   "name": "Longevity.Technology",
-   "sections": [
-    "health",
-    "signals"
-   ],
-   "feed": "https://longevity.technology/feed/",
    "access": "free",
-   "fallback": "search"
-  },
-  {
-   "name": "Smart Water Magazine",
-   "sections": [
-    "water"
-   ],
-   "feed": "https://smartwatermagazine.com/rss.xml",
-   "access": "free",
-   "fallback": "search"
+   "tier": "news"
   },
   {
    "name": "DatacenterDynamics",
@@ -1017,25 +977,8 @@
     "signals"
    ],
    "feed": "https://www.datacenterdynamics.com/en/rss/",
-   "access": "free"
-  },
-  {
-   "name": "Waterflow (AU water markets)",
-   "sections": [
-    "water"
-   ],
-   "feed": "https://www.waterflow.io/blog/rss.xml",
    "access": "free",
-   "fallback": "search"
-  },
-  {
-   "name": "WaterWorld",
-   "sections": [
-    "water"
-   ],
-   "feed": "https://www.waterworld.com/rss",
-   "access": "free",
-   "fallback": "search"
+   "tier": "news"
   },
   {
    "name": "US DoD contract awards",
@@ -1043,7 +986,8 @@
     "signals"
    ],
    "feed": "https://www.defense.gov/DesktopModules/ArticleCS/RSS.ashx?ContentType=400&Site=945&max=10",
-   "access": "free"
+   "access": "free",
+   "tier": "primary"
   },
   {
    "name": "Breaking Defense",
@@ -1051,7 +995,8 @@
     "signals"
    ],
    "feed": "https://breakingdefense.com/feed/",
-   "access": "free"
+   "access": "free",
+   "tier": "news"
   },
   {
    "name": "The War Zone",
@@ -1059,7 +1004,8 @@
     "signals"
    ],
    "feed": "https://www.twz.com/feed",
-   "access": "free"
+   "access": "free",
+   "tier": "news"
   },
   {
    "name": "Defense One",
@@ -1067,7 +1013,8 @@
     "signals"
    ],
    "feed": "https://www.defenseone.com/rss/all/",
-   "access": "free"
+   "access": "free",
+   "tier": "news"
   },
   {
    "name": "SpaceNews",
@@ -1075,7 +1022,8 @@
     "signals"
    ],
    "feed": "https://spacenews.com/feed/",
-   "access": "free"
+   "access": "free",
+   "tier": "news"
   },
   {
    "name": "The Quantum Insider",
@@ -1083,7 +1031,8 @@
     "signals"
    ],
    "feed": "https://thequantuminsider.com/feed/",
-   "access": "free"
+   "access": "free",
+   "tier": "news"
   },
   {
    "name": "The Robot Report",
@@ -1091,7 +1040,8 @@
     "signals"
    ],
    "feed": "https://www.therobotreport.com/feed/",
-   "access": "free"
+   "access": "free",
+   "tier": "news"
   },
   {
    "name": "IEEE Spectrum",
@@ -1099,7 +1049,8 @@
     "signals"
    ],
    "feed": "https://spectrum.ieee.org/feeds/feed.rss",
-   "access": "free"
+   "access": "free",
+   "tier": "news"
   },
   {
    "name": "MIT Technology Review",
@@ -1107,16 +1058,8 @@
     "signals"
    ],
    "feed": "https://www.technologyreview.com/feed/",
-   "access": "free"
-  },
-  {
-   "name": "Import AI (Jack Clark)",
-   "sections": [
-    "signals"
-   ],
-   "feed": "https://importai.substack.com/feed",
    "access": "free",
-   "fallback": "search"
+   "tier": "news"
   },
   {
    "name": "Not Boring",
@@ -1124,7 +1067,8 @@
     "signals"
    ],
    "feed": "https://www.notboring.co/feed",
-   "access": "free"
+   "access": "free",
+   "tier": "commentary"
   },
   {
    "name": "Construction Physics",
@@ -1132,16 +1076,8 @@
     "signals"
    ],
    "feed": "https://www.construction-physics.com/feed",
-   "access": "free"
-  },
-  {
-   "name": "Crunchbase News (funding rounds)",
-   "sections": [
-    "signals"
-   ],
-   "feed": "https://news.crunchbase.com/feed/",
    "access": "free",
-   "fallback": "search"
+   "tier": "commentary"
   },
   {
    "name": "TechCrunch",
@@ -1149,15 +1085,82 @@
     "signals"
    ],
    "feed": "https://techcrunch.com/feed/",
-   "access": "free"
+   "access": "free",
+   "tier": "news"
   },
   {
-   "name": "Hacker News (300+ points)",
+   "name": "Reuters business (via Google News)",
    "sections": [
-    "signals"
+    "all"
    ],
-   "feed": "https://hnrss.org/frontpage?points=300",
-   "access": "free"
+   "gnews": "site:reuters.com business",
+   "access": "free",
+   "tier": "news"
+  },
+  {
+   "name": "Reuters markets (via Google News)",
+   "sections": [
+    "all"
+   ],
+   "gnews": "site:reuters.com markets",
+   "access": "free",
+   "tier": "news"
+  },
+  {
+   "name": "Reuters China (via Google News)",
+   "sections": [
+    "china"
+   ],
+   "gnews": "site:reuters.com China economy",
+   "access": "free",
+   "tier": "news"
+  },
+  {
+   "name": "AFR (via Google News)",
+   "sections": [
+    "au",
+    "all"
+   ],
+   "gnews": "site:afr.com",
+   "access": "paywalled",
+   "tier": "news"
+  },
+  {
+   "name": "AP business (via Google News)",
+   "sections": [
+    "us",
+    "all"
+   ],
+   "gnews": "site:apnews.com business",
+   "access": "free",
+   "tier": "news"
+  },
+  {
+   "name": "Kevin Rudd (via Google News)",
+   "sections": [
+    "china"
+   ],
+   "gnews": "\"Kevin Rudd\" China",
+   "access": "free",
+   "tier": "news"
+  },
+  {
+   "name": "Asia Society Policy Institute (via Google News)",
+   "sections": [
+    "china"
+   ],
+   "gnews": "site:asiasociety.org policy institute",
+   "access": "free",
+   "tier": "research"
+  },
+  {
+   "name": "Global Water Intelligence (via Google News)",
+   "sections": [
+    "water"
+   ],
+   "gnews": "\"Global Water Intelligence\"",
+   "access": "paywalled",
+   "tier": "news"
   }
  ]
 }
