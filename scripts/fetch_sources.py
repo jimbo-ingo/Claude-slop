@@ -153,8 +153,13 @@ def from_gnews(query):
     r.raise_for_status()
     feed = feedparser.parse(r.content)
     items = []
-    for e in feed.entries[:MAX_ITEMS]:
+    cutoff = NOW - timedelta(hours=WINDOW_HOURS)
+    for e in feed.entries:
         when = entry_time(e)
+        if not when or when < cutoff:
+            continue  # Google sometimes returns old evergreen pages
+        if len(items) >= MAX_ITEMS:
+            break
         src = (e.get("source") or {}).get("title", "")
         title = text(e.get("title", ""), 220)
         if src and title.endswith(" - " + src):
@@ -203,7 +208,7 @@ def sweep(src, seen):
             "seconds": round(time.time() - started, 1), "items": items}
 
 
-def decode_links(results, budget_seconds=300):
+def decode_links(results, budget_seconds=90):
     """Swap Google News redirect links for the publisher's own URL, within a time budget."""
     if gnewsdecoder is None:
         return 0
