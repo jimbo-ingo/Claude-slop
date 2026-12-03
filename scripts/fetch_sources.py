@@ -45,7 +45,11 @@ def text(html, limit=320):
 
 
 def get(url, headers=UA, timeout=40):
-    r = requests.get(url, headers=headers, timeout=timeout)
+    for wait in (0, 6):  # one retry: some hosts refuse a burst of requests, then allow the next
+        time.sleep(wait)
+        r = requests.get(url, headers=headers, timeout=timeout)
+        if r.status_code not in (403, 429, 503):
+            break
     r.raise_for_status()
     return r
 
@@ -58,8 +62,8 @@ def entry_time(e):
     return None
 
 
-def from_feed(url):
-    r = get(url)
+def from_feed(url, headers=UA):
+    r = get(url, headers=headers)
     feed = feedparser.parse(r.content)
     if not feed.entries:
         raise ValueError("feed has no entries")
@@ -74,15 +78,18 @@ def from_feed(url):
     return items[:MAX_ITEMS], f"feed ok ({len(feed.entries)} entries)"
 
 
-def from_podcast(term):
-    r = requests.get("https://itunes.apple.com/search", params={"term": term, "entity": "podcast", "limit": 1},
+def from_podcast(term, by=""):
+    """Find a podcast on Apple Podcasts; if 'by' is given, the publisher or title must contain it."""
+    r = requests.get("https://itunes.apple.com/search", params={"term": term, "entity": "podcast", "limit": 10},
                      headers=UA, timeout=20)
     r.raise_for_status()
-    results = r.json().get("results", [])
-    if not results or not results[0].get("feedUrl"):
-        raise ValueError("podcast not found on Apple Podcasts")
+    results = [x for x in r.json().get("results", []) if x.get("feedUrl")]
+    if by:
+        results = [x for x in results if by.lower() in (x.get("artistName", "") + " " + x.get("collectionName", "")).lower()]
+    if not results:
+        raise ValueError(f"podcast '{term}' by '{by}' not found on Apple Podcasts")
     items, note = from_feed(results[0]["feedUrl"])
-    return items, f"{note}; matched '{results[0].get('collectionName')}'"
+    return items, f"{note}; matched '{results[0].get('collectionName')}' by {results[0].get('artistName')}"
 
 
 def from_sec(cik):
@@ -136,9 +143,9 @@ def from_page(url, seen):
 
 def attempt(a, seen):
     if "feed" in a:
-        return from_feed(a["feed"])
+        return from_feed(a["feed"], SEC_UA if a.get("sec") else UA)
     if "podcast" in a:
-        return from_podcast(a["podcast"])
+        return from_podcast(a["podcast"], a.get("by", ""))
     if "sec_cik" in a:
         return from_sec(a["sec_cik"])
     if "page" in a:
@@ -170,7 +177,7 @@ def sweep(src, seen):
 def main():
     config = json.loads(CONFIG.read_text())["sources"]
     seen = json.loads(SEEN.read_text()) if SEEN.exists() else {}
-    with ThreadPoolExecutor(max_workers=8) as pool:
+    with ThreadPoolExecutor(max_workers=6) as pool:
         results = list(pool.map(lambda s: sweep(s, seen), config))
     ok = sum(r["status"] == "ok" for r in results)
     total_items = sum(len(r["items"]) for r in results)

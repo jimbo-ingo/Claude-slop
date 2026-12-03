@@ -64,7 +64,8 @@
     {
      "page": "https://e61.in/research/"
     }
-   ]
+   ],
+   "fallback": "search"
   },
   {
    "name": "Grattan Institute",
@@ -107,7 +108,8 @@
     "signals"
    ],
    "podcast": "Goldman Sachs Exchanges",
-   "access": "free"
+   "access": "free",
+   "by": "Goldman"
   },
   {
    "name": "JPMorgan Eye on the Market",
@@ -118,10 +120,11 @@
    "access": "free",
    "try": [
     {
-     "podcast": "Eye on the Market Michael Cembalest"
+     "page": "https://am.jpmorgan.com/us/en/asset-management/adv/insights/market-insights/eye-on-the-market/"
     },
     {
-     "page": "https://am.jpmorgan.com/us/en/asset-management/adv/insights/market-insights/eye-on-the-market/"
+     "podcast": "Eye on the Market",
+     "by": "J.P. Morgan"
     }
    ]
   },
@@ -139,8 +142,9 @@
    "sections": [
     "us"
    ],
-   "podcast": "Thoughts on the Market Morgan Stanley",
-   "access": "free"
+   "podcast": "Thoughts on the Market",
+   "access": "free",
+   "by": "Morgan Stanley"
   },
   {
    "name": "KKR Insights",
@@ -175,7 +179,8 @@
      "page": "https://www.brookings.edu/research-commentary/"
     },
     {
-     "podcast": "Brookings Podcast Network"
+     "podcast": "Brookings",
+     "by": "Brookings"
     }
    ]
   },
@@ -203,8 +208,9 @@
     "commodities",
     "signals"
    ],
-   "podcast": "Odd Lots Bloomberg",
-   "access": "free"
+   "podcast": "Odd Lots",
+   "access": "free",
+   "by": "Bloomberg"
   },
   {
    "name": "Kyla Scanlon",
@@ -212,7 +218,8 @@
     "us"
    ],
    "feed": "https://kyla.substack.com/feed",
-   "access": "free"
+   "access": "free",
+   "fallback": "search"
   },
   {
    "name": "Derek Thompson",
@@ -230,8 +237,9 @@
     "us",
     "signals"
    ],
-   "podcast": "Plain English with Derek Thompson",
-   "access": "free"
+   "podcast": "Plain English Derek Thompson",
+   "access": "free",
+   "by": "Ringer"
   },
   {
    "name": "Stan Druckenmiller (Duquesne 13F)",
@@ -239,8 +247,17 @@
     "us",
     "signals"
    ],
-   "sec_cik": "0001536411",
-   "access": "free"
+   "access": "free",
+   "try": [
+    {
+     "sec_cik": "0001536411"
+    },
+    {
+     "feed": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001536411&type=13F-HR&dateb=&owner=include&count=10&output=atom",
+     "sec": true
+    }
+   ],
+   "fallback": "search"
   },
   {
    "name": "Stratechery",
@@ -263,15 +280,17 @@
     {
      "page": "https://a16z.com/news-content/"
     }
-   ]
+   ],
+   "fallback": "search"
   },
   {
    "name": "a16z Podcast",
    "sections": [
     "signals"
    ],
-   "podcast": "a16z Podcast",
-   "access": "free"
+   "podcast": "a16z",
+   "access": "free",
+   "by": "a16z"
   },
   {
    "name": "ChinaTalk",
@@ -298,13 +317,11 @@
    "access": "free",
    "try": [
     {
-     "feed": "https://asiasociety.org/rss.xml"
-    },
-    {
      "page": "https://asiasociety.org/policy-institute/publications"
     },
     {
-     "podcast": "Asia Society Policy Institute"
+     "podcast": "Asia Society",
+     "by": "Asia Society"
     }
    ]
   },
@@ -313,8 +330,9 @@
    "sections": [
     "china"
    ],
-   "podcast": "Trivium China Podcast",
-   "access": "free"
+   "podcast": "Trivium China",
+   "access": "free",
+   "by": "Trivium"
   },
   {
    "name": "MERICS",
@@ -396,7 +414,8 @@
     {
      "page": "https://ember-energy.org/latest-insights/"
     }
-   ]
+   ],
+   "fallback": "search"
   },
   {
    "name": "Resources and Energy Quarterly",
@@ -404,7 +423,8 @@
     "commodities"
    ],
    "page": "https://www.industry.gov.au/publications/resources-and-energy-quarterly",
-   "access": "free"
+   "access": "free",
+   "fallback": "search"
   },
   {
    "name": "STAT News",
@@ -559,7 +579,8 @@
     {
      "feed": "https://www.cnbc.com/id/10000664/device/rss/rss.html"
     }
-   ]
+   ],
+   "fallback": "search"
   },
   {
    "name": "ABC News Business",
