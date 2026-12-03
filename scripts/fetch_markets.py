@@ -57,22 +57,32 @@ def fetch(tickers, errors):
     """Daily closes for the first ticker (of 'A|B|C' alternatives) that returns data.
 
     Each ticker is fetched on its own so that markets in different time zones
-    keep their own trading dates.
+    keep their own trading dates. Yahoo's daily history for non-US indices often
+    lags by a day, so the last five days are rebuilt from hourly bars and merged in.
+    Returns (ticker used, [(date, close)]).
     """
     for ticker in tickers.split("|"):
         for attempt in range(2):
             try:
-                hist = yf.Ticker(ticker).history(period="6mo", interval="1d", auto_adjust=False)
-                points = clean(hist["Close"]) if not hist.empty else []
-                if points:
-                    return points
+                t = yf.Ticker(ticker)
+                daily = t.history(period="6mo", interval="1d", auto_adjust=False)
+                merged = dict(clean(daily["Close"])) if not daily.empty else {}
+                hourly = t.history(period="5d", interval="60m", auto_adjust=False)
+                if not hourly.empty:
+                    recent = dict(clean(hourly["Close"]))  # last hourly close of each local date
+                    newest = max(recent)
+                    for d, v in recent.items():
+                        if d not in merged or d == newest:
+                            merged[d] = v
+                if merged:
+                    return ticker, sorted(merged.items())
                 break
             except Exception as exc:
                 errors.append(f"{ticker}: {exc}")
                 time.sleep(3)
         time.sleep(0.5)
     errors.append(f"{tickers}: no data")
-    return []
+    return tickers.split("|")[0], []
 
 
 def status_for(last_date, tz, open_h, close_h, now_utc):
@@ -88,15 +98,26 @@ def status_for(last_date, tz, open_h, close_h, now_utc):
 
 def main():
     now = datetime.now(timezone.utc)
+    path = Path(__file__).resolve().parent.parent / "data" / "markets.json"
+    previous = {}
+    if path.exists():
+        try:
+            previous = {m["key"]: m.get("history", []) for m in json.loads(path.read_text())["markets"]}
+        except Exception:
+            previous = {}
+
     markets, errors = [], []
     for key, name, group, ticker, chg_type, dec, tz, open_h, close_h in MARKETS:
         row = {"key": key, "name": name, "group": group, "ticker": ticker, "dec": dec,
                "chg_type": chg_type, "level": None, "prev": None, "chg": None,
                "last_date": None, "status": "no data", "history": []}
         if ticker:
-            points = fetch(ticker, errors)
-            ticker = ticker.split("|")[0]
+            ticker, points = fetch(ticker, errors)
             row["ticker"] = ticker
+            # Keep earlier history from the last run so gaps in Yahoo's feed fill over time.
+            merged = dict((d, v) for d, v in previous.get(key, []))
+            merged.update(points)
+            points = sorted(merged.items())
             if key == "US10Y" and points and points[-1][1] > 20:
                 points = [(d, v / 10) for d, v in points]  # older ^TNX quotes are yield x 10
             if points:
@@ -118,7 +139,6 @@ def main():
     out = {"fetched_at_utc": now.strftime("%Y-%m-%dT%H:%M:%SZ"),
            "source": "Yahoo Finance via yfinance",
            "errors": errors, "markets": markets}
-    path = Path(__file__).resolve().parent.parent / "data" / "markets.json"
     path.parent.mkdir(exist_ok=True)
     path.write_text(json.dumps(out, indent=1))
     ok = sum(1 for m in markets if m["level"] is not None)
