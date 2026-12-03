@@ -24,6 +24,8 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: main
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
@@ -36,5 +38,5 @@ jobs:
           git add data/markets.json
           git diff --cached --quiet && exit 0
           git commit -m "Market data $(date -u +%Y-%m-%dT%H:%MZ)"
-          git pull --rebase
+          git pull --rebase -X theirs
           git push
