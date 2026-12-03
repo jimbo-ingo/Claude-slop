@@ -8,6 +8,8 @@ a broken source is visible. Four kinds of source:
            links that weren't there on the previous run
   podcast  found on Apple Podcasts by name, then read from its RSS feed
   sec_cik  an SEC filer's recent filings (e.g. a 13F)
+  gnews    a Google News search, for sites that block feeds
+  special  "asx" (ASX company announcements) or "ctgov" (ClinicalTrials.gov phase 3 trials)
 """
 
 import calendar
@@ -20,7 +22,7 @@ from concurrent.futures import ThreadPoolExecutor
 from datetime import datetime, timedelta, timezone
 from html import unescape
 from pathlib import Path
-from urllib.parse import urljoin, urlparse
+from urllib.parse import urlencode, urljoin, urlparse
 
 import feedparser
 try:
@@ -169,6 +171,78 @@ def from_gnews(query):
     return items, f"google news ok ({len(feed.entries)} results)"
 
 
+ASX_KEYWORDS = re.compile(r"contract|award|offtake|agreement|order|guidance|upgrade|downgrade|placement|capital raising|"
+                          r"entitlement|acquisition|takeover|scheme|merger|divest|strategic|partnership|approval|fda|tga|"
+                          r"trial|results|record|first|production|commission|resource|reserve|discovery|defence|data cent|"
+                          r"government|grant|funding|investment|binding|memorandum|supply|licen[cs]e", re.I)
+ASX_ROUTINE = re.compile(r"appendix|change (in|of) (substantial|director)|becoming a substantial|ceasing to be|"
+                         r"notice of (annual|general)|results of (meeting|agm)|cleansing|application for quotation|"
+                         r"proposed issue|notification regarding unquoted|update - |daily fund|net tangible|"
+                         r"constitution|letter to shareholders|investor presentation$|trading halt|pause in trading|"
+                         r"reinstatement|dividend/distribution|annual report|corporate governance", re.I)
+
+
+def from_asx(_cfg=None):
+    """Yesterday's and today's ASX announcements, filtered to price-sensitive or newsworthy ones."""
+    names = {}
+    try:
+        names = {m["code"]: m["name"] for m in json.loads((ROOT / "data" / "asx200.json").read_text())}
+    except Exception:
+        pass
+    rows = []
+    for path in ("prevBusDayAnns.do", "todayAnns.do"):
+        r = get("https://www.asx.com.au/asx/v2/statistics/" + path)
+        soup = BeautifulSoup(r.text, "html.parser")
+        for tr in soup.select("table tr"):
+            tds = tr.find_all("td")
+            a = tr.find("a", href=True)
+            if len(tds) < 3 or not a:
+                continue
+            code = tds[0].get_text(" ", strip=True).upper()
+            if not code.isalnum() or len(code) > 5:
+                continue
+            title = text(a.get_text(" ", strip=True), 200)
+            sensitive = bool(tr.find("img")) or "price sensitive" in str(tr).lower()
+            when = tds[1].get_text(" ", strip=True)
+            rows.append((code, title, sensitive, when, urljoin("https://www.asx.com.au", a["href"])))
+    if not rows:
+        raise ValueError("no announcement rows found")
+    keep = []
+    for code, title, sens, when, url in rows:
+        if ASX_ROUTINE.search(title):
+            continue
+        if not (sens or ASX_KEYWORDS.search(title)):
+            continue
+        big = code in names
+        score = (2 if big else 0) + (2 if sens else 0) + (1 if ASX_KEYWORDS.search(title) else 0)
+        label = f"{code}" + (f" ({names[code]})" if big else "")
+        keep.append((score, {"title": f"{label}: {title}", "url": url, "published": None,
+                             "summary": ("price sensitive; " if sens else "") + ("ASX 200; " if big else "") + when,
+                             "code": code, "price_sensitive": sens, "asx200": big}))
+    keep.sort(key=lambda x: -x[0])
+    items = [k for _, k in keep[:40]]
+    return items, f"asx ok ({len(rows)} announcements, {len(keep)} kept, {len(items)} shown)"
+
+
+def from_ctgov(_cfg=None):
+    """Phase 3 trials with results newly posted, and newly registered phase 3 trials, on ClinicalTrials.gov."""
+    since = (NOW - timedelta(days=3)).strftime("%Y-%m-%d")
+    items = []
+    for field, label in (("ResultsFirstPostDate", "results posted"), ("StudyFirstPostDate", "new phase 3 trial")):
+        r = get("https://clinicaltrials.gov/api/v2/studies?" + urlencode({
+            "filter.advanced": f"AREA[{field}]RANGE[{since},MAX] AND AREA[Phase]PHASE3 AND AREA[LeadSponsorClass]INDUSTRY",
+            "fields": "NCTId,BriefTitle,LeadSponsorName,Condition", "pageSize": 15, "sort": f"{field}:desc"}))
+        for st in r.json().get("studies", []):
+            ps = st.get("protocolSection", {})
+            nct = ps.get("identificationModule", {}).get("nctId", "")
+            title = ps.get("identificationModule", {}).get("briefTitle", "")
+            sponsor = ps.get("sponsorCollaboratorsModule", {}).get("leadSponsor", {}).get("name", "")
+            if nct:
+                items.append({"title": f"{sponsor}: {title} ({label})", "url": f"https://clinicaltrials.gov/study/{nct}",
+                              "published": None, "summary": ", ".join(ps.get("conditionsModule", {}).get("conditions", [])[:3])})
+    return items, f"clinicaltrials.gov ok ({len(items)} studies)"
+
+
 def attempt(a, seen):
     if "feed" in a:
         return from_feed(a["feed"], SEC_UA if a.get("sec") else UA)
@@ -180,6 +254,10 @@ def attempt(a, seen):
         return from_page(a["page"], seen)
     if "gnews" in a:
         return from_gnews(a["gnews"])
+    if a.get("special") == "asx":
+        return from_asx(a)
+    if a.get("special") == "ctgov":
+        return from_ctgov(a)
     raise ValueError("no feed, page, podcast or sec_cik given")
 
 

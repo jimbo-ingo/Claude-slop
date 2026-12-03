@@ -1,5 +1,5 @@
 {
- "_help": "Each source: name, sections, and one of: feed (RSS/Atom URL), page (web page: the sweep looks for an RSS link on it, else lists new article links), podcast (Apple Podcasts search term), sec_cik (SEC filer). access says how to open it: free, NYT, Apple News+, PressReader, Gmail, paywalled. A source may instead list several attempts under try (first that works wins), set gmail:true (read from Gmail only), or set fallback:search (the brief should search the site if the sweep can't reach it). tier: primary (official source), news (established newsroom), research (bank, think tank or institute research), commentary (named analysts' newsletters and podcasts). gnews: a Google News search (e.g. site:wsj.com) for sites that block direct reading or have no working feed.",
+ "_help": "Each source: name, sections, and one of: feed (RSS/Atom URL), page (web page: the sweep looks for an RSS link on it, else lists new article links), podcast (Apple Podcasts search term), sec_cik (SEC filer). access says how to open it: free, NYT, Apple News+, PressReader, Gmail, paywalled. A source may instead list several attempts under try (first that works wins), set gmail:true (read from Gmail only), or set fallback:search (the brief should search the site if the sweep can't reach it). tier: primary (official source), news (established newsroom), research (bank, think tank or institute research), expert (respected independent specialists, e.g. SemiAnalysis, Construction Physics: analysis, fact-check before use), commentary (other named newsletters and podcasts: opinion). gnews: a Google News search (e.g. site:wsj.com) for sites that block direct reading or have no working feed. special: asx (ASX company announcements, filtered) or ctgov (ClinicalTrials.gov industry phase 3 trials). Section keys: au, us, china, world, tech, defence, energy, commodities, health, water, signals, all.",
  "sources": [
   {
    "name": "RBA media releases",
@@ -105,7 +105,8 @@
    "name": "Goldman Sachs insights",
    "sections": [
     "us",
-    "signals"
+    "signals",
+    "tech"
    ],
    "page": "https://www.goldmansachs.com/insights",
    "access": "free",
@@ -144,7 +145,8 @@
    "name": "Morgan Stanley Ideas",
    "sections": [
     "us",
-    "signals"
+    "signals",
+    "tech"
    ],
    "page": "https://www.morganstanley.com/ideas",
    "access": "free",
@@ -291,16 +293,18 @@
   {
    "name": "Stratechery",
    "sections": [
-    "signals"
+    "signals",
+    "tech"
    ],
    "feed": "https://stratechery.com/feed/",
    "access": "free",
-   "tier": "commentary"
+   "tier": "expert"
   },
   {
    "name": "a16z",
    "sections": [
-    "signals"
+    "signals",
+    "tech"
    ],
    "access": "free",
    "try": [
@@ -313,7 +317,8 @@
   {
    "name": "a16z Podcast",
    "sections": [
-    "signals"
+    "signals",
+    "tech"
    ],
    "podcast": "a16z",
    "access": "free",
@@ -324,11 +329,12 @@
    "name": "ChinaTalk",
    "sections": [
     "china",
-    "signals"
+    "signals",
+    "defence"
    ],
    "feed": "https://www.chinatalk.media/feed",
    "access": "free",
-   "tier": "commentary"
+   "tier": "expert"
   },
   {
    "name": "Sinocism",
@@ -362,7 +368,8 @@
    "name": "Lowy Institute, The Interpreter",
    "sections": [
     "china",
-    "au"
+    "au",
+    "defence"
    ],
    "access": "free",
    "try": [
@@ -508,34 +515,38 @@
   {
    "name": "Citrini Research",
    "sections": [
-    "signals"
+    "signals",
+    "tech"
    ],
    "feed": "https://www.citriniresearch.com/feed",
    "access": "free",
-   "tier": "commentary"
+   "tier": "expert"
   },
   {
    "name": "SemiAnalysis",
    "sections": [
-    "signals"
+    "signals",
+    "tech"
    ],
    "feed": "https://newsletter.semianalysis.com/feed",
    "access": "free",
-   "tier": "commentary"
+   "tier": "expert"
   },
   {
    "name": "Epoch AI",
    "sections": [
-    "signals"
+    "signals",
+    "tech"
    ],
    "page": "https://epoch.ai/latest",
    "access": "free",
-   "tier": "research"
+   "tier": "expert"
   },
   {
    "name": "Exponential View",
    "sections": [
-    "signals"
+    "signals",
+    "tech"
    ],
    "feed": "https://www.exponentialview.co/feed",
    "access": "free",
@@ -545,7 +556,8 @@
    "name": "ASPI The Strategist",
    "sections": [
     "signals",
-    "china"
+    "china",
+    "defence"
    ],
    "feed": "https://www.aspistrategist.org.au/feed/",
    "access": "free",
@@ -705,7 +717,8 @@
    "name": "Noahpinion",
    "sections": [
     "us",
-    "signals"
+    "signals",
+    "tech"
    ],
    "feed": "https://www.noahpinion.blog/feed",
    "access": "free",
@@ -798,7 +811,9 @@
    "name": "Rest of World",
    "sections": [
     "world",
-    "signals"
+    "signals",
+    "tech",
+    "defence"
    ],
    "feed": "https://restofworld.org/feed/latest",
    "access": "free",
@@ -983,7 +998,8 @@
   {
    "name": "US DoD contract awards",
    "sections": [
-    "signals"
+    "signals",
+    "defence"
    ],
    "feed": "https://www.defense.gov/DesktopModules/ArticleCS/RSS.ashx?ContentType=400&Site=945&max=10",
    "access": "free",
@@ -992,7 +1008,8 @@
   {
    "name": "Breaking Defense",
    "sections": [
-    "signals"
+    "signals",
+    "defence"
    ],
    "feed": "https://breakingdefense.com/feed/",
    "access": "free",
@@ -1001,7 +1018,8 @@
   {
    "name": "The War Zone",
    "sections": [
-    "signals"
+    "signals",
+    "defence"
    ],
    "feed": "https://www.twz.com/feed",
    "access": "free",
@@ -1010,7 +1028,8 @@
   {
    "name": "Defense One",
    "sections": [
-    "signals"
+    "signals",
+    "defence"
    ],
    "feed": "https://www.defenseone.com/rss/all/",
    "access": "free",
@@ -1019,7 +1038,8 @@
   {
    "name": "SpaceNews",
    "sections": [
-    "signals"
+    "signals",
+    "defence"
    ],
    "feed": "https://spacenews.com/feed/",
    "access": "free",
@@ -1028,7 +1048,8 @@
   {
    "name": "The Quantum Insider",
    "sections": [
-    "signals"
+    "signals",
+    "tech"
    ],
    "feed": "https://thequantuminsider.com/feed/",
    "access": "free",
@@ -1037,7 +1058,8 @@
   {
    "name": "The Robot Report",
    "sections": [
-    "signals"
+    "signals",
+    "tech"
    ],
    "feed": "https://www.therobotreport.com/feed/",
    "access": "free",
@@ -1046,7 +1068,8 @@
   {
    "name": "IEEE Spectrum",
    "sections": [
-    "signals"
+    "signals",
+    "tech"
    ],
    "feed": "https://spectrum.ieee.org/feeds/feed.rss",
    "access": "free",
@@ -1055,7 +1078,8 @@
   {
    "name": "MIT Technology Review",
    "sections": [
-    "signals"
+    "signals",
+    "tech"
    ],
    "feed": "https://www.technologyreview.com/feed/",
    "access": "free",
@@ -1064,7 +1088,8 @@
   {
    "name": "Not Boring",
    "sections": [
-    "signals"
+    "signals",
+    "tech"
    ],
    "feed": "https://www.notboring.co/feed",
    "access": "free",
@@ -1073,16 +1098,18 @@
   {
    "name": "Construction Physics",
    "sections": [
-    "signals"
+    "signals",
+    "defence"
    ],
    "feed": "https://www.construction-physics.com/feed",
    "access": "free",
-   "tier": "commentary"
+   "tier": "expert"
   },
   {
    "name": "TechCrunch",
    "sections": [
-    "signals"
+    "signals",
+    "tech"
    ],
    "feed": "https://techcrunch.com/feed/",
    "access": "free",
@@ -1161,6 +1188,421 @@
    "gnews": "\"Global Water Intelligence\"",
    "access": "paywalled",
    "tier": "news"
+  },
+  {
+   "name": "Superintelligence newsletter",
+   "sections": [
+    "tech",
+    "signals"
+   ],
+   "access": "free",
+   "tier": "commentary",
+   "try": [
+    {
+     "page": "https://superintelligence.beehiiv.com/"
+    },
+    {
+     "gnews": "Superintelligence newsletter Kim Isenberg"
+    }
+   ]
+  },
+  {
+   "name": "Bloomberg Technology headlines",
+   "sections": [
+    "tech"
+   ],
+   "access": "paywalled",
+   "tier": "news",
+   "feed": "https://feeds.bloomberg.com/technology/news.rss"
+  },
+  {
+   "name": "The Information",
+   "sections": [
+    "tech",
+    "signals"
+   ],
+   "access": "paywalled",
+   "tier": "news",
+   "try": [
+    {
+     "feed": "https://www.theinformation.com/feed"
+    },
+    {
+     "gnews": "site:theinformation.com"
+    }
+   ]
+  },
+  {
+   "name": "Reuters technology (via Google News)",
+   "sections": [
+    "tech"
+   ],
+   "access": "free",
+   "tier": "news",
+   "gnews": "site:reuters.com technology"
+  },
+  {
+   "name": "TrendForce press centre",
+   "sections": [
+    "tech",
+    "signals"
+   ],
+   "access": "free",
+   "tier": "research",
+   "try": [
+    {
+     "page": "https://www.trendforce.com/presscenter/news"
+    },
+    {
+     "gnews": "TrendForce"
+    }
+   ]
+  },
+  {
+   "name": "DigiTimes Asia (via Google News)",
+   "sections": [
+    "tech",
+    "signals"
+   ],
+   "access": "paywalled",
+   "tier": "news",
+   "gnews": "site:digitimes.com"
+  },
+  {
+   "name": "Fabricated Knowledge",
+   "sections": [
+    "tech",
+    "signals"
+   ],
+   "access": "free",
+   "tier": "expert",
+   "feed": "https://www.fabricatedknowledge.com/feed"
+  },
+  {
+   "name": "Hugging Face daily papers",
+   "sections": [
+    "tech",
+    "signals"
+   ],
+   "access": "free",
+   "tier": "research",
+   "page": "https://huggingface.co/papers"
+  },
+  {
+   "name": "Indeed Hiring Lab",
+   "sections": [
+    "tech",
+    "us",
+    "au"
+   ],
+   "access": "free",
+   "tier": "research",
+   "try": [
+    {
+     "feed": "https://www.hiringlab.org/feed/"
+    },
+    {
+     "page": "https://www.hiringlab.org/"
+    }
+   ]
+  },
+  {
+   "name": "Australian Defence media releases",
+   "sections": [
+    "defence",
+    "au"
+   ],
+   "access": "free",
+   "tier": "primary",
+   "try": [
+    {
+     "page": "https://www.defence.gov.au/news-events/releases"
+    },
+    {
+     "gnews": "site:defence.gov.au"
+    }
+   ],
+   "fallback": "search"
+  },
+  {
+   "name": "Defence Connect",
+   "sections": [
+    "defence",
+    "au"
+   ],
+   "access": "free",
+   "tier": "news",
+   "try": [
+    {
+     "page": "https://www.defenceconnect.com.au/"
+    },
+    {
+     "gnews": "site:defenceconnect.com.au"
+    }
+   ]
+  },
+  {
+   "name": "Australian Defence Magazine",
+   "sections": [
+    "defence",
+    "au"
+   ],
+   "access": "free",
+   "tier": "news",
+   "try": [
+    {
+     "page": "https://www.australiandefence.com.au/news"
+    },
+    {
+     "gnews": "site:australiandefence.com.au"
+    }
+   ]
+  },
+  {
+   "name": "AusTender contract notices (via Google News)",
+   "sections": [
+    "defence",
+    "au",
+    "signals"
+   ],
+   "access": "free",
+   "tier": "primary",
+   "try": [
+    {
+     "page": "https://www.tenders.gov.au/cn/search"
+    },
+    {
+     "gnews": "AusTender contract awarded Defence"
+    }
+   ],
+   "fallback": "search"
+  },
+  {
+   "name": "War on the Rocks",
+   "sections": [
+    "defence"
+   ],
+   "access": "free",
+   "tier": "research",
+   "feed": "https://warontherocks.com/feed/"
+  },
+  {
+   "name": "CSIS (via Google News)",
+   "sections": [
+    "defence",
+    "china"
+   ],
+   "access": "free",
+   "tier": "research",
+   "gnews": "site:csis.org"
+  },
+  {
+   "name": "Department of Industry, Science and Resources",
+   "sections": [
+    "defence",
+    "au",
+    "commodities"
+   ],
+   "access": "free",
+   "tier": "primary",
+   "try": [
+    {
+     "page": "https://www.industry.gov.au/news"
+    },
+    {
+     "gnews": "site:industry.gov.au"
+    }
+   ]
+  },
+  {
+   "name": "Supply Chain Dive",
+   "sections": [
+    "defence"
+   ],
+   "access": "free",
+   "tier": "news",
+   "feed": "https://www.supplychaindive.com/feeds/news/"
+  },
+  {
+   "name": "Manufacturing Dive",
+   "sections": [
+    "defence"
+   ],
+   "access": "free",
+   "tier": "news",
+   "feed": "https://www.manufacturingdive.com/feeds/news/"
+  },
+  {
+   "name": "Splash247 (shipping)",
+   "sections": [
+    "defence",
+    "commodities"
+   ],
+   "access": "free",
+   "tier": "news",
+   "feed": "https://splash247.com/feed/"
+  },
+  {
+   "name": "Doomberg",
+   "sections": [
+    "energy",
+    "defence",
+    "signals"
+   ],
+   "access": "free",
+   "tier": "expert",
+   "feed": "https://doomberg.substack.com/feed"
+  },
+  {
+   "name": "Ed Conway, Material World",
+   "sections": [
+    "defence",
+    "commodities"
+   ],
+   "access": "free",
+   "tier": "expert",
+   "try": [
+    {
+     "feed": "https://edconway.substack.com/feed"
+    },
+    {
+     "gnews": "Ed Conway Sky News economics"
+    }
+   ]
+  },
+  {
+   "name": "CnEVPost",
+   "sections": [
+    "defence",
+    "energy",
+    "china",
+    "signals"
+   ],
+   "access": "free",
+   "tier": "news",
+   "feed": "https://cnevpost.com/feed/"
+  },
+  {
+   "name": "The Driven (AU EVs)",
+   "sections": [
+    "energy",
+    "au"
+   ],
+   "access": "free",
+   "tier": "news",
+   "feed": "https://thedriven.io/feed/"
+  },
+  {
+   "name": "Australian new-car sales (via Google News)",
+   "sections": [
+    "au",
+    "defence"
+   ],
+   "access": "free",
+   "tier": "news",
+   "gnews": "VFACTS new car sales Australia"
+  },
+  {
+   "name": "ARENA news",
+   "sections": [
+    "energy",
+    "au",
+    "signals"
+   ],
+   "access": "free",
+   "tier": "primary",
+   "try": [
+    {
+     "feed": "https://arena.gov.au/feed/"
+    },
+    {
+     "page": "https://arena.gov.au/news/"
+    }
+   ]
+  },
+  {
+   "name": "CEFC media releases",
+   "sections": [
+    "energy",
+    "au"
+   ],
+   "access": "free",
+   "tier": "primary",
+   "try": [
+    {
+     "page": "https://www.cefc.com.au/media/media-release/"
+    },
+    {
+     "gnews": "site:cefc.com.au"
+    }
+   ]
+  },
+  {
+   "name": "ASX company announcements",
+   "sections": [
+    "au",
+    "signals",
+    "all"
+   ],
+   "access": "free",
+   "tier": "primary",
+   "special": "asx",
+   "fallback": "search"
+  },
+  {
+   "name": "ClinicalTrials.gov phase 3 (industry)",
+   "sections": [
+    "health",
+    "signals"
+   ],
+   "access": "free",
+   "tier": "primary",
+   "special": "ctgov"
+  },
+  {
+   "name": "FDA press announcements",
+   "sections": [
+    "health",
+    "us"
+   ],
+   "access": "free",
+   "tier": "primary",
+   "try": [
+    {
+     "feed": "https://www.fda.gov/about-fda/contact-fda/stay-informed/rss-feeds/press-releases/rss.xml"
+    },
+    {
+     "gnews": "site:fda.gov press announcement"
+    }
+   ]
+  },
+  {
+   "name": "TGA news",
+   "sections": [
+    "health",
+    "au"
+   ],
+   "access": "free",
+   "tier": "primary",
+   "try": [
+    {
+     "page": "https://www.tga.gov.au/news/news"
+    },
+    {
+     "gnews": "site:tga.gov.au"
+    }
+   ]
+  },
+  {
+   "name": "Axios",
+   "sections": [
+    "us",
+    "tech",
+    "all"
+   ],
+   "access": "free",
+   "tier": "news",
+   "feed": "https://api.axios.com/feed/"
   }
  ]
 }
