@@ -1,0 +1,1155 @@
+{
+ "fetched_at_utc": "2026-12-03T01:43:43Z",
+ "window_hours": 48,
+ "summary": {
+  "sources": 55,
+  "ok": 39,
+  "items": 74
+ },
+ "sources": [
+  {
+   "name": "RBA media releases",
+   "sections": [
+    "au"
+   ],
+   "access": "free",
+   "home": "https://www.rba.gov.au/rss/rss-cb-media-releases.xml",
+   "status": "ok",
+   "note": "feed ok (1 entries)",
+   "seconds": 0.9,
+   "items": []
+  },
+  {
+   "name": "RBA speeches",
+   "sections": [
+    "au"
+   ],
+   "access": "free",
+   "home": "https://www.rba.gov.au/rss/rss-cb-speeches.xml",
+   "status": "ok",
+   "note": "feed ok (1 entries)",
+   "seconds": 0.6,
+   "items": []
+  },
+  {
+   "name": "ABS media releases",
+   "sections": [
+    "au"
+   ],
+   "access": "free",
+   "home": "https://www.abs.gov.au/media-centre/media-releases",
+   "status": "ok",
+   "note": "page ok, first run: 21 links saved as a baseline",
+   "seconds": 0.2,
+   "items": []
+  },
+  {
+   "name": "Australian Treasury",
+   "sections": [
+    "au"
+   ],
+   "access": "free",
+   "home": "https://treasury.gov.au/media-release",
+   "status": "ok",
+   "note": "page ok, first run: 10 links saved as a baseline",
+   "seconds": 0.8,
+   "items": []
+  },
+  {
+   "name": "Westpac IQ",
+   "sections": [
+    "au",
+    "commodities"
+   ],
+   "access": "free",
+   "home": "https://www.westpaciq.com.au/economics",
+   "status": "ok",
+   "note": "page ok, first run: 2 links saved as a baseline",
+   "seconds": 0.8,
+   "items": []
+  },
+  {
+   "name": "CommBank economic insights",
+   "sections": [
+    "au",
+    "commodities"
+   ],
+   "access": "free",
+   "home": "https://www.commbank.com.au/articles/newsroom.html",
+   "status": "ok",
+   "note": "page ok, first run: 10 links saved as a baseline",
+   "seconds": 0.6,
+   "items": []
+  },
+  {
+   "name": "e61 Institute",
+   "sections": [
+    "au"
+   ],
+   "access": "free",
+   "home": "https://e61.in/research/",
+   "status": "error",
+   "note": "ConnectionError: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))",
+   "seconds": 0.5,
+   "items": []
+  },
+  {
+   "name": "Grattan Institute",
+   "sections": [
+    "au",
+    "health"
+   ],
+   "access": "free",
+   "home": "https://grattan.edu.au/feed/",
+   "status": "ok",
+   "note": "feed ok (50 entries)",
+   "seconds": 8.7,
+   "items": []
+  },
+  {
+   "name": "Federal Reserve press releases",
+   "sections": [
+    "us"
+   ],
+   "access": "free",
+   "home": "https://www.federalreserve.gov/feeds/press_all.xml",
+   "status": "ok",
+   "note": "feed ok (20 entries)",
+   "seconds": 0.1,
+   "items": [
+    {
+     "title": "Federal Reserve Board finalizes rule that will allow U.S. banks and credit unions to use intermediaries to transfer funds through the FedNow® Service, the Federal Reserve’s instant payments infrastruc…",
+     "url": "https://www.federalreserve.gov/newsevents/pressreleases/other20261201a.htm",
+     "published": "2026-12-01T21:00:00+00:00",
+     "summary": "Federal Reserve Board finalizes rule that will allow U.S. banks and credit unions to use intermediaries to transfer funds through the FedNow® Service, the Federal Reserve’s instant payments infrastructure"
+    }
+   ]
+  },
+  {
+   "name": "Federal Reserve speeches",
+   "sections": [
+    "us"
+   ],
+   "access": "free",
+   "home": "https://www.federalreserve.gov/feeds/speeches.xml",
+   "status": "ok",
+   "note": "feed ok (15 entries)",
+   "seconds": 0.0,
+   "items": []
+  },
+  {
+   "name": "Goldman Sachs insights",
+   "sections": [
+    "us",
+    "signals"
+   ],
+   "access": "free",
+   "home": "https://www.goldmansachs.com/insights",
+   "status": "ok",
+   "note": "page ok, first run: 6 links saved as a baseline",
+   "seconds": 0.1,
+   "items": []
+  },
+  {
+   "name": "Goldman Sachs Exchanges",
+   "sections": [
+    "us",
+    "signals"
+   ],
+   "access": "free",
+   "home": "",
+   "status": "ok",
+   "note": "feed ok (654 entries); matched 'Exchanges'",
+   "seconds": 1.3,
+   "items": [
+    {
+     "title": "How AI Is Reshaping the Workplace at Goldman Sachs",
+     "url": "",
+     "published": "2026-12-02T13:00:00+00:00",
+     "summary": "Artificial intelligence (AI) is changing the nature of work at Goldman Sachs, say Chief Information Officer Marco Argenti and Global Head of Human Capital Management Jacqueline Arthur on the Exchanges podcast. Key takeaways: Technology and talent are one shared agenda at Goldman Sachs: Arthur says AI tools, skills, tra…"
+    }
+   ]
+  },
+  {
+   "name": "JPMorgan Eye on the Market",
+   "sections": [
+    "us",
+    "energy"
+   ],
+   "access": "free",
+   "home": "https://am.jpmorgan.com/us/en/asset-management/adv/insights/market-insights/eye-on-the-market/",
+   "status": "error",
+   "note": "HTTPError: 404 Client Error: Not Found for url: https://am.jpmorgan.com/us/en/asset-management/adv/404/",
+   "seconds": 0.6,
+   "items": []
+  },
+  {
+   "name": "Morgan Stanley Ideas",
+   "sections": [
+    "us",
+    "signals"
+   ],
+   "access": "free",
+   "home": "https://www.morganstanley.com/ideas",
+   "status": "ok",
+   "note": "page ok, first run: 15 links saved as a baseline",
+   "seconds": 0.5,
+   "items": []
+  },
+  {
+   "name": "Morgan Stanley Thoughts on the Market",
+   "sections": [
+    "us"
+   ],
+   "access": "free",
+   "home": "",
+   "status": "ok",
+   "note": "feed ok (1767 entries); matched 'Thoughts on the Market'",
+   "seconds": 10.2,
+   "items": [
+    {
+     "title": "U.S.-China Tech Tensions Move Into New Territory",
+     "url": "",
+     "published": "2026-12-02T22:30:00+00:00",
+     "summary": "Our Head of Public Policy Research Ariana Salvatore examines what Washington’s efforts to curb China’s access to advanced technology could mean for both countries. Read more insights from Morgan Stanley. ----- Transcript ----- Ariana Salvatore: Welcome to Thoughts on the Market. I'm Ariana Salvatore, Head of Public Pol…"
+    },
+    {
+     "title": "Can Robots Make America Build Again?",
+     "url": "",
+     "published": "2026-12-01T23:00:00+00:00",
+     "summary": "AI has an image problem in the U.S. Our Physical AI and Robotics Strategist Adam Jonas explains why robots might be AI’s best sales pitch yet. Listen to the episode here . ----- Transcript ----- Adam Jonas: Welcome to Thoughts on the Market. I'm Adam Jonas, Morgan Stanley's Physical AI and Robotics Strategist. Today, w…"
+    }
+   ]
+  },
+  {
+   "name": "KKR Insights",
+   "sections": [
+    "us",
+    "energy",
+    "signals"
+   ],
+   "access": "free",
+   "home": "https://www.kkr.com/insights",
+   "status": "ok",
+   "note": "page ok, first run: 4 links saved as a baseline",
+   "seconds": 0.7,
+   "items": []
+  },
+  {
+   "name": "HSBC Global Research insights",
+   "sections": [
+    "china"
+   ],
+   "access": "free",
+   "home": "https://www.gbm.hsbc.com/en-gb/insights",
+   "status": "ok",
+   "note": "page ok, first run: 5 links saved as a baseline",
+   "seconds": 0.8,
+   "items": []
+  },
+  {
+   "name": "Brookings",
+   "sections": [
+    "us",
+    "china"
+   ],
+   "access": "free",
+   "home": "https://www.brookings.edu/feed/",
+   "status": "error",
+   "note": "ValueError: feed has no entries",
+   "seconds": 0.2,
+   "items": []
+  },
+  {
+   "name": "Apollo Daily Spark (Torsten Slok)",
+   "sections": [
+    "us"
+   ],
+   "access": "free",
+   "home": "https://www.apolloacademy.com/the-daily-spark/",
+   "status": "ok",
+   "note": "page ok, first run: 14 links saved as a baseline",
+   "seconds": 1.1,
+   "items": []
+  },
+  {
+   "name": "Matt Levine, Money Stuff",
+   "sections": [
+    "us"
+   ],
+   "access": "Gmail",
+   "home": "https://www.bloomberg.com/account/newsletters/money-stuff",
+   "status": "error",
+   "note": "HTTPError: 403 Client Error: Forbidden for url: https://www.bloomberg.com/account/newsletters/money-stuff",
+   "seconds": 0.2,
+   "items": []
+  },
+  {
+   "name": "Odd Lots",
+   "sections": [
+    "us",
+    "commodities",
+    "signals"
+   ],
+   "access": "free",
+   "home": "",
+   "status": "ok",
+   "note": "feed ok (1317 entries); matched 'Odd Lots'",
+   "seconds": 3.1,
+   "items": []
+  },
+  {
+   "name": "Kyla Scanlon",
+   "sections": [
+    "us"
+   ],
+   "access": "free",
+   "home": "https://kyla.substack.com/feed",
+   "status": "ok",
+   "note": "feed ok (20 entries)",
+   "seconds": 0.7,
+   "items": []
+  },
+  {
+   "name": "Derek Thompson",
+   "sections": [
+    "us",
+    "health",
+    "signals"
+   ],
+   "access": "free",
+   "home": "https://www.derekthompson.org/feed",
+   "status": "ok",
+   "note": "feed ok (20 entries)",
+   "seconds": 0.4,
+   "items": []
+  },
+  {
+   "name": "Plain English with Derek Thompson",
+   "sections": [
+    "us",
+    "signals"
+   ],
+   "access": "free",
+   "home": "",
+   "status": "ok",
+   "note": "feed ok (423 entries); matched 'Plain English with Derek Thompson'",
+   "seconds": 1.7,
+   "items": [
+    {
+     "title": "Why Gen Z Hates the Economy",
+     "url": "",
+     "published": "2026-12-01T11:00:00+00:00",
+     "summary": "Gen Z is navigating a world defined by economic uncertainty, political disillusionment, and an increasingly metrics-driven culture. Writer and podcaster Kyla Scanlon joins Derek to unpack the anxieties shaping young Americans, from why young people voted so differently in the midterms to how they think about the econom…"
+    }
+   ]
+  },
+  {
+   "name": "Stan Druckenmiller (Duquesne 13F)",
+   "sections": [
+    "us",
+    "signals"
+   ],
+   "access": "free",
+   "home": "",
+   "status": "error",
+   "note": "HTTPError: 403 Client Error: Forbidden for url: https://data.sec.gov/submissions/CIK0001536411.json",
+   "seconds": 0.3,
+   "items": []
+  },
+  {
+   "name": "Stratechery",
+   "sections": [
+    "signals"
+   ],
+   "access": "free",
+   "home": "https://stratechery.com/feed/",
+   "status": "ok",
+   "note": "feed ok (10 entries)",
+   "seconds": 0.2,
+   "items": [
+    {
+     "title": "AWS re:Invent, Structural Security, Containing Agents",
+     "url": "https://stratechery.com/2026/aws-reinvent-structural-security-containing-agents/",
+     "published": "2026-12-02T11:00:00+00:00",
+     "summary": "AWS' big annual announcement was strikingly coherent about how to effectively deliver agentic computing; even better, it came with a new open weights model."
+    },
+    {
+     "title": "Eero Enterprise, The AI Software Paradigm, The Middle Way of AI Software Disruption",
+     "url": "https://stratechery.com/2026/eero-enterprise-the-ai-software-paradigm-the-middle-way-of-ai-software-disruption/",
+     "published": "2026-12-01T11:00:00+00:00",
+     "summary": "AI software will be fundamentally different than human-written software; the real market opportunity for the frontier labs is in being the first to deliver it."
+    }
+   ]
+  },
+  {
+   "name": "a16z",
+   "sections": [
+    "signals"
+   ],
+   "access": "free",
+   "home": "https://a16z.com/news-content/",
+   "status": "error",
+   "note": "ValueError: no article links found on page (may need JavaScript)",
+   "seconds": 0.9,
+   "items": []
+  },
+  {
+   "name": "a16z Podcast",
+   "sections": [
+    "signals"
+   ],
+   "access": "free",
+   "home": "",
+   "status": "ok",
+   "note": "feed ok (1000 entries); matched 'The a16z Show'",
+   "seconds": 9.9,
+   "items": [
+    {
+     "title": "Is AI Breaking Cryptography? What the Latest Results Actually Mean | a16z Frontier",
+     "url": "https://a16z.simplecast.com/episodes/is-ai-breaking-cryptography-what-the-latest-results-actually-mean-a16z-frontier-7s0721qq",
+     "published": "2026-12-02T19:02:25+00:00",
+     "summary": "Is AI about to break the cryptography protecting everything from bank accounts and software updates to military communications? Despite recent fears, the latest results don’t show that. But they do suggest that the way we prepare for cryptographic attacks needs to change. In this episode from the a16z Frontier Show, Ro…"
+    },
+    {
+     "title": "What Happens When Making the Game Becomes the Game? | Spawn",
+     "url": "https://a16z.simplecast.com/episodes/what-happens-when-making-the-game-becomes-the-game-spawn-ZB_dGw7H",
+     "published": "2026-12-01T11:00:00+00:00",
+     "summary": "What if making a game became part of playing it? a16z’s Anish Acharya and Josh Elman sit down with Spawn founder Jacob Sansbury and build a multiplayer game live, changing its world, rules, and mechanics simply by talking to an AI agent. Jacob explains how Spawn collapses the gap between building and playing, letting c…"
+    }
+   ]
+  },
+  {
+   "name": "ChinaTalk",
+   "sections": [
+    "china",
+    "signals"
+   ],
+   "access": "free",
+   "home": "https://www.chinatalk.media/feed",
+   "status": "ok",
+   "note": "feed ok (20 entries)",
+   "seconds": 1.5,
+   "items": [
+    {
+     "title": "The Indonesians Paid $1 to Open Claude Accounts for Chinese Strangers",
+     "url": "https://www.chinatalk.media/p/the-indonesians-paid-1-to-open-claude",
+     "published": "2026-12-02T10:50:26+00:00",
+     "summary": "Anthropic bans access to Claude from China. Sellers trek through Indonesian villages by motorcycle to find people willing to open accounts for Chinese users, for pay."
+    },
+    {
+     "title": "Winners from the ChinaTalk Essay Contest!",
+     "url": "https://www.chinatalk.media/p/winners-from-the-chinatalk-essay",
+     "published": "2026-12-01T11:58:28+00:00",
+     "summary": "+ DC meetup tmrw"
+    }
+   ]
+  },
+  {
+   "name": "Sinocism",
+   "sections": [
+    "china"
+   ],
+   "access": "free",
+   "home": "https://sinocism.com/feed",
+   "status": "ok",
+   "note": "feed ok (20 entries)",
+   "seconds": 0.5,
+   "items": [
+    {
+     "title": "Day 2 of Kim’s PRC visit; Premier Li’s 1+10 Dialogue; New Chemicals SOE; Nvidia-gate",
+     "url": "https://sinocism.com/p/day-2-of-kims-prc-visit-premier-lis",
+     "published": "2026-12-02T22:57:36+00:00",
+     "summary": "In this issue: 1. Day two of Kim’s PRC visit 2. 1+10 Dialogue 3. New specialty chemicals SOE 4. Another Central Committee member goes down 5. Nvidia-gate"
+    },
+    {
+     "title": "Kim-Xi meeting; Micro-drama rectification; Latest issue of Qiushi; Response to US business risk advisory",
+     "url": "https://sinocism.com/p/kim-xi-meeting-micro-drama-rectification",
+     "published": "2026-12-01T23:06:55+00:00",
+     "summary": "Kim Jong Un arrived in Beijing for a state visit, and after a welcome ceremony held talks with Xi Jinping. In this issue: 1. Xi meets North Korean leader 2. Xi’s other Tuesday meetings 3. PRC not pleased with US government business risk advisory 4. Micro-drama rectification 5. Latest issue of Qiushi"
+    }
+   ]
+  },
+  {
+   "name": "Kevin Rudd / Asia Society Center for China Analysis",
+   "sections": [
+    "china"
+   ],
+   "access": "free",
+   "home": "https://asiasociety.org/policy-institute/center-china-analysis",
+   "status": "error",
+   "note": "ValueError: no article links found on page (may need JavaScript)",
+   "seconds": 0.6,
+   "items": []
+  },
+  {
+   "name": "Trivium China podcast",
+   "sections": [
+    "china"
+   ],
+   "access": "free",
+   "home": "",
+   "status": "ok",
+   "note": "feed ok (97 entries); matched 'The Trivium China Podcast'",
+   "seconds": 1.0,
+   "items": []
+  },
+  {
+   "name": "MERICS",
+   "sections": [
+    "china"
+   ],
+   "access": "free",
+   "home": "https://merics.org/en/analysis",
+   "status": "ok",
+   "note": "page ok, first run: 1 links saved as a baseline",
+   "seconds": 1.1,
+   "items": []
+  },
+  {
+   "name": "Lowy Institute, The Interpreter",
+   "sections": [
+    "china",
+    "au"
+   ],
+   "access": "free",
+   "home": "https://www.lowyinstitute.org/the-interpreter",
+   "status": "error",
+   "note": "ValueError: no article links found on page (may need JavaScript)",
+   "seconds": 0.9,
+   "items": []
+  },
+  {
+   "name": "IEA news",
+   "sections": [
+    "energy"
+   ],
+   "access": "free",
+   "home": "https://www.iea.org/news",
+   "status": "error",
+   "note": "HTTPError: 403 Client Error: Forbidden for url: https://www.iea.org/news",
+   "seconds": 0.1,
+   "items": []
+  },
+  {
+   "name": "US EIA Today in Energy",
+   "sections": [
+    "energy"
+   ],
+   "access": "free",
+   "home": "https://www.eia.gov/rss/todayinenergy.xml",
+   "status": "ok",
+   "note": "feed ok (14 entries)",
+   "seconds": 0.3,
+   "items": [
+    {
+     "title": "Nevada relies on neighboring states for its transport fuels",
+     "url": "https://www.eia.gov/todayinenergy/detail.php?id=68546",
+     "published": "2026-12-02T14:00:00+00:00",
+     "summary": "Nevada relies on neighboring states to supply its markets with transportation fuels such as gasoline and distillate fuel oil, which is primarily diesel. With only one relatively small refinery, the state's major metropolitan areas are primarily supplied with pipeline fuel shipments from California and Utah."
+    },
+    {
+     "title": "Hawaii imports fuel to supplement its lone oil refinery",
+     "url": "https://www.eia.gov/todayinenergy/detail.php?id=68545",
+     "published": "2026-12-01T14:00:00+00:00",
+     "summary": "Hawaii has limited in-state refining capacity and is geographically isolated, making it reliant on maritime movements to import crude oil and transportation fuels, particularly jet fuel. Marine movements aren't just critical for supplying the state—they also move transportation fuels between islands."
+    }
+   ]
+  },
+  {
+   "name": "AEMO media releases",
+   "sections": [
+    "energy"
+   ],
+   "access": "free",
+   "home": "https://aemo.com.au/newsroom/media-release",
+   "status": "error",
+   "note": "HTTPError: 403 Client Error: Forbidden for url: https://www.aemo.com.au/newsroom/media-release",
+   "seconds": 0.3,
+   "items": []
+  },
+  {
+   "name": "Ember",
+   "sections": [
+    "energy"
+   ],
+   "access": "free",
+   "home": "https://ember-energy.org/latest-insights/",
+   "status": "error",
+   "note": "ValueError: no article links found on page (may need JavaScript)",
+   "seconds": 0.8,
+   "items": []
+  },
+  {
+   "name": "Resources and Energy Quarterly",
+   "sections": [
+    "commodities"
+   ],
+   "access": "free",
+   "home": "https://www.industry.gov.au/publications/resources-and-energy-quarterly",
+   "status": "error",
+   "note": "ReadTimeout: HTTPSConnectionPool(host='www.industry.gov.au', port=443): Read timed out. (read timeout=25)",
+   "seconds": 25.3,
+   "items": []
+  },
+  {
+   "name": "STAT News",
+   "sections": [
+    "health"
+   ],
+   "access": "free",
+   "home": "https://www.statnews.com/feed/",
+   "status": "ok",
+   "note": "feed ok (20 entries)",
+   "seconds": 0.1,
+   "items": [
+    {
+     "title": "CDC director says agency will release plan to regain U.S. measles elimination status",
+     "url": "https://www.statnews.com/2026/12/02/cdc-director-measles-elimination-status-remarks/?utm_campaign=rss",
+     "published": "2026-12-02T22:59:42+00:00",
+     "summary": "The CDC director said the agency would soon release a plan aimed at regaining measles elimination status in the United States."
+    },
+    {
+     "title": "Kennedy’s definition of ultra-processed foods is here at last",
+     "url": "https://www.statnews.com/2026/12/02/ultra-processed-food-definition-maha-movement-rfk-jr/?utm_campaign=rss",
+     "published": "2026-12-02T22:08:36+00:00",
+     "summary": "After false starts and fierce opposition from the food industry, the Trump administration released the federal government’s first-ever definition of ultra-processed foods."
+    },
+    {
+     "title": "STAT+: RSNA 2026: FDA on generative AI in radiology, legal risks, and whole-body MRI anxiety",
+     "url": "https://www.statnews.com/2026/12/02/rsna-fda-generative-ai-radiology-liability-whole-body-mri-anxiety/?utm_campaign=rss",
+     "published": "2026-12-02T20:23:44+00:00",
+     "summary": "In this edition of STAT's RSNA in 30 Seconds newsletter: FDA's approach to generative AI, legal liability, and the latest on whole body MRIs."
+    },
+    {
+     "title": "How STAT got inside Epic Systems",
+     "url": "https://www.statnews.com/2026/12/02/stat-epic-systems-investigation-inside-look/?utm_campaign=rss",
+     "published": "2026-12-02T18:00:34+00:00",
+     "summary": "STAT reporters uncovered inside details about how one of health care’s most secretive, and influential, companies operates. Here's how they did it."
+    },
+    {
+     "title": "STAT+: Health care has an AI codemaxxing problem. Will penalizing doctors fix it?",
+     "url": "https://www.statnews.com/2026/12/02/will-penalizing-doctors-fix-healthcare-codemaxxing-problem-ai-prognosis/?utm_campaign=rss",
+     "published": "2026-12-02T15:00:10+00:00",
+     "summary": "In this edition of STAT's AI Prognosis: Tackling AI-driven coding inflation, ChatGPT's health privacy surprise, and more health AI news."
+    },
+    {
+     "title": "STAT+: Pharmalittle: We’re reading about mixed results for an AbbVie drug, Capricor challenging the FDA, and more",
+     "url": "https://www.statnews.com/pharmalot/2026/12/02/abbvie-psychedelic-mixed-results-capricor-challenges-fda/?utm_campaign=rss",
+     "published": "2026-12-02T14:14:49+00:00",
+     "summary": "AbbVie reported mixed efficacy signals from a mid-stage study of its experimental psychedelic depression drug bretisilocin"
+    },
+    {
+     "title": "Bipartisan group of lawmakers oppose Medicare pay cut for doctors",
+     "url": "https://www.statnews.com/2026/12/02/health-news-bipartisan-lawmakers-oppose-medicare-pay-cut-for-doctors/?utm_campaign=rss",
+     "published": "2026-12-02T12:55:43+00:00",
+     "summary": "A bipartisan group of senators is pushing to stop a scheduled Medicare pay cut for doctors, according to a draft letter reviewed by STAT."
+    },
+    {
+     "title": "STAT+: CatalYm, whose experimental cancer drug is being closely watched, raises $153 million",
+     "url": "https://www.statnews.com/2026/12/02/catalym-visugromab-fundraising-cancer-drug-trials/?utm_campaign=rss",
+     "published": "2026-12-02T12:00:00+00:00",
+     "summary": "The biotech CatalYm said it had raised roughly $153 million in new funding to cover new trials for its closely watched experimental cancer medicine."
+    },
+    {
+     "title": "STAT+: How Shaq’s company piggybacked onto a $16 million Medicaid contract",
+     "url": "https://www.statnews.com/2026/12/02/how-states-use-piggyback-contracts-medicaid-work-rules/?utm_campaign=rss",
+     "published": "2026-12-02T09:30:00+00:00",
+     "summary": "States are bypassing standard bidding practices and using piggyback contracts in their race to develop new compliance systems for Medicaid work."
+    },
+    {
+     "title": "Opinion: Medical AI benchmarks are a mess. Here’s what should change",
+     "url": "https://www.statnews.com/2026/12/02/medical-ai-benchmarks-taxonomy-stanford-medhelm-consortium/?utm_campaign=rss",
+     "published": "2026-12-02T09:30:00+00:00",
+     "summary": "“In lieu of clarity, medical AI has a sprawling, incoherent patchwork of scores,” write Simar Bajaj and Nigam Shah."
+    },
+    {
+     "title": "Opinion: What the White House gets right about fixing American science",
+     "url": "https://www.statnews.com/2026/12/02/white-house-science-report-training-scientists-phds-incentives/?utm_campaign=rss",
+     "published": "2026-12-02T09:30:00+00:00",
+     "summary": "“Rather than being empowered to reimagine the scientific system, we were taught to endure it,” three Ph.D.s write."
+    },
+    {
+     "title": "Narrowing vaccine exemptions is an obvious answer to the measles surge. Or would it provoke a backlash?",
+     "url": "https://www.statnews.com/2026/12/02/measles-elimination-status-school-vaccine-exemptions/?utm_campaign=rss",
+     "published": "2026-12-02T09:30:00+00:00",
+     "summary": "Pushing tighter vaccine mandates could further sow distrust and serve as a recruiting tool for the anti-vaccine movement."
+    }
+   ]
+  },
+  {
+   "name": "Endpoints News",
+   "sections": [
+    "health"
+   ],
+   "access": "free",
+   "home": "https://endpts.com/feed/",
+   "status": "ok",
+   "note": "feed ok (24 entries)",
+   "seconds": 0.3,
+   "items": [
+    {
+     "title": "How Luke Miels is driving dealmaking at GSK",
+     "url": "https://endpoints.news/how-luke-miels-is-driving-dealmaking-at-gsk/",
+     "published": "2026-12-02T17:01:21+00:00",
+     "summary": "GSK expects to be at least as active in dealmaking next year as it has been in 2026, its business development chief said. That's been driven in large part by CEO Luke Miels, who took ..."
+    },
+    {
+     "title": "BBOT's stock sinks on KRAS info; Boehringer, Gates Ventures lead new consortium",
+     "url": "https://endpoints.news/bbots-stock-sinks-on-kras-info-boehringer-gates-ventures-lead-new-consortium/",
+     "published": "2026-12-02T16:37:35+00:00",
+     "summary": "Plus news about Premji Invest, Gilead, Genesis Molecular AI and Novo. BBOT’s RAS data: Analysts and investors weren't impressed with the early data BridgeBio Oncology Therapeutics provided Monday about its oral ..."
+    },
+    {
+     "title": "Q&A: Chronicle Bio CEO Fidji Simo on tackling POTS, ME/CFS, long Covid",
+     "url": "https://endpoints.news/qa-chronicle-bio-ceo-fidji-simo-on-tackling-pots-me-cfs-long-covid/",
+     "published": "2026-12-02T14:00:31+00:00",
+     "summary": "This summer, Fidji Simo’s tech career took a backseat to her illness. Diagnosed in 2019 with POTS, or postural orthostatic tachycardia syndrome, Simo was able to balance her illness with high-pressure jobs for a time ..."
+    },
+    {
+     "title": "CatalYm collects $153M for cancer cachexia competition with Pfizer",
+     "url": "https://endpoints.news/catalym-collects-153m-for-cancer-cachexia-competition-with-pfizer/",
+     "published": "2026-12-02T12:00:25+00:00",
+     "summary": "A single-drug German biotech with 70 employees is betting it can keep pace with Pfizer in cancer cachexia — and it just raised €140.8 million ($153 million) to try. CatalYm's Series E marked the industry's second ..."
+    },
+    {
+     "title": "Alterome lines up $140M Series C as KRAS momentum builds",
+     "url": "https://endpoints.news/alterome-lines-up-140m-series-c-as-kras-momentum-builds/",
+     "published": "2026-12-02T12:00:17+00:00",
+     "summary": "Alterome Therapeutics is cashing in on momentum from last month's Phase 1/1b cancer data and broader excitement for the RAS and KRAS field generated by Revolution Medicines' landmark therapy Rasonque. New and ..."
+    },
+    {
+     "title": "Argenx reports Phase 3 empasiprubart data in multifocal motor neuropathy",
+     "url": "https://endpoints.news/argenx-reports-phase-3-empasiprubart-data-in-multifocal-motor-neuropathy/",
+     "published": "2026-12-02T11:20:29+00:00",
+     "summary": "Vyvgart maker argenx could get its second drug approved after its therapy for a rare neurological condition succeeded in a Phase 3 trial. The drugmaker said in a ..."
+    },
+    {
+     "title": "Lundbeck scores Phase 3 win for epilepsy drug from Longboard",
+     "url": "https://endpoints.news/lundbeck-scores-phase-3-win-for-epilepsy-drug-from-longboard/",
+     "published": "2026-12-01T19:22:14+00:00",
+     "summary": "Lundbeck’s 2024 acquisition of Longboard Pharmaceuticals for $2.6 billion, twice as much as initially offered, led to a Phase 3 success on Tuesday in a set of epilepsy conditions. The Danish ..."
+    },
+    {
+     "title": "DEA permanently eases virtual prescribing of controlled substances",
+     "url": "https://endpoints.news/dea-permanently-eases-virtual-prescribing-of-controlled-substances/",
+     "published": "2026-12-01T18:39:55+00:00",
+     "summary": "The Drug Enforcement Administration on Monday issued a rule that gives certain healthcare providers a pathway to prescribing controlled medications through telehealth without first seeing a patient in person. But the rule also dropped several ..."
+    },
+    {
+     "title": "Drug pricing protections are starting to show up in pharma licensing deals",
+     "url": "https://endpoints.news/drug-pricing-protections-are-starting-to-show-up-in-pharma-licensing-deals/",
+     "published": "2026-12-01T18:03:03+00:00",
+     "summary": "President Donald Trump’s \"most favored nation\" (MFN) pricing policy, which seeks to lower US drug prices by tying them to prices paid in other countries, including those paid in Europe, is complicating licensing negotiations between ..."
+    },
+    {
+     "title": "Is AI care the new telehealth?",
+     "url": "https://endpoints.news/is-ai-care-the-new-telehealth/",
+     "published": "2026-12-01T17:17:55+00:00",
+     "summary": "We’ve talked a lot this year about AI doctors — AI systems that treat patient ailments, in place of (or at least in addition to) human clinicians. But every so often, I catch myself thinking: Are ..."
+    },
+    {
+     "title": "Former BeOne exec builds new cancer biotech in up to $1.2B China deal",
+     "url": "https://endpoints.news/former-beone-exec-builds-new-cancer-biotech-in-up-to-1-2b-china-deal/",
+     "published": "2026-12-01T16:03:30+00:00",
+     "summary": "Yet another biotech is taking root with an experimental medicine from the R&D labs of China's burgeoning drug development industry. San Carlos, CA-based Bravera Bio is the latest to form, inking an up to $1.19 ..."
+    },
+    {
+     "title": "Lilly's latest AI biotech deal; J&J's Icotyde performs well against Crohn's",
+     "url": "https://endpoints.news/lillys-latest-ai-biotech-deal-jjs-icotyde-performs-well-against-crohns/",
+     "published": "2026-12-01T15:35:45+00:00",
+     "summary": "Plus news about Vaxcyte. Eli Lilly partners with AI-focused biotech: Lilly has entered a “multi-target” discovery and development deal with Biolojic Design, an Israel-based biotech using AI to design multi-specific antibodies ..."
+    }
+   ]
+  },
+  {
+   "name": "In the Pipeline (Derek Lowe)",
+   "sections": [
+    "health"
+   ],
+   "access": "free",
+   "home": "https://www.science.org/blogs/pipeline",
+   "status": "error",
+   "note": "HTTPError: 403 Client Error: Forbidden for url: https://www.science.org/blogs/pipeline",
+   "seconds": 0.0,
+   "items": []
+  },
+  {
+   "name": "Bureau of Meteorology",
+   "sections": [
+    "water"
+   ],
+   "access": "free",
+   "home": "https://media.bom.gov.au/releases/",
+   "status": "error",
+   "note": "HTTPError: 403 Client Error: Forbidden for url: https://beta.bom.gov.au/news-and-media",
+   "seconds": 0.6,
+   "items": []
+  },
+  {
+   "name": "Murray-Darling Basin Authority",
+   "sections": [
+    "water"
+   ],
+   "access": "free",
+   "home": "https://www.mdba.gov.au/news-and-events/newsroom",
+   "status": "error",
+   "note": "HTTPError: 405 Client Error: Not Allowed for url: https://www.mdba.gov.au/news-and-events/newsroom",
+   "seconds": 0.3,
+   "items": []
+  },
+  {
+   "name": "Circle of Blue",
+   "sections": [
+    "water"
+   ],
+   "access": "free",
+   "home": "https://www.circleofblue.org/feed/",
+   "status": "ok",
+   "note": "feed ok (12 entries)",
+   "seconds": 0.9,
+   "items": [
+    {
+     "title": "Michigan has ignored faulty septic systems for decades. The bill is coming due",
+     "url": "https://www.circleofblue.org/2026/great-lakes/michigan-has-ignored-faulty-septic-systems-for-decades-the-bill-is-coming-due/",
+     "published": "2026-12-02T20:02:40+00:00",
+     "summary": "This story was originally published by Bridge Michigan, a nonprofit and nonpartisan news organization. To get regular coverage from Bridge Michigan, sign up for a free Bridge Michigan newsletter here. After years fixing septic systems in a state that does little to regulate them, it’s hard to gross out Rick Throop. But…"
+    },
+    {
+     "title": "Michigan rivers befouled by sewage, as deadlines to fix problems come and go",
+     "url": "https://www.circleofblue.org/2026/great-lakes/michigan-rivers-befouled-by-sewage-as-deadlines-to-fix-problems-come-and-go/",
+     "published": "2026-12-02T19:25:40+00:00",
+     "summary": "This story was originally published by Bridge Michigan, a nonprofit and nonpartisan news organization. To get regular coverage from Bridge Michigan, sign up for a free Bridge Michigan newsletter here. When Nicky Marcot bought land on the Rouge River for an urban farm in 2006, she imagined tending backyard crops while h…"
+    },
+    {
+     "title": "Pure Michigan has a poop problem: Dangerous fecal levels befoul 3 of 4 rivers",
+     "url": "https://www.circleofblue.org/2026/great-lakes/pure-michigan-has-a-poop-problem-dangerous-fecal-levels-befoul-3-of-4-rivers/",
+     "published": "2026-12-02T19:25:13+00:00",
+     "summary": "This story was originally published by Bridge Michigan, a nonprofit and nonpartisan news organization. To get regular coverage from Bridge Michigan, sign up for a free Bridge Michigan newsletter here. Rachel Cuschieri-Murray loves the Grand River, which she calls a “precious gift.” The state’s longest river flows 252 m…"
+    }
+   ]
+  },
+  {
+   "name": "Citrini Research",
+   "sections": [
+    "signals"
+   ],
+   "access": "free",
+   "home": "https://www.citriniresearch.com/feed",
+   "status": "ok",
+   "note": "feed ok (20 entries)",
+   "seconds": 1.3,
+   "items": []
+  },
+  {
+   "name": "SemiAnalysis",
+   "sections": [
+    "signals"
+   ],
+   "access": "free",
+   "home": "https://newsletter.semianalysis.com/feed",
+   "status": "ok",
+   "note": "feed ok (20 entries)",
+   "seconds": 3.9,
+   "items": []
+  },
+  {
+   "name": "Epoch AI",
+   "sections": [
+    "signals"
+   ],
+   "access": "free",
+   "home": "https://epoch.ai/latest",
+   "status": "ok",
+   "note": "found feed https://epoch.ai/atom.xml; feed ok (50 entries)",
+   "seconds": 0.5,
+   "items": []
+  },
+  {
+   "name": "Exponential View",
+   "sections": [
+    "signals"
+   ],
+   "access": "free",
+   "home": "https://www.exponentialview.co/feed",
+   "status": "ok",
+   "note": "feed ok (20 entries)",
+   "seconds": 0.7,
+   "items": [
+    {
+     "title": "🗞️ The Substack bears are wrong",
+     "url": "https://www.exponentialview.co/p/the-substack-bears-are-wrong",
+     "published": "2026-12-01T19:53:54+00:00",
+     "summary": "Business isn’t easy.... but then again it isn’t meant to be."
+    }
+   ]
+  },
+  {
+   "name": "ASPI The Strategist",
+   "sections": [
+    "signals",
+    "china"
+   ],
+   "access": "free",
+   "home": "https://www.aspistrategist.org.au/feed/",
+   "status": "ok",
+   "note": "feed ok (100 entries)",
+   "seconds": 0.9,
+   "items": [
+    {
+     "title": "Australia’s intelligence watchdogs are understaffed, just as their remit grows",
+     "url": "https://www.aspistrategist.org.au/australias-intelligence-watchdogs-are-understaffed-just-as-their-remit-grows/",
+     "published": "2026-12-02T19:00:27+00:00",
+     "summary": "Two of Australia’s key oversight bodies responsible for overseeing Australia’s National Intelligence Community (NIC) are still reporting problems with understaffing and resourcing. These are the Office of the Inspector-General of Intelligence and Security (IGIS) and ..."
+    },
+    {
+     "title": "Australia shouldn’t let AI build its own successors",
+     "url": "https://www.aspistrategist.org.au/australia-shouldnt-let-ai-build-its-own-successors/",
+     "published": "2026-12-02T04:31:29+00:00",
+     "summary": "Artificial intelligence companies say they might be able to fully automate research and development by next year, meaning machines would build the next generation of machines without human involvement. They also say they don’t know ..."
+    },
+    {
+     "title": "Mind the lags: strategic thinking must discard outdated assumptions",
+     "url": "https://www.aspistrategist.org.au/mind-the-lags-strategic-thinking-must-discard-outdated-assumptions/",
+     "published": "2026-12-02T00:00:09+00:00",
+     "summary": "At the November launch of the report of the AUKUS Public Inquiry, former defence chief Admiral (Retired) Chris Barrie recalled travelling through China with a senior People’s Liberation Army commander around a quarter of a ..."
+    },
+    {
+     "title": "Beyond sensors: the Philippines needs help in exploiting maritime surveillance data",
+     "url": "https://www.aspistrategist.org.au/beyond-sensors-the-philippines-needs-help-in-exploiting-maritime-surveillance-data/",
+     "published": "2026-12-01T19:00:36+00:00",
+     "summary": "The Philippine Coast Guard needs data systems that turn what it sees at sea into decisions. Australia has a direct stake in this, and should therefore make surveillance-data collation and distribution a part of the ..."
+    },
+    {
+     "title": "A Bluebottle trial in the South China Sea would benefit Australia and Vietnam",
+     "url": "https://www.aspistrategist.org.au/a-bluebottle-trial-in-the-south-china-sea-would-benefit-australia-and-vietnam/",
+     "published": "2026-12-01T04:32:27+00:00",
+     "summary": "Australia should offer Vietnam a trial of Ocius Bluebottle surveillance boats to build on its fisheries enforcement cooperation in Southeast Asia. This would help Canberra assess how its uncrewed surface vehicle Bluebottle’s capabilities can contribute ..."
+    }
+   ]
+  },
+  {
+   "name": "NYT Business",
+   "sections": [
+    "us",
+    "all"
+   ],
+   "access": "NYT",
+   "home": "https://rss.nytimes.com/services/xml/rss/nyt/Business.xml",
+   "status": "ok",
+   "note": "feed ok (50 entries)",
+   "seconds": 0.3,
+   "items": [
+    {
+     "title": "To Pay Off Debt, Trump Media Turns to Staunch Ally: Crypto Companies",
+     "url": "https://www.nytimes.com/2026/12/02/business/trump-media-loans-coinbaise-blockchain.html",
+     "published": "2026-12-03T00:32:08+00:00",
+     "summary": "Truth Social’s parent company said it had taken out $450 million in loans from Coinbase and Blockchain.com"
+    },
+    {
+     "title": "What Are Warren Buffett’s Berkshire Hathaway Brands? Heinz, Duracell and More",
+     "url": "https://www.nytimes.com/2026/12/02/business/dealbook/warren-buffett-berkshire-hathaway-deals.html",
+     "published": "2026-12-02T21:32:40+00:00",
+     "summary": "From ketchup to batteries to insurance, Berkshire Hathaway, Mr. Buffett’s firm, invested in or took over dozens of companies."
+    },
+    {
+     "title": "Richard Weize Has Died. He Made Music History, One Boxed Set at a Time.",
+     "url": "https://www.nytimes.com/2026/12/02/arts/music/richard-weize-dead.html",
+     "published": "2026-12-02T20:17:31+00:00",
+     "summary": "A burly German in overalls, he issued collections of rare recordings by artists like Johnny Cash and Dolly Parton."
+    },
+    {
+     "title": "Warren Buffett Didn’t Need His Name on a Building",
+     "url": "https://www.nytimes.com/2026/12/02/business/warren-buffett-philanthropy.html",
+     "published": "2026-12-02T21:43:41+00:00",
+     "summary": "He was one of the most munificent donors, but believed that you could give away your money without having to build a monument to yourself."
+    },
+    {
+     "title": "The Most Glaring Contradiction in Jensen Huang’s Interview With Congress",
+     "url": "https://www.nytimes.com/2026/12/02/business/economy/jensen-huang-testimony-contradiction.html",
+     "published": "2026-12-02T19:55:39+00:00",
+     "summary": "Lawmakers shared revelations from the Nvidia chief executive’s interview on Tuesday. The most notable was the lack of knowledge he professed about a key customer accused of smuggling its chips."
+    },
+    {
+     "title": "U.S. Population to Shrink in 2026 From Reduced Immigration, Report Finds",
+     "url": "https://www.nytimes.com/2026/12/02/us/us-population-decline-immigration-report.html",
+     "published": "2026-12-02T18:29:43+00:00",
+     "summary": "The shift, though small, could have profound implications for the country’s self-image, economy and global standing if sustained in the years ahead."
+    },
+    {
+     "title": "California Judge Likely to Rule Against Tesla in Racism Case",
+     "url": "https://www.nytimes.com/2026/12/02/business/tesla-california-racism-verdict.html",
+     "published": "2026-12-02T18:17:48+00:00",
+     "summary": "A judge indicated he was likely to find that the company tolerated abusive behavior and discrimination at its factory in the San Francisco Bay Area."
+    },
+    {
+     "title": "Ford Recalls 700,000 Vehicles Over Carbon Monoxide Safety Defect",
+     "url": "https://www.nytimes.com/2026/12/02/business/ford-bronco-recall-exhaust.html",
+     "published": "2026-12-02T19:14:52+00:00",
+     "summary": "A problem with some Escape and Bronco Sport vehicles can allow toxic exhaust fumes into cars and may be linked to two deaths."
+    },
+    {
+     "title": "More Jobs and Fewer Immigrants Are Reshaping the Labor Market",
+     "url": "https://www.nytimes.com/2026/12/02/business/economy/jobs-immigrants-us.html",
+     "published": "2026-12-02T18:53:17+00:00",
+     "summary": "Opposing forces could be good for some workers, even as they lead to shortages in critical sectors."
+    },
+    {
+     "title": "Kalshi Blocks Sports Betting by Users Under 21 in New York",
+     "url": "https://www.nytimes.com/2026/12/02/business/kalshi-sports-betting-new-york.html",
+     "published": "2026-12-02T19:16:33+00:00",
+     "summary": "The state became the first to win a concession from the prediction market to limit sports betting for those aged 18 to 20 amid an escalating legal battle."
+    },
+    {
+     "title": "Warren Buffett and Bill Gates: Mismatched Billionaires, Fast Friends",
+     "url": "https://www.nytimes.com/2026/12/02/business/warren-buffett-bill-gates.html",
+     "published": "2026-12-02T18:55:47+00:00",
+     "summary": "Their bond, forged at a party in 1991, endured for decades although it was tested in recent years amid revelations of Mr. Gates’s ties to Jeffrey Epstein."
+    },
+    {
+     "title": "After Spain’s Election, ‘Uncertain Moment’ for Clean Energy Boom",
+     "url": "https://www.nytimes.com/2026/12/02/business/spain-solar-wind-election.html",
+     "published": "2026-12-02T15:56:14+00:00",
+     "summary": "The prime minister, Pedro Sánchez, oversaw one of Europe’s most aggressive moves to clean power. Now, questions are emerging about a prospective conservative government’s policies."
+    }
+   ]
+  },
+  {
+   "name": "NYT Economy",
+   "sections": [
+    "us",
+    "all"
+   ],
+   "access": "NYT",
+   "home": "https://rss.nytimes.com/services/xml/rss/nyt/Economy.xml",
+   "status": "ok",
+   "note": "feed ok (20 entries)",
+   "seconds": 0.2,
+   "items": [
+    {
+     "title": "The Most Glaring Contradiction in Jensen Huang’s Interview With Congress",
+     "url": "https://www.nytimes.com/2026/12/02/business/economy/jensen-huang-testimony-contradiction.html",
+     "published": "2026-12-02T19:55:39+00:00",
+     "summary": "Lawmakers shared revelations from the Nvidia chief executive’s interview on Tuesday. The most notable was the lack of knowledge he professed about a key customer accused of smuggling its chips."
+    },
+    {
+     "title": "More Jobs and Fewer Immigrants Are Reshaping the Labor Market",
+     "url": "https://www.nytimes.com/2026/12/02/business/economy/jobs-immigrants-us.html",
+     "published": "2026-12-02T18:53:17+00:00",
+     "summary": "Opposing forces could be good for some workers, even as they lead to shortages in critical sectors."
+    },
+    {
+     "title": "Lutnick Plans to Testify on Nvidia as Trump Expresses His Support",
+     "url": "https://www.nytimes.com/2026/12/01/business/economy/lutnick-nvidia-testify.html",
+     "published": "2026-12-02T23:15:54+00:00",
+     "summary": "Commerce Secretary Howard Lutnick is set to testify before a Senate committee under oath but behind closed doors on Dec. 17, reversing an earlier refusal."
+    },
+    {
+     "title": "Senate Republicans Advance Trump Ally for Federal Watchdog Role at G.A.O.",
+     "url": "https://www.nytimes.com/2026/12/01/us/politics/senate-republicans-trump-ally-gao.html",
+     "published": "2026-12-01T17:45:36+00:00",
+     "summary": "A key committee vote on Tuesday opened the door for the Senate to confirm Eric Ueland, a senior White House aide, for a key role overseeing the Trump administration."
+    }
+   ]
+  },
+  {
+   "name": "FT headlines",
+   "sections": [
+    "all"
+   ],
+   "access": "paywalled",
+   "home": "https://www.ft.com/rss/home",
+   "status": "ok",
+   "note": "feed ok (10 entries)",
+   "seconds": 0.6,
+   "items": [
+    {
+     "title": "Huang vows to ‘keep national security in mind’ after Washington grilling",
+     "url": "https://www.ft.com/content/e41fe9b1-faff-46c3-ba13-14d5a4b13dbb?syn-25a6b1a6=1",
+     "published": "2026-12-02T21:01:18+00:00",
+     "summary": "Top Republican says Nvidia boss was ‘very naive’ about China espionage as Congress demands details of affair with alleged spy"
+    },
+    {
+     "title": "Tim Teter: Nvidia’s Washington ‘fixer’ under fire on Capitol Hill",
+     "url": "https://www.ft.com/content/3b61c0c4-b3b6-4826-bbbb-1874c034e900?syn-25a6b1a6=1",
+     "published": "2026-12-02T11:17:40+00:00",
+     "summary": "Chip group’s general counsel faces questions over Jensen Huang’s affairs and suspected chip smuggling by Nvidia customers"
+    },
+    {
+     "title": "The six deals that shaped Buffett’s career",
+     "url": "https://www.ft.com/content/cc037ac6-3cc3-43bd-b759-a81a58722028?syn-25a6b1a6=1",
+     "published": "2026-12-02T07:33:28+00:00",
+     "summary": "How the billionaire’s savvy dealmaking built Berkshire Hathaway into an empire"
+    },
+    {
+     "title": "Death of a law firm",
+     "url": "https://www.ft.com/content/e907ea7c-d744-428c-a99e-29020f55d819?syn-25a6b1a6=1",
+     "published": "2026-12-02T05:00:03+00:00",
+     "summary": "How a Wall Street legal empire imploded"
+    },
+    {
+     "title": "Warren Buffett versus the world’s mightiest hedge funds",
+     "url": "https://www.ft.com/content/36a10ee0-5642-4fa2-aaf7-1e55fdbf6851",
+     "published": "2026-12-02T13:00:32+00:00",
+     "summary": "RIP the Oracle of Omaha"
+    },
+    {
+     "title": "Berkshire Hathaway faces its future without Buffett",
+     "url": "https://www.ft.com/content/5880068c-16af-4db9-959f-0561d4371994?syn-25a6b1a6=1",
+     "published": "2026-12-02T23:07:51+00:00",
+     "summary": "Greg Abel must chart a path forward for the $1.2tn conglomerate while preserving its distinctive investment culture"
+    },
+    {
+     "title": "Buffett proved you don’t need to be a genius to get rich",
+     "url": "https://www.ft.com/content/76bf6c72-af12-4266-b65a-55956c76dc9a?syn-25a6b1a6=1",
+     "published": "2026-12-02T11:02:43+00:00",
+     "summary": "While Silicon Valley promises trillion-dollar moonshots, the Berkshire Hathaway boss taught investors how to accumulate rather than speculate"
+    },
+    {
+     "title": "Trump administration blames contractor L3Harris for huge air traffic outage",
+     "url": "https://www.ft.com/content/b3160ce2-0bed-44ce-b866-301d86f12a87?syn-25a6b1a6=1",
+     "published": "2026-12-02T22:19:50+00:00",
+     "summary": "Transportation secretary excoriated by lawmakers for failing to properly manage modernisation work while seeking extra funding"
+    },
+    {
+     "title": "Norway replaces head of Nobel Peace Prize committee",
+     "url": "https://www.ft.com/content/8b634ddc-a486-48dc-83e9-65509bb289e6?syn-25a6b1a6=1",
+     "published": "2026-12-02T14:57:24+00:00",
+     "summary": "Move raises questions about award’s independence"
+    },
+    {
+     "title": "US Supreme Court appears split on striking down assault weapon bans",
+     "url": "https://www.ft.com/content/565bbcd8-f967-4e5e-a88b-826665fd1a65?syn-25a6b1a6=1",
+     "published": "2026-12-02T20:12:36+00:00",
+     "summary": "Justices hear challenges to laws in Connecticut and the Chicago area that ban semi-automatic rifles, including the AR-15"
+    }
+   ]
+  },
+  {
+   "name": "CNBC Economy",
+   "sections": [
+    "us",
+    "all"
+   ],
+   "access": "free",
+   "home": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=20910258",
+   "status": "error",
+   "note": "HTTPError: 403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=20910258",
+   "seconds": 0.1,
+   "items": []
+  },
+  {
+   "name": "ABC News Business",
+   "sections": [
+    "au",
+    "all"
+   ],
+   "access": "free",
+   "home": "https://www.abc.net.au/news/business",
+   "status": "ok",
+   "note": "page ok, first run: 38 links saved as a baseline",
+   "seconds": 0.6,
+   "items": []
+  }
+ ]
+}
