@@ -1,0 +1,177 @@
+"""Daily source sweep for the Daily Brief.
+
+Reads config/sources.json and writes data/sources.json: for every source, what
+it published recently (title, link, date, short summary), plus a status line so
+a broken source is visible. Four kinds of source:
+  feed     an RSS/Atom feed
+  page     a web page: use its RSS link if it has one, otherwise list article
+           links that weren't there on the previous run
+  podcast  found on Apple Podcasts by name, then read from its RSS feed
+  sec_cik  an SEC filer's recent filings (e.g. a 13F)
+"""
+
+import calendar
+import hashlib
+import json
+import re
+import sys
+import time
+from concurrent.futures import ThreadPoolExecutor
+from datetime import datetime, timedelta, timezone
+from html import unescape
+from pathlib import Path
+from urllib.parse import urljoin, urlparse
+
+import feedparser
+import requests
+from bs4 import BeautifulSoup
+
+ROOT = Path(__file__).resolve().parent.parent
+CONFIG = ROOT / "config" / "sources.json"
+OUT = ROOT / "data" / "sources.json"
+SEEN = ROOT / "data" / "seen_links.json"
+WINDOW_HOURS = 48   # items newer than this are reported
+MAX_ITEMS = 12      # per source
+UA = {"User-Agent": "Mozilla/5.0 (compatible; DailyBriefSweep/1.0; +https://github.com/jimbo-ingo/Claude-slop)",
+      "Accept-Language": "en-AU,en;q=0.8"}
+SEC_UA = {"User-Agent": "DailyBrief research sweep github.com/jimbo-ingo/Claude-slop"}
+NOW = datetime.now(timezone.utc)
+
+
+def text(html, limit=320):
+    s = BeautifulSoup(html or "", "html.parser").get_text(" ", strip=True)
+    s = re.sub(r"\s+", " ", unescape(s))
+    return s[:limit] + ("…" if len(s) > limit else "")
+
+
+def get(url, headers=UA, timeout=25):
+    r = requests.get(url, headers=headers, timeout=timeout)
+    r.raise_for_status()
+    return r
+
+
+def entry_time(e):
+    for key in ("published_parsed", "updated_parsed", "created_parsed"):
+        t = e.get(key)
+        if t:
+            return datetime.fromtimestamp(calendar.timegm(t), timezone.utc)
+    return None
+
+
+def from_feed(url):
+    r = get(url)
+    feed = feedparser.parse(r.content)
+    if not feed.entries:
+        raise ValueError("feed has no entries")
+    items, cutoff = [], NOW - timedelta(hours=WINDOW_HOURS)
+    for e in feed.entries:
+        when = entry_time(e)
+        if when and when < cutoff:
+            continue
+        items.append({"title": text(e.get("title", ""), 200), "url": e.get("link", ""),
+                      "published": when.isoformat() if when else None,
+                      "summary": text(e.get("summary", "") or e.get("description", ""))})
+    return items[:MAX_ITEMS], f"feed ok ({len(feed.entries)} entries)"
+
+
+def from_podcast(term):
+    r = requests.get("https://itunes.apple.com/search", params={"term": term, "entity": "podcast", "limit": 1},
+                     headers=UA, timeout=20)
+    r.raise_for_status()
+    results = r.json().get("results", [])
+    if not results or not results[0].get("feedUrl"):
+        raise ValueError("podcast not found on Apple Podcasts")
+    items, note = from_feed(results[0]["feedUrl"])
+    return items, f"{note}; matched '{results[0].get('collectionName')}'"
+
+
+def from_sec(cik):
+    r = get(f"https://data.sec.gov/submissions/CIK{cik.zfill(10)}.json", headers=SEC_UA)
+    recent = r.json().get("filings", {}).get("recent", {})
+    items, cutoff = [], (NOW - timedelta(days=7)).date().isoformat()
+    for form, date, acc, doc in zip(recent.get("form", []), recent.get("filingDate", []),
+                                    recent.get("accessionNumber", []), recent.get("primaryDocument", [])):
+        if date < cutoff:
+            break
+        url = f"https://www.sec.gov/Archives/edgar/data/{int(cik)}/{acc.replace('-', '')}/{doc}"
+        items.append({"title": f"{form} filed {date}", "url": url, "published": date, "summary": ""})
+    return items[:MAX_ITEMS], "sec ok"
+
+
+ARTICLE_HINT = re.compile(r"/(\d{4}/|news|insights?|research|articles?|ideas|media|speech|release|publications?|analysis|blog|posts?|reports?|commentary|economics|p/)", re.I)
+
+
+def from_page(url, seen):
+    r = get(url)
+    soup = BeautifulSoup(r.text, "html.parser")
+    alt = soup.find("link", attrs={"rel": "alternate", "type": re.compile("rss|atom", re.I)})
+    if alt and alt.get("href"):
+        feed_url = urljoin(url, alt["href"])
+        try:
+            items, note = from_feed(feed_url)
+            return items, f"found feed {feed_url}; {note}"
+        except Exception:
+            pass  # fall back to listing links
+    host = urlparse(url).netloc.replace("www.", "")
+    links = {}
+    for a in soup.find_all("a", href=True):
+        href = urljoin(url, a["href"]).split("#")[0]
+        title = re.sub(r"\s+", " ", a.get_text(" ", strip=True))
+        p = urlparse(href)
+        if p.scheme != "https" or host not in p.netloc or href.rstrip("/") == url.rstrip("/"):
+            continue
+        if len(title) < 25 or len(title) > 220 or not ARTICLE_HINT.search(p.path):
+            continue
+        links.setdefault(href, title)
+    if not links:
+        raise ValueError("no article links found on page (may need JavaScript)")
+    key = hashlib.sha1(url.encode()).hexdigest()[:12]
+    before = set(seen.get(key, []))
+    seen[key] = list(links)[:400]
+    if not before:
+        return [], f"page ok, first run: {len(links)} links saved as a baseline"
+    new = [{"title": t, "url": u, "published": None, "summary": ""} for u, t in links.items() if u not in before]
+    return new[:MAX_ITEMS], f"page ok ({len(links)} links, {len(new)} new)"
+
+
+def sweep(src, seen):
+    started = time.time()
+    try:
+        if "feed" in src:
+            items, note = from_feed(src["feed"])
+        elif "podcast" in src:
+            items, note = from_podcast(src["podcast"])
+        elif "sec_cik" in src:
+            items, note = from_sec(src["sec_cik"])
+        else:
+            items, note = from_page(src["page"], seen)
+        status = "ok"
+    except Exception as exc:
+        items, note, status = [], f"{type(exc).__name__}: {str(exc)[:160]}", "error"
+    return {"name": src["name"], "sections": src.get("sections", []), "access": src.get("access", "free"),
+            "home": src.get("page") or src.get("feed") or "", "status": status, "note": note,
+            "seconds": round(time.time() - started, 1), "items": items}
+
+
+def main():
+    config = json.loads(CONFIG.read_text())["sources"]
+    seen = json.loads(SEEN.read_text()) if SEEN.exists() else {}
+    with ThreadPoolExecutor(max_workers=8) as pool:
+        results = list(pool.map(lambda s: sweep(s, seen), config))
+    ok = sum(r["status"] == "ok" for r in results)
+    total_items = sum(len(r["items"]) for r in results)
+    OUT.parent.mkdir(exist_ok=True)
+    OUT.write_text(json.dumps({"fetched_at_utc": NOW.strftime("%Y-%m-%dT%H:%M:%SZ"),
+                               "window_hours": WINDOW_HOURS,
+                               "summary": {"sources": len(results), "ok": ok, "items": total_items},
+                               "sources": results}, indent=1, ensure_ascii=False))
+    SEEN.write_text(json.dumps(seen))
+    print(f"{ok}/{len(results)} sources ok, {total_items} items")
+    for r in results:
+        print(f"  [{r['status']}] {r['name']}: {r['note']} ({len(r['items'])} items)")
+    if ok == 0:
+        sys.exit("every source failed")
+
+
+if __name__ == "__main__":
+    main()
