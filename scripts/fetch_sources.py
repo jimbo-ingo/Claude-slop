@@ -34,7 +34,7 @@ WINDOW_HOURS = 48   # items newer than this are reported
 MAX_ITEMS = 12      # per source
 UA = {"User-Agent": "Mozilla/5.0 (compatible; DailyBriefSweep/1.0; +https://github.com/jimbo-ingo/Claude-slop)",
       "Accept-Language": "en-AU,en;q=0.8"}
-SEC_UA = {"User-Agent": "DailyBrief research sweep github.com/jimbo-ingo/Claude-slop"}
+SEC_UA = {"User-Agent": "DailyBrief sweep jimbo-ingo@users.noreply.github.com", "Accept-Encoding": "gzip, deflate"}
 NOW = datetime.now(timezone.utc)
 
 
@@ -44,7 +44,7 @@ def text(html, limit=320):
     return s[:limit] + ("…" if len(s) > limit else "")
 
 
-def get(url, headers=UA, timeout=25):
+def get(url, headers=UA, timeout=40):
     r = requests.get(url, headers=headers, timeout=timeout)
     r.raise_for_status()
     return r
@@ -134,22 +134,36 @@ def from_page(url, seen):
     return new[:MAX_ITEMS], f"page ok ({len(links)} links, {len(new)} new)"
 
 
+def attempt(a, seen):
+    if "feed" in a:
+        return from_feed(a["feed"])
+    if "podcast" in a:
+        return from_podcast(a["podcast"])
+    if "sec_cik" in a:
+        return from_sec(a["sec_cik"])
+    if "page" in a:
+        return from_page(a["page"], seen)
+    raise ValueError("no feed, page, podcast or sec_cik given")
+
+
 def sweep(src, seen):
     started = time.time()
-    try:
-        if "feed" in src:
-            items, note = from_feed(src["feed"])
-        elif "podcast" in src:
-            items, note = from_podcast(src["podcast"])
-        elif "sec_cik" in src:
-            items, note = from_sec(src["sec_cik"])
+    if src.get("gmail"):
+        items, note, status = [], "email-only newsletter: read it from Gmail", "skipped"
+    else:
+        errors = []
+        for a in src.get("try") or [src]:
+            try:
+                items, note = attempt(a, seen)
+                status = "ok"
+                break
+            except Exception as exc:
+                errors.append(f"{type(exc).__name__}: {str(exc)[:120]}")
         else:
-            items, note = from_page(src["page"], seen)
-        status = "ok"
-    except Exception as exc:
-        items, note, status = [], f"{type(exc).__name__}: {str(exc)[:160]}", "error"
+            items, note, status = [], " | ".join(errors), "error"
     return {"name": src["name"], "sections": src.get("sections", []), "access": src.get("access", "free"),
             "home": src.get("page") or src.get("feed") or "", "status": status, "note": note,
+            "fallback": src.get("fallback", ""),
             "seconds": round(time.time() - started, 1), "items": items}
 
 
