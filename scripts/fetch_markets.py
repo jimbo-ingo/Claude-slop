@@ -24,7 +24,7 @@ import yfinance as yf
 MARKETS = [
     ("ASX200", "ASX 200", "Australia", "^AXJO", "pct", 1, "Australia/Sydney", 10.0, 16.2),
     ("AUDUSD", "AUD/USD", "Australia", "AUDUSD=X", "pct", 4, None, 0, 0),
-    ("AU10Y", "Australian 10-year yield", "Australia", "RBA:FCMYGBAG10D", "bp", 2, None, 0, 0),
+    ("AU10Y", "Australian 10-year yield", "Australia", "RBA:FCMYGBAG10D", "bp", 2, "Australia/Sydney", 8.5, 16.5),
     ("SPX", "S&P 500", "US", "^GSPC", "pct", 2, "America/New_York", 9.5, 16.0),
     ("IXIC", "Nasdaq Composite", "US", "^IXIC", "pct", 2, "America/New_York", 9.5, 16.0),
     ("US10Y", "US 10-year yield", "US", "^TNX", "bp", 2, "America/New_York", 8.0, 15.0),
@@ -118,6 +118,23 @@ def fetch_rba(series_id, errors):
     return []
 
 
+def fetch_cnbc(symbol, errors):
+    """Latest quote from CNBC's public quote service: (date, last, previous close, intraday?)."""
+    url = ("https://quote.cnbc.com/quote-html-webservice/restQuote/symbolType/symbol"
+           f"?symbols={symbol}&requestMethod=itv&noform=1&partnerId=2&fund=1&exthrs=1&output=json")
+    try:
+        r = requests.get(url, timeout=25, headers={"User-Agent": "Mozilla/5.0 DailyBrief"})
+        r.raise_for_status()
+        q = r.json()["FormattedQuoteResult"]["FormattedQuote"][0]
+        num = lambda v: float(str(v).replace("%", "").replace(",", "")) if v not in (None, "", "UNCH") else None
+        last, prev = num(q.get("last")), num(q.get("previous_day_closing"))
+        when = datetime.fromisoformat(q["last_time"].replace("+1000", "+10:00").replace("+1100", "+11:00"))
+        return when.date().isoformat(), last, prev, q.get("curmktstatus", "")
+    except Exception as exc:
+        errors.append(f"CNBC {symbol}: {type(exc).__name__}: {str(exc)[:100]}")
+        return None
+
+
 def status_for(last_date, tz, open_h, close_h, now_utc):
     """'close' if the latest bar is finished, 'intraday' if the market is still trading."""
     if tz is None:
@@ -139,17 +156,25 @@ def main():
         except Exception:
             previous = {}
 
-    markets, errors = [], []
+    markets, errors, live = [], [], None
     for key, name, group, ticker, chg_type, dec, tz, open_h, close_h in MARKETS:
         row = {"key": key, "name": name, "group": group, "ticker": ticker, "dec": dec,
                "chg_type": chg_type, "level": None, "prev": None, "chg": None,
                "last_date": None, "status": "no data", "history": []}
         if ticker:
             if ticker.startswith("RBA:"):
+                # Same-day level from CNBC; history from the RBA's table F2 (published with a lag of
+                # up to a week), plus the levels this job has saved on earlier days.
                 points = fetch_rba(ticker[4:], errors)
+                live = fetch_cnbc("AU10Y", errors)
+                if live and live[1] is not None:
+                    merged = dict(previous.get(key, []))
+                    merged.update(points)
+                    merged[live[0]] = live[1]
+                    points = sorted(merged.items())
             else:
                 ticker, points = fetch(ticker, errors)
-            row["ticker"] = ticker
+            row["ticker"] = "CNBC AU10Y + RBA table F2" if key == "AU10Y" else ticker
             # Keep earlier history from the last run so gaps in Yahoo's feed fill over time.
             merged = dict((d, v) for d, v in previous.get(key, []))
             merged.update(points)
@@ -159,6 +184,8 @@ def main():
             if points:
                 level = points[-1][1]
                 prev = points[-2][1] if len(points) > 1 else None
+                if key == "AU10Y" and live and live[2] is not None:
+                    prev = live[2]
                 if prev:
                     chg = (level - prev) * 100 if chg_type == "bp" else (level / prev - 1) * 100
                 else:
