@@ -176,10 +176,16 @@ ASX_KEYWORDS = re.compile(r"contract|award|offtake|agreement|order|guidance|upgr
                           r"trial|results|record|first|production|commission|resource|reserve|discovery|defence|data cent|"
                           r"government|grant|funding|investment|binding|memorandum|supply|licen[cs]e", re.I)
 ASX_ROUTINE = re.compile(r"appendix|change (in|of) (substantial|director)|becoming a substantial|ceasing to be|"
-                         r"notice of (annual|general)|results of (meeting|agm)|cleansing|application for quotation|"
-                         r"proposed issue|notification regarding unquoted|update - |daily fund|net tangible|"
-                         r"constitution|letter to shareholders|investor presentation$|trading halt|pause in trading|"
-                         r"reinstatement|dividend/distribution|annual report|corporate governance", re.I)
+                         r"notice of (annual|general|extraordinary)|results of (meeting|agm|entitlement)|cleansing|"
+                         r"application for quotation|proposed issue|notification regarding|update - |daily fund|"
+                         r"net tangible|\\bnta\\b|top 20|constitution|letter to shareholders|presentation|"
+                         r"trading halt|pause in trading|reinstatement|suspension|dividend|distribution (reinvestment|announcement|rate|payment)|estimated distribution|reinvestment|"
+                         r"annual report|corporate governance|minis|warrant|instalment|information memorandum|"
+                         r"\\bpds\\b|product disclosure|completion of (retail|institutional)|tranche|closing date|"
+                         r"scheme consideration|scheme booklet|scheme legally|despatch|quarterly (activities|cash)|"
+                         r"buy-back|on-market|investor (webinar|briefing)|conference call|section 708", re.I)
+ASX_STRONG = re.compile(r"contract|award|offtake|discovery|milestone|approval|fda|tga|guidance|upgrade|downgrade|"
+                        r"acquisition|takeover|binding|record|first|order|strategic|defence|data cent|government|grant", re.I)
 
 
 def from_asx(_cfg=None):
@@ -201,20 +207,22 @@ def from_asx(_cfg=None):
             code = tds[0].get_text(" ", strip=True).upper()
             if not code.isalnum() or len(code) > 5:
                 continue
-            title = text(a.get_text(" ", strip=True), 200)
+            title = re.sub(r"\s+\d+ pages?\s+[\d.]+\s*[KM]B\s*$", "", text(a.get_text(" ", strip=True), 240)).strip()
             sensitive = bool(tr.find("img")) or "price sensitive" in str(tr).lower()
             when = tds[1].get_text(" ", strip=True)
             rows.append((code, title, sensitive, when, urljoin("https://www.asx.com.au", a["href"])))
     if not rows:
         raise ValueError("no announcement rows found")
-    keep = []
+    keep, seen_titles = [], set()
     for code, title, sens, when, url in rows:
-        if ASX_ROUTINE.search(title):
+        bare = re.sub(r"^([A-Z0-9]{2,5}:\s*)+", "", title).strip().lower()
+        if ASX_ROUTINE.search(title) or bare in seen_titles:
             continue
+        seen_titles.add(bare)
         if not (sens or ASX_KEYWORDS.search(title)):
             continue
         big = code in names
-        score = (2 if big else 0) + (2 if sens else 0) + (1 if ASX_KEYWORDS.search(title) else 0)
+        score = (3 if big else 0) + (1 if sens else 0) + (2 if ASX_STRONG.search(title) else 0) + (1 if ASX_KEYWORDS.search(title) else 0)
         label = f"{code}" + (f" ({names[code]})" if big else "")
         keep.append((score, {"title": f"{label}: {title}", "url": url, "published": None,
                              "summary": ("price sensitive; " if sens else "") + ("ASX 200; " if big else "") + when,
@@ -266,7 +274,7 @@ def sweep(src, seen):
     if src.get("gmail"):
         items, note, status = [], "email-only newsletter: read it from Gmail", "skipped"
     else:
-        errors = []
+        errors, quiet = [], None
         attempts = src.get("try") or [src]
         for i, a in enumerate(attempts):
             try:
@@ -274,12 +282,16 @@ def sweep(src, seen):
                 status = "ok"
                 if not items and i < len(attempts) - 1 and "first run" not in note:
                     errors.append(f"{note}, nothing in the last {WINDOW_HOURS}h")
+                    quiet = quiet or note
                     continue  # stale feed: try the next route
                 break
             except Exception as exc:
                 errors.append(f"{type(exc).__name__}: {str(exc)[:120]}")
         else:
-            items, note, status = [], " | ".join(errors), "error"
+            if quiet:  # a route worked but had nothing new: that is a quiet source, not a broken one
+                items, note, status = [], f"{quiet}, nothing in the last {WINDOW_HOURS}h", "ok"
+            else:
+                items, note, status = [], " | ".join(errors), "error"
     return {"name": src["name"], "sections": src.get("sections", []), "access": src.get("access", "free"),
             "home": src.get("page") or src.get("feed") or "", "status": status, "note": note,
             "fallback": src.get("fallback", ""), "tier": src.get("tier", "news"),

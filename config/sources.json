@@ -1279,16 +1279,6 @@
    "feed": "https://www.fabricatedknowledge.com/feed"
   },
   {
-   "name": "Hugging Face daily papers",
-   "sections": [
-    "tech",
-    "signals"
-   ],
-   "access": "free",
-   "tier": "research",
-   "page": "https://huggingface.co/papers"
-  },
-  {
    "name": "Indeed Hiring Lab",
    "sections": [
     "tech",
@@ -1451,7 +1441,14 @@
    ],
    "access": "free",
    "tier": "expert",
-   "feed": "https://doomberg.substack.com/feed"
+   "try": [
+    {
+     "feed": "https://doomberg.substack.com/feed"
+    },
+    {
+     "gnews": "Doomberg"
+    }
+   ]
   },
   {
    "name": "Ed Conway, Material World",
