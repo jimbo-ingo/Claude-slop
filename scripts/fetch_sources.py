@@ -23,6 +23,10 @@ from pathlib import Path
 from urllib.parse import urljoin, urlparse
 
 import feedparser
+try:
+    from googlenewsdecoder import gnewsdecoder
+except Exception:  # decoder is optional: without it, Google News links are kept
+    gnewsdecoder = None
 import requests
 from bs4 import BeautifulSoup
 
@@ -199,17 +203,42 @@ def sweep(src, seen):
             "seconds": round(time.time() - started, 1), "items": items}
 
 
+def decode_links(results, budget_seconds=300):
+    """Swap Google News redirect links for the publisher's own URL, within a time budget."""
+    if gnewsdecoder is None:
+        return 0
+    todo = [it for r in results for it in r["items"] if it.get("via") == "google-news" and "news.google.com" in it.get("url", "")]
+    done, start = 0, time.time()
+
+    def one(it):
+        if time.time() - start > budget_seconds:
+            return 0
+        try:
+            res = gnewsdecoder(it["url"], timeout=15)
+            if res.get("status") and str(res.get("decoded_url", "")).startswith("https://"):
+                it["google_url"], it["url"] = it["url"], res["decoded_url"]
+                return 1
+        except Exception:
+            pass
+        return 0
+
+    with ThreadPoolExecutor(max_workers=4) as pool:
+        done = sum(pool.map(one, todo))
+    return f"{done}/{len(todo)} Google News links resolved"
+
+
 def main():
     config = json.loads(CONFIG.read_text())["sources"]
     seen = json.loads(SEEN.read_text()) if SEEN.exists() else {}
     with ThreadPoolExecutor(max_workers=6) as pool:
         results = list(pool.map(lambda s: sweep(s, seen), config))
+    decoded = decode_links(results)
     ok = sum(r["status"] == "ok" for r in results)
     total_items = sum(len(r["items"]) for r in results)
     OUT.parent.mkdir(exist_ok=True)
     OUT.write_text(json.dumps({"fetched_at_utc": NOW.strftime("%Y-%m-%dT%H:%M:%SZ"),
                                "window_hours": WINDOW_HOURS,
-                               "summary": {"sources": len(results), "ok": ok, "items": total_items},
+                               "summary": {"sources": len(results), "ok": ok, "items": total_items, "links": decoded},
                                "sources": results}, indent=1, ensure_ascii=False))
     SEEN.write_text(json.dumps(seen))
     print(f"{ok}/{len(results)} sources ok, {total_items} items")

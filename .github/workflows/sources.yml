@@ -30,7 +30,7 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - run: pip install feedparser==6.0.11 requests==2.32.3 beautifulsoup4==4.12.3
+      - run: pip install feedparser==6.0.11 requests==2.32.3 beautifulsoup4==4.12.3 googlenewsdecoder==0.2.2
       - run: python scripts/fetch_sources.py
       - name: Commit data
         run: |
