@@ -1,0 +1,19 @@
+name: Probe AU10Y sources
+on:
+  push:
+    paths: ["scripts/probe_au10y.py", ".github/workflows/probe.yml"]
+permissions:
+  contents: write
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with: {ref: main}
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12"}
+      - run: pip install yfinance==1.8.0 requests
+      - run: python scripts/probe_au10y.py
+      - run: |
+          git config user.name "market-data-bot"; git config user.email "actions@users.noreply.github.com"
+          git add data/probe.json; git commit -m "AU10Y probe results"; git pull --rebase -X theirs; git push
