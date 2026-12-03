@@ -1,10 +1,10 @@
 {
- "fetched_at_utc": "2026-12-03T01:43:43Z",
+ "fetched_at_utc": "2026-12-03T01:46:23Z",
  "window_hours": 48,
  "summary": {
   "sources": 55,
-  "ok": 39,
-  "items": 74
+  "ok": 43,
+  "items": 84
  },
  "sources": [
   {
@@ -16,7 +16,8 @@
    "home": "https://www.rba.gov.au/rss/rss-cb-media-releases.xml",
    "status": "ok",
    "note": "feed ok (1 entries)",
-   "seconds": 0.9,
+   "fallback": "",
+   "seconds": 0.6,
    "items": []
   },
   {
@@ -28,7 +29,8 @@
    "home": "https://www.rba.gov.au/rss/rss-cb-speeches.xml",
    "status": "ok",
    "note": "feed ok (1 entries)",
-   "seconds": 0.6,
+   "fallback": "",
+   "seconds": 0.5,
    "items": []
   },
   {
@@ -39,8 +41,9 @@
    "access": "free",
    "home": "https://www.abs.gov.au/media-centre/media-releases",
    "status": "ok",
-   "note": "page ok, first run: 21 links saved as a baseline",
-   "seconds": 0.2,
+   "note": "page ok (21 links, 0 new)",
+   "fallback": "",
+   "seconds": 0.3,
    "items": []
   },
   {
@@ -51,8 +54,9 @@
    "access": "free",
    "home": "https://treasury.gov.au/media-release",
    "status": "ok",
-   "note": "page ok, first run: 10 links saved as a baseline",
-   "seconds": 0.8,
+   "note": "page ok (10 links, 0 new)",
+   "fallback": "",
+   "seconds": 0.5,
    "items": []
   },
   {
@@ -64,8 +68,9 @@
    "access": "free",
    "home": "https://www.westpaciq.com.au/economics",
    "status": "ok",
-   "note": "page ok, first run: 2 links saved as a baseline",
-   "seconds": 0.8,
+   "note": "page ok (2 links, 0 new)",
+   "fallback": "",
+   "seconds": 1.0,
    "items": []
   },
   {
@@ -77,7 +82,8 @@
    "access": "free",
    "home": "https://www.commbank.com.au/articles/newsroom.html",
    "status": "ok",
-   "note": "page ok, first run: 10 links saved as a baseline",
+   "note": "page ok (10 links, 0 new)",
+   "fallback": "",
    "seconds": 0.6,
    "items": []
   },
@@ -87,10 +93,11 @@
     "au"
    ],
    "access": "free",
-   "home": "https://e61.in/research/",
+   "home": "",
    "status": "error",
-   "note": "ConnectionError: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))",
-   "seconds": 0.5,
+   "note": "ConnectionError: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')) | ConnectionError: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))",
+   "fallback": "",
+   "seconds": 1.0,
    "items": []
   },
   {
@@ -103,7 +110,8 @@
    "home": "https://grattan.edu.au/feed/",
    "status": "ok",
    "note": "feed ok (50 entries)",
-   "seconds": 8.7,
+   "fallback": "",
+   "seconds": 8.3,
    "items": []
   },
   {
@@ -115,6 +123,7 @@
    "home": "https://www.federalreserve.gov/feeds/press_all.xml",
    "status": "ok",
    "note": "feed ok (20 entries)",
+   "fallback": "",
    "seconds": 0.1,
    "items": [
     {
@@ -134,7 +143,8 @@
    "home": "https://www.federalreserve.gov/feeds/speeches.xml",
    "status": "ok",
    "note": "feed ok (15 entries)",
-   "seconds": 0.0,
+   "fallback": "",
+   "seconds": 0.1,
    "items": []
   },
   {
@@ -146,8 +156,9 @@
    "access": "free",
    "home": "https://www.goldmansachs.com/insights",
    "status": "ok",
-   "note": "page ok, first run: 6 links saved as a baseline",
-   "seconds": 0.1,
+   "note": "page ok (6 links, 0 new)",
+   "fallback": "",
+   "seconds": 0.3,
    "items": []
   },
   {
@@ -160,7 +171,8 @@
    "home": "",
    "status": "ok",
    "note": "feed ok (654 entries); matched 'Exchanges'",
-   "seconds": 1.3,
+   "fallback": "",
+   "seconds": 1.7,
    "items": [
     {
      "title": "How AI Is Reshaping the Workplace at Goldman Sachs",
@@ -177,9 +189,10 @@
     "energy"
    ],
    "access": "free",
-   "home": "https://am.jpmorgan.com/us/en/asset-management/adv/insights/market-insights/eye-on-the-market/",
-   "status": "error",
-   "note": "HTTPError: 404 Client Error: Not Found for url: https://am.jpmorgan.com/us/en/asset-management/adv/404/",
+   "home": "",
+   "status": "ok",
+   "note": "feed ok (100 entries); matched 'Eye On The Market'",
+   "fallback": "",
    "seconds": 0.6,
    "items": []
   },
@@ -192,8 +205,9 @@
    "access": "free",
    "home": "https://www.morganstanley.com/ideas",
    "status": "ok",
-   "note": "page ok, first run: 15 links saved as a baseline",
-   "seconds": 0.5,
+   "note": "page ok (15 links, 0 new)",
+   "fallback": "",
+   "seconds": 0.4,
    "items": []
   },
   {
@@ -205,7 +219,8 @@
    "home": "",
    "status": "ok",
    "note": "feed ok (1767 entries); matched 'Thoughts on the Market'",
-   "seconds": 10.2,
+   "fallback": "",
+   "seconds": 19.9,
    "items": [
     {
      "title": "U.S.-China Tech Tensions Move Into New Territory",
@@ -231,8 +246,9 @@
    "access": "free",
    "home": "https://www.kkr.com/insights",
    "status": "ok",
-   "note": "page ok, first run: 4 links saved as a baseline",
-   "seconds": 0.7,
+   "note": "page ok (4 links, 0 new)",
+   "fallback": "",
+   "seconds": 0.3,
    "items": []
   },
   {
@@ -243,8 +259,9 @@
    "access": "free",
    "home": "https://www.gbm.hsbc.com/en-gb/insights",
    "status": "ok",
-   "note": "page ok, first run: 5 links saved as a baseline",
-   "seconds": 0.8,
+   "note": "page ok (5 links, 0 new)",
+   "fallback": "",
+   "seconds": 3.8,
    "items": []
   },
   {
@@ -254,10 +271,11 @@
     "china"
    ],
    "access": "free",
-   "home": "https://www.brookings.edu/feed/",
-   "status": "error",
-   "note": "ValueError: feed has no entries",
-   "seconds": 0.2,
+   "home": "",
+   "status": "ok",
+   "note": "feed ok (610 entries); matched 'The Brighter Side'",
+   "fallback": "",
+   "seconds": 7.2,
    "items": []
   },
   {
@@ -268,8 +286,9 @@
    "access": "free",
    "home": "https://www.apolloacademy.com/the-daily-spark/",
    "status": "ok",
-   "note": "page ok, first run: 14 links saved as a baseline",
-   "seconds": 1.1,
+   "note": "page ok (14 links, 0 new)",
+   "fallback": "",
+   "seconds": 1.4,
    "items": []
   },
   {
@@ -279,9 +298,10 @@
    ],
    "access": "Gmail",
    "home": "https://www.bloomberg.com/account/newsletters/money-stuff",
-   "status": "error",
-   "note": "HTTPError: 403 Client Error: Forbidden for url: https://www.bloomberg.com/account/newsletters/money-stuff",
-   "seconds": 0.2,
+   "status": "skipped",
+   "note": "email-only newsletter: read it from Gmail",
+   "fallback": "",
+   "seconds": 0.0,
    "items": []
   },
   {
@@ -295,7 +315,8 @@
    "home": "",
    "status": "ok",
    "note": "feed ok (1317 entries); matched 'Odd Lots'",
-   "seconds": 3.1,
+   "fallback": "",
+   "seconds": 5.0,
    "items": []
   },
   {
@@ -305,9 +326,10 @@
    ],
    "access": "free",
    "home": "https://kyla.substack.com/feed",
-   "status": "ok",
-   "note": "feed ok (20 entries)",
-   "seconds": 0.7,
+   "status": "error",
+   "note": "HTTPError: 403 Client Error: Forbidden for url: https://kyla.substack.com/feed",
+   "fallback": "",
+   "seconds": 0.1,
    "items": []
   },
   {
@@ -321,7 +343,8 @@
    "home": "https://www.derekthompson.org/feed",
    "status": "ok",
    "note": "feed ok (20 entries)",
-   "seconds": 0.4,
+   "fallback": "",
+   "seconds": 1.2,
    "items": []
   },
   {
@@ -334,7 +357,8 @@
    "home": "",
    "status": "ok",
    "note": "feed ok (423 entries); matched 'Plain English with Derek Thompson'",
-   "seconds": 1.7,
+   "fallback": "",
+   "seconds": 2.9,
    "items": [
     {
      "title": "Why Gen Z Hates the Economy",
@@ -354,7 +378,8 @@
    "home": "",
    "status": "error",
    "note": "HTTPError: 403 Client Error: Forbidden for url: https://data.sec.gov/submissions/CIK0001536411.json",
-   "seconds": 0.3,
+   "fallback": "",
+   "seconds": 0.1,
    "items": []
   },
   {
@@ -366,7 +391,8 @@
    "home": "https://stratechery.com/feed/",
    "status": "ok",
    "note": "feed ok (10 entries)",
-   "seconds": 0.2,
+   "fallback": "",
+   "seconds": 0.5,
    "items": [
     {
      "title": "AWS re:Invent, Structural Security, Containing Agents",
@@ -388,10 +414,11 @@
     "signals"
    ],
    "access": "free",
-   "home": "https://a16z.com/news-content/",
+   "home": "",
    "status": "error",
-   "note": "ValueError: no article links found on page (may need JavaScript)",
-   "seconds": 0.9,
+   "note": "HTTPError: 404 Client Error: Not Found for url: https://a16z.com/feed/ | ValueError: no article links found on page (may need JavaScript)",
+   "fallback": "",
+   "seconds": 1.3,
    "items": []
   },
   {
@@ -403,7 +430,8 @@
    "home": "",
    "status": "ok",
    "note": "feed ok (1000 entries); matched 'The a16z Show'",
-   "seconds": 9.9,
+   "fallback": "",
+   "seconds": 11.5,
    "items": [
     {
      "title": "Is AI Breaking Cryptography? What the Latest Results Actually Mean | a16z Frontier",
@@ -429,7 +457,8 @@
    "home": "https://www.chinatalk.media/feed",
    "status": "ok",
    "note": "feed ok (20 entries)",
-   "seconds": 1.5,
+   "fallback": "",
+   "seconds": 2.4,
    "items": [
     {
      "title": "The Indonesians Paid $1 to Open Claude Accounts for Chinese Strangers",
@@ -454,7 +483,8 @@
    "home": "https://sinocism.com/feed",
    "status": "ok",
    "note": "feed ok (20 entries)",
-   "seconds": 0.5,
+   "fallback": "",
+   "seconds": 0.6,
    "items": [
     {
      "title": "Day 2 of Kim’s PRC visit; Premier Li’s 1+10 Dialogue; New Chemicals SOE; Nvidia-gate",
@@ -476,11 +506,19 @@
     "china"
    ],
    "access": "free",
-   "home": "https://asiasociety.org/policy-institute/center-china-analysis",
-   "status": "error",
-   "note": "ValueError: no article links found on page (may need JavaScript)",
-   "seconds": 0.6,
-   "items": []
+   "home": "",
+   "status": "ok",
+   "note": "feed ok (179 entries); matched 'Ear to Asia'",
+   "fallback": "",
+   "seconds": 2.3,
+   "items": [
+    {
+     "title": "No clean exit: hard decisions for multinational corporations in post-coup Myanmar",
+     "url": "https://rss.com/podcasts/ear-to-asia/3379066",
+     "published": "2026-12-03T00:41:56+00:00",
+     "summary": "Myanmar’s 2021 military coup abruptly reversed a decade of reforms, transforming the country from an emerging market into an international pariah. For global businesses, the overnight shift created an acute ethical and operational crisis: stay and risk legitimising the junta, or leave and risk harming workers and long‑…"
+    }
+   ]
   },
   {
    "name": "Trivium China podcast",
@@ -491,7 +529,8 @@
    "home": "",
    "status": "ok",
    "note": "feed ok (97 entries); matched 'The Trivium China Podcast'",
-   "seconds": 1.0,
+   "fallback": "",
+   "seconds": 1.5,
    "items": []
   },
   {
@@ -502,7 +541,8 @@
    "access": "free",
    "home": "https://merics.org/en/analysis",
    "status": "ok",
-   "note": "page ok, first run: 1 links saved as a baseline",
+   "note": "page ok (1 links, 0 new)",
+   "fallback": "",
    "seconds": 1.1,
    "items": []
   },
@@ -513,11 +553,61 @@
     "au"
    ],
    "access": "free",
-   "home": "https://www.lowyinstitute.org/the-interpreter",
-   "status": "error",
-   "note": "ValueError: no article links found on page (may need JavaScript)",
-   "seconds": 0.9,
-   "items": []
+   "home": "",
+   "status": "ok",
+   "note": "feed ok (50 entries)",
+   "fallback": "",
+   "seconds": 0.4,
+   "items": [
+    {
+     "title": "Violence against women is more than a women’s issue",
+     "url": "https://www.lowyinstitute.org/the-interpreter/violence-against-women-is-more-than-a-women-s-issue",
+     "published": "2026-12-02T23:00:00+00:00",
+     "summary": "Ending such abuse depends less on what women do than on reshaping how households share power and responsibility."
+    },
+    {
+     "title": "Moscow’s scorched-orbit option",
+     "url": "https://www.lowyinstitute.org/the-interpreter/moscow-s-scorched-orbit-option",
+     "published": "2026-12-02T16:00:00+00:00",
+     "summary": "A new study shows how a nuclear blast in low orbit would devastate the satellites the West depends on most."
+    },
+    {
+     "title": "Challenging the Blob, Down Under",
+     "url": "https://www.lowyinstitute.org/the-interpreter/challenging-the-blob-down-under",
+     "published": "2026-12-02T13:00:00+00:00",
+     "summary": "A new essay from inside Washington’s foreign policy elite confirms the old order is ending, and Australia is not ready."
+    },
+    {
+     "title": "Asking “who will be the next UN Secretary-General” is the wrong question",
+     "url": "https://www.lowyinstitute.org/the-interpreter/asking-who-will-be-the-next-un-secretary-general-is-the-wrong-question",
+     "published": "2026-12-02T02:28:00+00:00",
+     "summary": "The Security Council deadlock isn’t so much about Guterres’s successor as about what the five powers want the job to be."
+    },
+    {
+     "title": "Why Xi’s embrace of Kim raises the price of Korean Peninsula diplomacy",
+     "url": "https://www.lowyinstitute.org/the-interpreter/why-xi-s-embrace-of-kim-raises-the-price-of-korean-peninsula-diplomacy",
+     "published": "2026-12-02T00:32:00+00:00",
+     "summary": "Beijing’s lavish welcome for the North Korean leader is not a warm-up act for a Trump–Kim deal but hardens Pyongyang’s bargaining floor."
+    },
+    {
+     "title": "When violence is the objective: rethinking prevention",
+     "url": "https://www.lowyinstitute.org/the-interpreter/when-violence-is-the-objective-rethinking-prevention",
+     "published": "2026-12-01T22:57:00+00:00",
+     "summary": "Nihilistic violence has no ideology to counter, so prevention must shift from narratives to the people around would-be attackers."
+    },
+    {
+     "title": "Hug and hope is still Australia’s alliance mantra",
+     "url": "https://www.lowyinstitute.org/the-interpreter/hug-and-hope-is-still-australia-s-alliance-mantra",
+     "published": "2026-12-01T16:00:00+00:00",
+     "summary": "Penny Wong’s promised transformed foreign policy mostly restates an old assumption that the US ally will carry the load."
+    },
+    {
+     "title": "Kim’s great power plays, from Beijing to Washington",
+     "url": "https://www.lowyinstitute.org/the-interpreter/kim-s-great-power-plays-from-beijing-to-washington",
+     "published": "2026-12-01T03:14:00+00:00",
+     "summary": "Without a single concession, North Korea is extracting advantage from China, Russia and the United States alike."
+    }
+   ]
   },
   {
    "name": "IEA news",
@@ -525,10 +615,11 @@
     "energy"
    ],
    "access": "free",
-   "home": "https://www.iea.org/news",
+   "home": "",
    "status": "error",
-   "note": "HTTPError: 403 Client Error: Forbidden for url: https://www.iea.org/news",
-   "seconds": 0.1,
+   "note": "HTTPError: 403 Client Error: Forbidden for url: https://www.iea.org/rss/news.xml | HTTPError: 404 Client Error: Not Found for url: https://www.iea.org/api/rss/news",
+   "fallback": "search",
+   "seconds": 1.4,
    "items": []
   },
   {
@@ -540,7 +631,8 @@
    "home": "https://www.eia.gov/rss/todayinenergy.xml",
    "status": "ok",
    "note": "feed ok (14 entries)",
-   "seconds": 0.3,
+   "fallback": "",
+   "seconds": 0.2,
    "items": [
     {
      "title": "Nevada relies on neighboring states for its transport fuels",
@@ -562,10 +654,11 @@
     "energy"
    ],
    "access": "free",
-   "home": "https://aemo.com.au/newsroom/media-release",
+   "home": "",
    "status": "error",
-   "note": "HTTPError: 403 Client Error: Forbidden for url: https://www.aemo.com.au/newsroom/media-release",
-   "seconds": 0.3,
+   "note": "HTTPError: 403 Client Error: Forbidden for url: https://www.aemo.com.au/rss | HTTPError: 403 Client Error: Forbidden for url: https://www.aemo.com.au/newsroom/media-release",
+   "fallback": "search",
+   "seconds": 1.1,
    "items": []
   },
   {
@@ -574,10 +667,11 @@
     "energy"
    ],
    "access": "free",
-   "home": "https://ember-energy.org/latest-insights/",
+   "home": "",
    "status": "error",
-   "note": "ValueError: no article links found on page (may need JavaScript)",
-   "seconds": 0.8,
+   "note": "HTTPError: 403 Client Error: Forbidden for url: https://ember-energy.org/feed/ | HTTPError: 403 Client Error: Forbidden for url: https://ember-energy.org/latest-insights/",
+   "fallback": "",
+   "seconds": 0.4,
    "items": []
   },
   {
@@ -588,8 +682,9 @@
    "access": "free",
    "home": "https://www.industry.gov.au/publications/resources-and-energy-quarterly",
    "status": "error",
-   "note": "ReadTimeout: HTTPSConnectionPool(host='www.industry.gov.au', port=443): Read timed out. (read timeout=25)",
-   "seconds": 25.3,
+   "note": "ReadTimeout: HTTPSConnectionPool(host='www.industry.gov.au', port=443): Read timed out. (read timeout=40)",
+   "fallback": "",
+   "seconds": 40.6,
    "items": []
   },
   {
@@ -601,7 +696,8 @@
    "home": "https://www.statnews.com/feed/",
    "status": "ok",
    "note": "feed ok (20 entries)",
-   "seconds": 0.1,
+   "fallback": "",
+   "seconds": 0.5,
    "items": [
     {
      "title": "CDC director says agency will release plan to regain U.S. measles elimination status",
@@ -686,7 +782,8 @@
    "home": "https://endpts.com/feed/",
    "status": "ok",
    "note": "feed ok (24 entries)",
-   "seconds": 0.3,
+   "fallback": "",
+   "seconds": 0.7,
    "items": [
     {
      "title": "How Luke Miels is driving dealmaking at GSK",
@@ -768,11 +865,19 @@
     "health"
    ],
    "access": "free",
-   "home": "https://www.science.org/blogs/pipeline",
-   "status": "error",
-   "note": "HTTPError: 403 Client Error: Forbidden for url: https://www.science.org/blogs/pipeline",
-   "seconds": 0.0,
-   "items": []
+   "home": "",
+   "status": "ok",
+   "note": "feed ok (100 entries)",
+   "fallback": "search",
+   "seconds": 6.3,
+   "items": [
+    {
+     "title": "AC and DC Electrochemistry, Revised",
+     "url": "https://www.science.org/content/blog-post/ac-and-dc-electrochemistry-revised",
+     "published": "2026-12-02T12:32:07+00:00",
+     "summary": "I wrote here a few years ago about some effects seen in electrochemical synthesis. The Baran group had published a preprint (which later appeared in JACS) on the use of “rapid alternating polarity” (rAP) on things like reduction of carbonyl compounds. This is, broadly, using AC instead of the usual DC for this sort of …"
+    }
+   ]
   },
   {
    "name": "Bureau of Meteorology",
@@ -780,10 +885,11 @@
     "water"
    ],
    "access": "free",
-   "home": "https://media.bom.gov.au/releases/",
+   "home": "",
    "status": "error",
-   "note": "HTTPError: 403 Client Error: Forbidden for url: https://beta.bom.gov.au/news-and-media",
-   "seconds": 0.6,
+   "note": "HTTPError: 403 Client Error: Forbidden for url: http://www.bom.gov.au/rss/ | HTTPError: 403 Client Error: Forbidden for url: https://beta.bom.gov.au/news-and-media",
+   "fallback": "search",
+   "seconds": 0.8,
    "items": []
   },
   {
@@ -792,10 +898,11 @@
     "water"
    ],
    "access": "free",
-   "home": "https://www.mdba.gov.au/news-and-events/newsroom",
+   "home": "",
    "status": "error",
-   "note": "HTTPError: 405 Client Error: Not Allowed for url: https://www.mdba.gov.au/news-and-events/newsroom",
-   "seconds": 0.3,
+   "note": "ValueError: feed has no entries | ValueError: no article links found on page (may need JavaScript)",
+   "fallback": "search",
+   "seconds": 0.2,
    "items": []
   },
   {
@@ -807,7 +914,8 @@
    "home": "https://www.circleofblue.org/feed/",
    "status": "ok",
    "note": "feed ok (12 entries)",
-   "seconds": 0.9,
+   "fallback": "",
+   "seconds": 0.8,
    "items": [
     {
      "title": "Michigan has ignored faulty septic systems for decades. The bill is coming due",
@@ -838,7 +946,8 @@
    "home": "https://www.citriniresearch.com/feed",
    "status": "ok",
    "note": "feed ok (20 entries)",
-   "seconds": 1.3,
+   "fallback": "",
+   "seconds": 1.7,
    "items": []
   },
   {
@@ -850,7 +959,8 @@
    "home": "https://newsletter.semianalysis.com/feed",
    "status": "ok",
    "note": "feed ok (20 entries)",
-   "seconds": 3.9,
+   "fallback": "",
+   "seconds": 4.5,
    "items": []
   },
   {
@@ -862,7 +972,8 @@
    "home": "https://epoch.ai/latest",
    "status": "ok",
    "note": "found feed https://epoch.ai/atom.xml; feed ok (50 entries)",
-   "seconds": 0.5,
+   "fallback": "",
+   "seconds": 0.8,
    "items": []
   },
   {
@@ -874,7 +985,8 @@
    "home": "https://www.exponentialview.co/feed",
    "status": "ok",
    "note": "feed ok (20 entries)",
-   "seconds": 0.7,
+   "fallback": "",
+   "seconds": 1.0,
    "items": [
     {
      "title": "🗞️ The Substack bears are wrong",
@@ -894,7 +1006,8 @@
    "home": "https://www.aspistrategist.org.au/feed/",
    "status": "ok",
    "note": "feed ok (100 entries)",
-   "seconds": 0.9,
+   "fallback": "",
+   "seconds": 1.9,
    "items": [
     {
      "title": "Australia’s intelligence watchdogs are understaffed, just as their remit grows",
@@ -938,7 +1051,8 @@
    "home": "https://rss.nytimes.com/services/xml/rss/nyt/Business.xml",
    "status": "ok",
    "note": "feed ok (50 entries)",
-   "seconds": 0.3,
+   "fallback": "",
+   "seconds": 0.4,
    "items": [
     {
      "title": "To Pay Off Debt, Trump Media Turns to Staunch Ally: Crypto Companies",
@@ -1024,6 +1138,7 @@
    "home": "https://rss.nytimes.com/services/xml/rss/nyt/Economy.xml",
    "status": "ok",
    "note": "feed ok (20 entries)",
+   "fallback": "",
    "seconds": 0.2,
    "items": [
     {
@@ -1061,7 +1176,8 @@
    "home": "https://www.ft.com/rss/home",
    "status": "ok",
    "note": "feed ok (10 entries)",
-   "seconds": 0.6,
+   "fallback": "",
+   "seconds": 0.8,
    "items": [
     {
      "title": "Huang vows to ‘keep national security in mind’ after Washington grilling",
@@ -1132,10 +1248,11 @@
     "all"
    ],
    "access": "free",
-   "home": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=20910258",
+   "home": "",
    "status": "error",
-   "note": "HTTPError: 403 Client Error: Forbidden for url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=20910258",
-   "seconds": 0.1,
+   "note": "HTTPError: 403 Client Error: Forbidden for url: https://www.cnbc.com/id/20910258/device/rss/rss.html | HTTPError: 403 Client Error: Forbidden for url: https://www.cnbc.com/id/10000664/device/rss/rss.html",
+   "fallback": "",
+   "seconds": 0.3,
    "items": []
   },
   {
@@ -1147,8 +1264,9 @@
    "access": "free",
    "home": "https://www.abc.net.au/news/business",
    "status": "ok",
-   "note": "page ok, first run: 38 links saved as a baseline",
-   "seconds": 0.6,
+   "note": "page ok (38 links, 0 new)",
+   "fallback": "",
+   "seconds": 0.7,
    "items": []
   }
  ]
