@@ -69,11 +69,10 @@ def fetch(tickers, errors):
                 merged = dict(clean(daily["Close"])) if not daily.empty else {}
                 hourly = t.history(period="5d", interval="60m", auto_adjust=False)
                 if not hourly.empty:
-                    recent = dict(clean(hourly["Close"]))  # last hourly close of each local date
-                    newest = max(recent)
-                    for d, v in recent.items():
-                        if d not in merged or d == newest:
-                            merged[d] = v
+                    # Last hourly close of each local date; only fills days the daily feed is missing,
+                    # so official daily closes always win.
+                    for d, v in clean(hourly["Close"]):
+                        merged.setdefault(d, v)
                 if merged:
                     return ticker, sorted(merged.items())
                 break
