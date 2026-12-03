@@ -6,6 +6,7 @@ trading, and about 3 months of daily closes for the trend line.
 """
 
 import json
+import time
 import math
 import sys
 from datetime import datetime, timezone
@@ -28,7 +29,7 @@ MARKETS = [
     ("N225", "Nikkei 225", "Asia", "^N225", "pct", 0, "Asia/Tokyo", 9.0, 15.5),
     ("HSI", "Hang Seng", "Asia", "^HSI", "pct", 0, "Asia/Hong_Kong", 9.5, 16.2),
     ("CSI300", "CSI 300", "Asia", "000300.SS", "pct", 2, "Asia/Shanghai", 9.5, 15.0),
-    ("USDCNY", "USD/CNY", "Asia", "CNY=X", "pct", 4, None, 0, 0),
+    ("USDCNY", "USD/CNY", "Asia", "CNY=X|USDCNY=X|CNH=X", "pct", 4, None, 0, 0),
     ("STOXX600", "Stoxx 600", "Europe", "^STOXX", "pct", 2, "Europe/Berlin", 9.0, 17.5),
     ("FTSE", "FTSE 100", "Europe", "^FTSE", "pct", 1, "Europe/London", 8.0, 16.5),
     ("EURUSD", "EUR/USD", "Europe", "EURUSD=X", "pct", 4, None, 0, 0),
@@ -52,6 +53,28 @@ def clean(series):
     return out
 
 
+def fetch(tickers, errors):
+    """Daily closes for the first ticker (of 'A|B|C' alternatives) that returns data.
+
+    Each ticker is fetched on its own so that markets in different time zones
+    keep their own trading dates.
+    """
+    for ticker in tickers.split("|"):
+        for attempt in range(2):
+            try:
+                hist = yf.Ticker(ticker).history(period="6mo", interval="1d", auto_adjust=False)
+                points = clean(hist["Close"]) if not hist.empty else []
+                if points:
+                    return points
+                break
+            except Exception as exc:
+                errors.append(f"{ticker}: {exc}")
+                time.sleep(3)
+        time.sleep(0.5)
+    errors.append(f"{tickers}: no data")
+    return []
+
+
 def status_for(last_date, tz, open_h, close_h, now_utc):
     """'close' if the latest bar is finished, 'intraday' if the market is still trading."""
     if tz is None:
@@ -65,21 +88,15 @@ def status_for(last_date, tz, open_h, close_h, now_utc):
 
 def main():
     now = datetime.now(timezone.utc)
-    tickers = [m[3] for m in MARKETS if m[3]]
-    raw = yf.download(tickers, period="6mo", interval="1d", auto_adjust=False,
-                      progress=False, group_by="ticker", threads=True)
-
     markets, errors = [], []
     for key, name, group, ticker, chg_type, dec, tz, open_h, close_h in MARKETS:
         row = {"key": key, "name": name, "group": group, "ticker": ticker, "dec": dec,
                "chg_type": chg_type, "level": None, "prev": None, "chg": None,
                "last_date": None, "status": "no data", "history": []}
         if ticker:
-            try:
-                points = clean(raw[ticker]["Close"])
-            except Exception as exc:  # ticker missing from the download
-                points = []
-                errors.append(f"{ticker}: {exc}")
+            points = fetch(ticker, errors)
+            ticker = ticker.split("|")[0]
+            row["ticker"] = ticker
             if key == "US10Y" and points and points[-1][1] > 20:
                 points = [(d, v / 10) for d, v in points]  # older ^TNX quotes are yield x 10
             if points:
@@ -94,8 +111,6 @@ def main():
                            last_date=points[-1][0],
                            status=status_for(points[-1][0], tz, open_h, close_h, now),
                            history=[[d, round(v, 4)] for d, v in points[-HISTORY_POINTS:]])
-            else:
-                errors.append(f"{ticker}: no data")
         if chg_type == "bp":
             row["unit"] = "%"
         markets.append(row)
