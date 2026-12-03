@@ -1,10 +1,10 @@
 {
- "fetched_at_utc": "2026-12-03T02:11:44Z",
+ "fetched_at_utc": "2026-12-03T02:13:12Z",
  "window_hours": 48,
  "summary": {
   "sources": 120,
   "ok": 95,
-  "items": 440
+  "items": 437
  },
  "sources": [
   {
@@ -30,7 +30,7 @@
    "status": "ok",
    "note": "feed ok (1 entries)",
    "fallback": "",
-   "seconds": 1.2,
+   "seconds": 0.7,
    "items": []
   },
   {
@@ -43,7 +43,7 @@
    "status": "ok",
    "note": "page ok (21 links, 0 new)",
    "fallback": "",
-   "seconds": 0.3,
+   "seconds": 0.4,
    "items": []
   },
   {
@@ -56,7 +56,7 @@
    "status": "ok",
    "note": "page ok (10 links, 0 new)",
    "fallback": "",
-   "seconds": 0.8,
+   "seconds": 0.6,
    "items": []
   },
   {
@@ -70,7 +70,7 @@
    "status": "ok",
    "note": "page ok (3 links, 0 new)",
    "fallback": "",
-   "seconds": 0.8,
+   "seconds": 0.7,
    "items": []
   },
   {
@@ -84,7 +84,7 @@
    "status": "ok",
    "note": "page ok (10 links, 0 new)",
    "fallback": "",
-   "seconds": 0.6,
+   "seconds": 0.5,
    "items": []
   },
   {
@@ -97,7 +97,7 @@
    "status": "error",
    "note": "ConnectionError: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')) | ConnectionError: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))",
    "fallback": "search",
-   "seconds": 1.3,
+   "seconds": 1.1,
    "items": []
   },
   {
@@ -111,7 +111,7 @@
    "status": "ok",
    "note": "feed ok (50 entries)",
    "fallback": "",
-   "seconds": 8.8,
+   "seconds": 10.7,
    "items": []
   },
   {
@@ -158,7 +158,7 @@
    "status": "ok",
    "note": "page ok (6 links, 0 new)",
    "fallback": "",
-   "seconds": 0.3,
+   "seconds": 0.2,
    "items": []
   },
   {
@@ -172,7 +172,7 @@
    "status": "ok",
    "note": "feed ok (654 entries); matched 'Exchanges' by Goldman Sachs",
    "fallback": "",
-   "seconds": 0.9,
+   "seconds": 1.8,
    "items": [
     {
      "title": "How AI Is Reshaping the Workplace at Goldman Sachs",
@@ -193,7 +193,7 @@
    "status": "error",
    "note": "HTTPError: 404 Client Error: Not Found for url: https://am.jpmorgan.com/us/en/asset-management/adv/404/ | ValueError: podcast 'Eye on the Market' by 'Morgan' not found on Apple Podcasts",
    "fallback": "search",
-   "seconds": 1.4,
+   "seconds": 1.3,
    "items": []
   },
   {
@@ -207,7 +207,7 @@
    "status": "ok",
    "note": "page ok (15 links, 0 new)",
    "fallback": "",
-   "seconds": 0.7,
+   "seconds": 0.6,
    "items": []
   },
   {
@@ -220,7 +220,7 @@
    "status": "ok",
    "note": "feed ok (1767 entries); matched 'Thoughts on the Market' by Morgan Stanley",
    "fallback": "",
-   "seconds": 6.6,
+   "seconds": 12.2,
    "items": [
     {
      "title": "U.S.-China Tech Tensions Move Into New Territory",
@@ -248,7 +248,7 @@
    "status": "ok",
    "note": "page ok (4 links, 0 new)",
    "fallback": "",
-   "seconds": 0.3,
+   "seconds": 0.4,
    "items": []
   },
   {
@@ -261,7 +261,7 @@
    "status": "ok",
    "note": "page ok (5 links, 0 new)",
    "fallback": "",
-   "seconds": 1.4,
+   "seconds": 1.0,
    "items": []
   },
   {
@@ -275,7 +275,7 @@
    "status": "ok",
    "note": "feed ok (300 entries); matched 'The Brookings Current' by The Brookings Institution",
    "fallback": "",
-   "seconds": 3.8,
+   "seconds": 4.3,
    "items": []
   },
   {
@@ -288,7 +288,7 @@
    "status": "ok",
    "note": "page ok (14 links, 0 new)",
    "fallback": "",
-   "seconds": 1.2,
+   "seconds": 1.9,
    "items": []
   },
   {
@@ -316,7 +316,7 @@
    "status": "ok",
    "note": "feed ok (1317 entries); matched 'Odd Lots' by Bloomberg",
    "fallback": "",
-   "seconds": 7.0,
+   "seconds": 11.2,
    "items": []
   },
   {
@@ -329,7 +329,7 @@
    "status": "ok",
    "note": "feed ok (7 entries); matched 'Best of Luck with Kyla Scanlon' by Vox Media Podcast Network",
    "fallback": "search",
-   "seconds": 7.6,
+   "seconds": 8.4,
    "items": [
     {
      "title": "You have more time than you think (ft. Ben Cahn & Emil DeRosa)",
@@ -351,7 +351,7 @@
    "status": "ok",
    "note": "feed ok (20 entries)",
    "fallback": "",
-   "seconds": 1.4,
+   "seconds": 1.6,
    "items": []
   },
   {
@@ -365,7 +365,7 @@
    "status": "ok",
    "note": "feed ok (423 entries); matched 'Plain English with Derek Thompson' by The Ringer",
    "fallback": "",
-   "seconds": 2.9,
+   "seconds": 3.7,
    "items": [
     {
      "title": "Why Gen Z Hates the Economy",
@@ -386,7 +386,7 @@
    "status": "error",
    "note": "HTTPError: 403 Client Error: Forbidden for url: https://data.sec.gov/submissions/CIK0001536411.json | HTTPError: 403 Client Error: Forbidden for url: https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001536411&type=13F-",
    "fallback": "search",
-   "seconds": 19.6,
+   "seconds": 12.8,
    "items": []
   },
   {
@@ -399,7 +399,7 @@
    "status": "ok",
    "note": "feed ok (10 entries)",
    "fallback": "",
-   "seconds": 0.4,
+   "seconds": 1.2,
    "items": [
     {
      "title": "AWS re:Invent, Structural Security, Containing Agents",
@@ -425,7 +425,7 @@
    "status": "error",
    "note": "HTTPError: 404 Client Error: Not Found for url: https://a16z.com/feed/ | ValueError: no article links found on page (may need JavaScript)",
    "fallback": "search",
-   "seconds": 0.6,
+   "seconds": 1.8,
    "items": []
   },
   {
@@ -438,7 +438,7 @@
    "status": "ok",
    "note": "feed ok (1000 entries); matched 'The a16z Show' by Andreessen Horowitz",
    "fallback": "",
-   "seconds": 5.1,
+   "seconds": 7.5,
    "items": [
     {
      "title": "Is AI Breaking Cryptography? What the Latest Results Actually Mean | a16z Frontier",
@@ -465,7 +465,7 @@
    "status": "ok",
    "note": "feed ok (20 entries)",
    "fallback": "",
-   "seconds": 1.4,
+   "seconds": 2.6,
    "items": [
     {
      "title": "The Indonesians Paid $1 to Open Claude Accounts for Chinese Strangers",
@@ -491,7 +491,7 @@
    "status": "ok",
    "note": "feed ok (20 entries)",
    "fallback": "",
-   "seconds": 0.2,
+   "seconds": 0.9,
    "items": [
     {
      "title": "Day 2 of Kim’s PRC visit; Premier Li’s 1+10 Dialogue; New Chemicals SOE; Nvidia-gate",
@@ -517,7 +517,7 @@
    "status": "ok",
    "note": "feed ok (57 entries); matched 'Asia Inside Out' by Asia Society",
    "fallback": "",
-   "seconds": 1.5,
+   "seconds": 2.0,
    "items": []
   },
   {
@@ -543,7 +543,7 @@
    "status": "ok",
    "note": "page ok (1 links, 0 new)",
    "fallback": "",
-   "seconds": 0.8,
+   "seconds": 1.2,
    "items": []
   },
   {
@@ -557,7 +557,7 @@
    "status": "ok",
    "note": "feed ok (50 entries)",
    "fallback": "",
-   "seconds": 0.3,
+   "seconds": 0.4,
    "items": [
     {
      "title": "Violence against women is more than a women’s issue",
@@ -619,7 +619,7 @@
    "status": "error",
    "note": "HTTPError: 403 Client Error: Forbidden for url: https://www.iea.org/rss/news.xml | HTTPError: 404 Client Error: Not Found for url: https://www.iea.org/api/rss/news",
    "fallback": "search",
-   "seconds": 6.9,
+   "seconds": 7.1,
    "items": []
   },
   {
@@ -632,7 +632,7 @@
    "status": "ok",
    "note": "feed ok (14 entries)",
    "fallback": "",
-   "seconds": 0.2,
+   "seconds": 0.4,
    "items": [
     {
      "title": "Nevada relies on neighboring states for its transport fuels",
@@ -658,7 +658,7 @@
    "status": "error",
    "note": "HTTPError: 403 Client Error: Forbidden for url: https://www.aemo.com.au/rss | HTTPError: 403 Client Error: Forbidden for url: https://www.aemo.com.au/newsroom/media-release",
    "fallback": "search",
-   "seconds": 12.8,
+   "seconds": 13.2,
    "items": []
   },
   {
@@ -671,7 +671,7 @@
    "status": "error",
    "note": "HTTPError: 403 Client Error: Forbidden for url: https://ember-energy.org/feed/ | HTTPError: 403 Client Error: Forbidden for url: https://ember-energy.org/latest-insights/",
    "fallback": "search",
-   "seconds": 12.5,
+   "seconds": 12.4,
    "items": []
   },
   {
@@ -684,7 +684,7 @@
    "status": "error",
    "note": "ReadTimeout: HTTPSConnectionPool(host='www.industry.gov.au', port=443): Read timed out. (read timeout=40)",
    "fallback": "search",
-   "seconds": 40.8,
+   "seconds": 40.7,
    "items": []
   },
   {
@@ -783,7 +783,7 @@
    "status": "ok",
    "note": "feed ok (24 entries)",
    "fallback": "",
-   "seconds": 0.3,
+   "seconds": 0.2,
    "items": [
     {
      "title": "How Luke Miels is driving dealmaking at GSK",
@@ -869,7 +869,7 @@
    "status": "ok",
    "note": "feed ok (100 entries)",
    "fallback": "search",
-   "seconds": 6.1,
+   "seconds": 5.9,
    "items": [
     {
      "title": "AC and DC Electrochemistry, Revised",
@@ -889,7 +889,7 @@
    "status": "error",
    "note": "HTTPError: 403 Client Error: Forbidden for url: http://www.bom.gov.au/rss/ | HTTPError: 403 Client Error: Forbidden for url: https://beta.bom.gov.au/news-and-media",
    "fallback": "search",
-   "seconds": 13.1,
+   "seconds": 13.8,
    "items": []
   },
   {
@@ -902,7 +902,7 @@
    "status": "error",
    "note": "ValueError: feed has no entries | ValueError: no article links found on page (may need JavaScript)",
    "fallback": "search",
-   "seconds": 0.2,
+   "seconds": 0.3,
    "items": []
   },
   {
@@ -960,7 +960,7 @@
    "status": "ok",
    "note": "feed ok (20 entries)",
    "fallback": "",
-   "seconds": 0.6,
+   "seconds": 0.8,
    "items": []
   },
   {
@@ -973,7 +973,7 @@
    "status": "ok",
    "note": "found feed https://epoch.ai/atom.xml; feed ok (50 entries)",
    "fallback": "",
-   "seconds": 0.3,
+   "seconds": 0.2,
    "items": []
   },
   {
@@ -1007,7 +1007,7 @@
    "status": "ok",
    "note": "feed ok (100 entries)",
    "fallback": "",
-   "seconds": 1.8,
+   "seconds": 1.3,
    "items": [
     {
      "title": "Anthropic’s infeasible attack is no reason to delay quantum-resistant encryption",
@@ -1058,7 +1058,7 @@
    "status": "ok",
    "note": "feed ok (50 entries)",
    "fallback": "",
-   "seconds": 0.1,
+   "seconds": 0.2,
    "items": [
     {
      "title": "To Pay Off Debt, Trump Media Turns to Staunch Ally: Crypto Companies",
@@ -1145,7 +1145,7 @@
    "status": "ok",
    "note": "feed ok (20 entries)",
    "fallback": "",
-   "seconds": 0.0,
+   "seconds": 0.1,
    "items": [
     {
      "title": "The Most Glaring Contradiction in Jensen Huang’s Interview With Congress",
@@ -1183,12 +1183,12 @@
    "status": "ok",
    "note": "feed ok (10 entries)",
    "fallback": "",
-   "seconds": 0.4,
+   "seconds": 0.8,
    "items": [
     {
      "title": "Huang vows to ‘keep national security in mind’ after Washington grilling",
      "url": "https://www.ft.com/content/e41fe9b1-faff-46c3-ba13-14d5a4b13dbb?syn-25a6b1a6=1",
-     "published": "2026-12-02T21:01:18+00:00",
+     "published": "2026-12-03T01:57:24+00:00",
      "summary": "Top Republican says Nvidia boss was ‘very naive’ about China espionage as Congress demands details of affair with alleged spy"
     },
     {
@@ -1258,7 +1258,7 @@
    "status": "error",
    "note": "HTTPError: 403 Client Error: Forbidden for url: https://www.cnbc.com/id/20910258/device/rss/rss.html | HTTPError: 403 Client Error: Forbidden for url: https://www.cnbc.com/id/10000664/device/rss/rss.html",
    "fallback": "search",
-   "seconds": 12.3,
+   "seconds": 12.4,
    "items": []
   },
   {
@@ -1270,17 +1270,10 @@
    "access": "free",
    "home": "https://www.abc.net.au/news/business",
    "status": "ok",
-   "note": "page ok (39 links, 1 new)",
+   "note": "page ok (39 links, 0 new)",
    "fallback": "",
    "seconds": 0.4,
-   "items": [
-    {
-     "title": "Indigenous site runs dry as Andrew Forrest's Fortescue seeks more water",
-     "url": "https://www.abc.net.au/news/2026-12-03/sacred-spring-runs-dry-as-andrew-forrests-fortescue-seeks-water/107440704",
-     "published": null,
-     "summary": ""
-    }
-   ]
+   "items": []
   },
   {
    "name": "MacroBusiness",
@@ -1292,7 +1285,7 @@
    "status": "ok",
    "note": "feed ok (30 entries)",
    "fallback": "",
-   "seconds": 0.6,
+   "seconds": 1.1,
    "items": [
     {
      "title": "Real estate sector hammered by plunging sales volumes, prices",
@@ -1378,7 +1371,7 @@
    "status": "ok",
    "note": "feed ok (25 entries)",
    "fallback": "",
-   "seconds": 0.2,
+   "seconds": 0.3,
    "items": [
     {
      "title": "Can Australia’s summer music festivals weather the rising cost of climate risk?",
@@ -1424,7 +1417,7 @@
    "status": "ok",
    "note": "feed ok (50 entries)",
    "fallback": "",
-   "seconds": 1.3,
+   "seconds": 0.7,
    "items": [
     {
      "title": "Lunch Wrap: Miners on a roll as Northern Star’s suitor sweetens the chase",
@@ -1511,7 +1504,7 @@
    "status": "ok",
    "note": "feed ok (10 entries)",
    "fallback": "",
-   "seconds": 0.1,
+   "seconds": 0.4,
    "items": [
     {
      "title": "Federal Labor approves giant coal mine extension that will “pump out climate pollution” for decades",
@@ -1586,7 +1579,7 @@
    "status": "ok",
    "note": "feed ok (30 entries)",
    "fallback": "",
-   "seconds": 1.8,
+   "seconds": 2.2,
    "items": []
   },
   {
@@ -1600,7 +1593,7 @@
    "status": "ok",
    "note": "feed ok (200 entries)",
    "fallback": "",
-   "seconds": 1.1,
+   "seconds": 1.2,
    "items": [
     {
      "title": "World news wrapup: 3 December 2026",
@@ -1670,7 +1663,7 @@
    "status": "ok",
    "note": "feed ok (10 entries)",
    "fallback": "",
-   "seconds": 2.1,
+   "seconds": 0.3,
    "items": [
     {
      "title": "Autodesk and GHD explore better data for infrastructure delivery",
@@ -1714,8 +1707,8 @@
    "home": "https://watersource.awa.asn.au/feed/",
    "status": "error",
    "note": "HTTPError: 404 Client Error: Not Found for url: https://www.awa.asn.au/feed/",
-   "fallback": "",
-   "seconds": 1.1,
+   "fallback": "search",
+   "seconds": 1.6,
    "items": []
   },
   {
@@ -1728,7 +1721,7 @@
    "status": "ok",
    "note": "feed ok (25 entries)",
    "fallback": "",
-   "seconds": 0.5,
+   "seconds": 0.8,
    "items": []
   },
   {
@@ -1741,7 +1734,7 @@
    "status": "ok",
    "note": "feed ok (100 entries)",
    "fallback": "",
-   "seconds": 1.0,
+   "seconds": 1.9,
    "items": []
   },
   {
@@ -1769,7 +1762,7 @@
    "status": "ok",
    "note": "feed ok (20 entries)",
    "fallback": "",
-   "seconds": 0.2,
+   "seconds": 0.3,
    "items": []
   },
   {
@@ -1782,8 +1775,14 @@
    "status": "ok",
    "note": "feed ok (20 entries)",
    "fallback": "",
-   "seconds": 0.4,
+   "seconds": 0.5,
    "items": [
+    {
+     "title": "Hong Kong Asset Manager Sees Shift in Japan Investment",
+     "url": "https://www.bloomberg.com/news/videos/2026-12-03/hong-kong-asset-manager-sees-shift-in-japan-investment-video",
+     "published": "2026-12-03T02:08:54+00:00",
+     "summary": "Speaking on the sidelines of the Bloomberg Invest Tokyo 2026 summit, Chen Ding, CEO of CSOP Asset Management, says Japan has moved from a tactical investment to a constructive market opportunity amid corporate governance reforms and the positioning of Japanese companies in AI-related trades. (Source: Bloomberg)"
+    },
     {
      "title": "Asian Stocks Rise as Korea Leads, Oil Advances: Markets Wrap",
      "url": "https://www.bloomberg.com/news/articles/2026-12-02/-stock-market-today-dow-s-p-live-updates",
@@ -1849,12 +1848,6 @@
      "url": "https://www.bloomberg.com/news/articles/2026-12-03/gold-holds-gain-after-soft-us-jobs-data-eases-downward-pressure",
      "published": "2026-12-03T00:13:25+00:00",
      "summary": "Gold held a gain as weaker-than-expected US labor data eased some worries about further Federal Reserve interest-rate hikes, ahead of another key jobs report later this week."
-    },
-    {
-     "title": "Bank of Canada Too Hawkish as Tariffs Hit, RBC’s Lascelles Says",
-     "url": "https://www.bloomberg.com/news/articles/2026-12-03/bank-of-canada-too-hawkish-as-tariffs-hit-rbc-s-lascelles-says",
-     "published": "2026-12-03T00:10:04+00:00",
-     "summary": "The Bank of Canada is raising interest rates “a bit more than they need to” amid signs of weakness in an economy facing US tariffs, RBC Global Asset Management Chief Economist Eric Lascelles said, a week ahead of the central bank’s final rate decision of 2026."
     }
    ]
   },
@@ -1869,7 +1862,7 @@
    "status": "ok",
    "note": "feed ok (20 entries)",
    "fallback": "",
-   "seconds": 0.5,
+   "seconds": 0.3,
    "items": []
   },
   {
@@ -1883,7 +1876,7 @@
    "status": "ok",
    "note": "feed ok (15 entries)",
    "fallback": "",
-   "seconds": 0.2,
+   "seconds": 0.1,
    "items": [
     {
      "title": "AI will help fix some of the problems with the internet",
@@ -1958,7 +1951,7 @@
    "status": "ok",
    "note": "feed ok (10 entries)",
    "fallback": "",
-   "seconds": 0.2,
+   "seconds": 0.5,
    "items": [
     {
      "title": "Many IVF Clinics Set Age Limits. Doctors and Policymakers Are Pushing Back.",
@@ -1996,7 +1989,7 @@
    "status": "ok",
    "note": "feed ok (15 entries)",
    "fallback": "",
-   "seconds": 0.3,
+   "seconds": 1.0,
    "items": [
     {
      "title": "Boris Vujčić: Effective macroprudential policy in an uncertain world",
@@ -2046,7 +2039,7 @@
    "status": "ok",
    "note": "feed ok (48 entries)",
    "fallback": "",
-   "seconds": 0.2,
+   "seconds": 0.5,
    "items": [
     {
      "title": "Sources of Changes in Current Account Balances (Projections for Dec.)",
@@ -2113,8 +2106,8 @@
    "home": "https://www.imf.org/en/Blogs/rss",
    "status": "error",
    "note": "HTTPError: 404 Client Error: Not Found for url: https://www.imf.org/en/Blogs/rss",
-   "fallback": "",
-   "seconds": 0.3,
+   "fallback": "search",
+   "seconds": 0.4,
    "items": []
   },
   {
@@ -2126,8 +2119,8 @@
    "home": "https://www.bis.org/doclist/all_rss.rss",
    "status": "error",
    "note": "HTTPError: 404 Client Error: Not Found for url: https://www.bis.org/doclist/all_rss.rss",
-   "fallback": "",
-   "seconds": 1.5,
+   "fallback": "search",
+   "seconds": 4.7,
    "items": []
   },
   {
@@ -2141,7 +2134,7 @@
    "status": "ok",
    "note": "feed ok (300 entries)",
    "fallback": "",
-   "seconds": 0.1,
+   "seconds": 0.2,
    "items": [
     {
      "title": "Unpacking Warren Buffett’s remarkable record",
@@ -2397,7 +2390,7 @@
      "summary": "Rising housing costs and short-term rentals are pushing Cape Town residents farther from jobs and opportunity."
     },
     {
-     "title": "Iran war live: Houthi missile debris hits Riyadh office tower; four injured",
+     "title": "Iran war live: Houthi missile debris hits Riyadh office tower, four injured",
      "url": "https://www.aljazeera.com/news/liveblog/2026/12/3/iran-war-live-tehran-threatens-to-hit-regional-energy-hubs-if-attacked?traffic_source=rss",
      "published": "2026-12-03T00:00:00+00:00",
      "summary": "Saudi-led coalition says four injured after intercepted Houthi cruise missile debris hits Riyadh office tower."
@@ -2445,8 +2438,8 @@
    "home": "https://www.bruegel.org/rss.xml",
    "status": "error",
    "note": "HTTPError: 403 Client Error: Forbidden for url: https://www.bruegel.org/rss.xml",
-   "fallback": "",
-   "seconds": 6.1,
+   "fallback": "search",
+   "seconds": 6.3,
    "items": []
   },
   {
@@ -2459,7 +2452,7 @@
    "status": "ok",
    "note": "feed ok (50 entries)",
    "fallback": "",
-   "seconds": 0.5,
+   "seconds": 0.6,
    "items": [
     {
      "title": "China reins in billion-dollar betel nut industry as cancer concerns grow",
@@ -2545,7 +2538,7 @@
    "status": "ok",
    "note": "feed ok (50 entries)",
    "fallback": "",
-   "seconds": 0.5,
+   "seconds": 0.4,
    "items": [
     {
      "title": "New compact ballistic missile could give China’s export J-10 jets a major boost",
@@ -2630,7 +2623,7 @@
    "home": "https://www.caixinglobal.com/rss.xml",
    "status": "error",
    "note": "HTTPError: 404 Client Error: Not Found for url: https://www.caixinglobal.com/rss.xml",
-   "fallback": "",
+   "fallback": "search",
    "seconds": 0.5,
    "items": []
   },
@@ -2644,7 +2637,7 @@
    "status": "ok",
    "note": "feed ok (20 entries)",
    "fallback": "",
-   "seconds": 0.3,
+   "seconds": 0.4,
    "items": []
   },
   {
@@ -2657,7 +2650,7 @@
    "status": "ok",
    "note": "feed ok (10 entries)",
    "fallback": "",
-   "seconds": 0.4,
+   "seconds": 0.8,
    "items": []
   },
   {
@@ -2670,7 +2663,7 @@
    "status": "ok",
    "note": "feed ok (15 entries)",
    "fallback": "",
-   "seconds": 0.4,
+   "seconds": 0.6,
    "items": [
     {
      "title": "The 2027 Oil Glut Exists on Paper, Not in the Tanks",
@@ -2765,18 +2758,6 @@
      "summary": "The final version softens a provision that would have tied utilities’ return on equity to a fluctuating U.S. Treasury benchmark."
     },
     {
-     "title": "Permitting bill heads to Trump’s desk as Democrats eye additional reforms",
-     "url": "https://www.utilitydive.com/news/permitting-bill-heads-to-trumps-desk-as-democrats-eye-additional-reforms/876143/",
-     "published": "2026-12-02T15:46:32+00:00",
-     "summary": "“The administration is going to pay a very high price if they try to do what they've done over the last couple years and have a political vendetta against solar and wind projects,” Rep. Josh Harder, D-Calif., told Utility Dive."
-    },
-    {
-     "title": "IPPs see power supply hedging, load management as keys to affordability",
-     "url": "https://www.utilitydive.com/news/constellation-nrg-vistra-hedging-load-management-affordability/876131/",
-     "published": "2026-12-02T15:13:51+00:00",
-     "summary": "Independent power producers can offer utilities electricity at “a small fraction of new-build costs,” but are not seeing great interest because utilities “don't earn a return on securing a good contract,” the CEO of Constellation said."
-    },
-    {
      "title": "Ontario to stand up Canada’s ‘first multi-utility flexibility market’",
      "url": "https://www.utilitydive.com/news/ontario-to-stand-up-canadas-first-multi-utility-flexibility-market/876129/",
      "published": "2026-12-02T15:05:31+00:00",
@@ -2818,7 +2799,7 @@
    "status": "ok",
    "note": "feed ok (12 entries)",
    "fallback": "",
-   "seconds": 0.7,
+   "seconds": 0.5,
    "items": [
     {
      "title": "Climate change has made powerful El Niño ‘6.5 times more likely’",
@@ -2839,7 +2820,7 @@
    "status": "ok",
    "note": "feed ok (50 entries)",
    "fallback": "",
-   "seconds": 0.9,
+   "seconds": 1.2,
    "items": [
     {
      "title": "INL to support Bluecore reactor testing and development",
@@ -3000,7 +2981,7 @@
    "status": "ok",
    "note": "feed ok (100 entries)",
    "fallback": "",
-   "seconds": 0.3,
+   "seconds": 0.1,
    "items": [
     {
      "title": "In rare reversal, Idaho county overturns ban on clean energy",
@@ -3062,7 +3043,7 @@
    "status": "ok",
    "note": "feed ok (36 entries)",
    "fallback": "",
-   "seconds": 0.2,
+   "seconds": 0.3,
    "items": [
     {
      "title": "ACG closes $220 million acquisition of Blue Moon Norway",
@@ -3147,7 +3128,7 @@
    "home": "https://discoveryalert.com.au/feed/",
    "status": "error",
    "note": "ValueError: feed has no entries",
-   "fallback": "",
+   "fallback": "search",
    "seconds": 1.1,
    "items": []
   },
@@ -3160,8 +3141,8 @@
    "home": "https://www.kitco.com/news/category/mining/rss",
    "status": "error",
    "note": "ValueError: feed has no entries",
-   "fallback": "",
-   "seconds": 0.2,
+   "fallback": "search",
+   "seconds": 0.4,
    "items": []
   },
   {
@@ -3175,7 +3156,7 @@
    "status": "ok",
    "note": "feed ok (50 entries)",
    "fallback": "",
-   "seconds": 0.3,
+   "seconds": 0.4,
    "items": [
     {
      "title": "ISF’s guide to building a better framework for global seed regulation",
@@ -3213,7 +3194,7 @@
    "status": "ok",
    "note": "feed ok (25 entries)",
    "fallback": "",
-   "seconds": 0.2,
+   "seconds": 0.3,
    "items": [
     {
      "title": "Gilead adds targets to Genesis AI alliance in expanded $1.3B deal",
@@ -3362,7 +3343,7 @@
    "status": "ok",
    "note": "feed ok (10 entries)",
    "fallback": "",
-   "seconds": 0.1,
+   "seconds": 0.2,
    "items": [
     {
      "title": "J&J invests $850M to expand manufacturing in California, Puerto Rico",
@@ -3492,8 +3473,8 @@
    "home": "https://longevity.technology/feed/",
    "status": "error",
    "note": "HTTPError: 502 Server Error: Bad Gateway for url: https://longevity.technology/feed/",
-   "fallback": "",
-   "seconds": 0.3,
+   "fallback": "search",
+   "seconds": 0.5,
    "items": []
   },
   {
@@ -3505,8 +3486,8 @@
    "home": "https://smartwatermagazine.com/rss.xml",
    "status": "error",
    "note": "HTTPError: 429 Client Error: Too Many Requests for url: https://smartwatermagazine.com/rss.xml",
-   "fallback": "",
-   "seconds": 6.3,
+   "fallback": "search",
+   "seconds": 6.5,
    "items": []
   },
   {
@@ -3606,8 +3587,8 @@
    "home": "https://www.waterflow.io/blog/rss.xml",
    "status": "error",
    "note": "ValueError: feed has no entries",
-   "fallback": "",
-   "seconds": 0.1,
+   "fallback": "search",
+   "seconds": 0.3,
    "items": []
   },
   {
@@ -3619,8 +3600,8 @@
    "home": "https://www.waterworld.com/rss",
    "status": "error",
    "note": "HTTPError: 404 Client Error: Not Found for url: https://www.waterworld.com/rss",
-   "fallback": "",
-   "seconds": 0.2,
+   "fallback": "search",
+   "seconds": 0.3,
    "items": []
   },
   {
@@ -3633,7 +3614,7 @@
    "status": "ok",
    "note": "feed ok (10 entries)",
    "fallback": "",
-   "seconds": 0.2,
+   "seconds": 0.3,
    "items": [
     {
      "title": "Contracts for Dec. 2, 2026",
@@ -3745,7 +3726,7 @@
    "status": "ok",
    "note": "feed ok (32 entries)",
    "fallback": "",
-   "seconds": 0.3,
+   "seconds": 0.8,
    "items": [
     {
      "title": "China’s FH-97A Loyal Wingman Drone Reappears As A Real Aircraft",
@@ -3813,7 +3794,7 @@
    "status": "ok",
    "note": "feed ok (24 entries)",
    "fallback": "",
-   "seconds": 0.2,
+   "seconds": 0.5,
    "items": [
     {
      "title": "China’s recent space test adds to orbital weapon drumbeat",
@@ -3907,7 +3888,7 @@
    "status": "ok",
    "note": "feed ok (10 entries)",
    "fallback": "",
-   "seconds": 0.1,
+   "seconds": 0.2,
    "items": [
     {
      "title": "Qubit Pharmaceuticals to Close After Six Years in Quantum Drug Discovery",
@@ -4063,7 +4044,7 @@
    "status": "ok",
    "note": "feed ok (10 entries)",
    "fallback": "",
-   "seconds": 0.1,
+   "seconds": 0.4,
    "items": [
     {
      "title": "How renewables can work together for cheaper power",
@@ -4124,8 +4105,8 @@
    "home": "https://importai.substack.com/feed",
    "status": "error",
    "note": "HTTPError: 403 Client Error: Forbidden for url: https://importai.substack.com/feed",
-   "fallback": "",
-   "seconds": 6.1,
+   "fallback": "search",
+   "seconds": 6.2,
    "items": []
   },
   {
@@ -4138,7 +4119,7 @@
    "status": "ok",
    "note": "feed ok (20 entries)",
    "fallback": "",
-   "seconds": 0.3,
+   "seconds": 0.5,
    "items": [
     {
      "title": "My Essay on Michael Levin in LIFE",
@@ -4158,7 +4139,7 @@
    "status": "ok",
    "note": "feed ok (20 entries)",
    "fallback": "",
-   "seconds": 0.3,
+   "seconds": 0.6,
    "items": []
   },
   {
@@ -4170,8 +4151,8 @@
    "home": "https://news.crunchbase.com/feed/",
    "status": "error",
    "note": "HTTPError: 403 Client Error: Forbidden for url: https://news.crunchbase.com/feed/",
-   "fallback": "",
-   "seconds": 6.1,
+   "fallback": "search",
+   "seconds": 6.2,
    "items": []
   },
   {
@@ -4184,7 +4165,7 @@
    "status": "ok",
    "note": "feed ok (20 entries)",
    "fallback": "",
-   "seconds": 0.1,
+   "seconds": 0.2,
    "items": [
     {
      "title": "OpenAI reverses Cursor cutoff after new deal with SpaceX",
@@ -4270,7 +4251,7 @@
    "status": "ok",
    "note": "feed ok (7 entries)",
    "fallback": "",
-   "seconds": 0.2,
+   "seconds": 0.4,
    "items": [
     {
      "title": "Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries, and so forth",
