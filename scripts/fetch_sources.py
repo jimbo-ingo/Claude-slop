@@ -180,10 +180,14 @@ def sweep(src, seen):
         items, note, status = [], "email-only newsletter: read it from Gmail", "skipped"
     else:
         errors = []
-        for a in src.get("try") or [src]:
+        attempts = src.get("try") or [src]
+        for i, a in enumerate(attempts):
             try:
                 items, note = attempt(a, seen)
                 status = "ok"
+                if not items and i < len(attempts) - 1 and "first run" not in note:
+                    errors.append(f"{note}, nothing in the last {WINDOW_HOURS}h")
+                    continue  # stale feed: try the next route
                 break
             except Exception as exc:
                 errors.append(f"{type(exc).__name__}: {str(exc)[:120]}")
