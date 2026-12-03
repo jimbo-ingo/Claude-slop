@@ -71,7 +71,7 @@ def fetch(tickers, errors):
                 if not hourly.empty:
                     # Last hourly close of each local date; only fills days the daily feed is missing,
                     # so official daily closes always win.
-                    for d, v in clean(hourly["Close"]):
+                    for d, v in dict(clean(hourly["Close"])).items():
                         merged.setdefault(d, v)
                 if merged:
                     return ticker, sorted(merged.items())
