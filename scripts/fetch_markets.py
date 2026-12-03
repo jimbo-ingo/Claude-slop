@@ -13,6 +13,10 @@ from datetime import datetime, timezone
 from pathlib import Path
 from zoneinfo import ZoneInfo
 
+import csv
+import io
+
+import requests
 import yfinance as yf
 
 # key, name, group, Yahoo ticker, change type, decimals, exchange tz, open, close (local hours)
@@ -20,7 +24,7 @@ import yfinance as yf
 MARKETS = [
     ("ASX200", "ASX 200", "Australia", "^AXJO", "pct", 1, "Australia/Sydney", 10.0, 16.2),
     ("AUDUSD", "AUD/USD", "Australia", "AUDUSD=X", "pct", 4, None, 0, 0),
-    ("AU10Y", "Australian 10-year yield", "Australia", None, "bp", 2, None, 0, 0),
+    ("AU10Y", "Australian 10-year yield", "Australia", "RBA:FCMYGBAG10D", "bp", 2, None, 0, 0),
     ("SPX", "S&P 500", "US", "^GSPC", "pct", 2, "America/New_York", 9.5, 16.0),
     ("IXIC", "Nasdaq Composite", "US", "^IXIC", "pct", 2, "America/New_York", 9.5, 16.0),
     ("US10Y", "US 10-year yield", "US", "^TNX", "bp", 2, "America/New_York", 8.0, 15.0),
@@ -84,6 +88,36 @@ def fetch(tickers, errors):
     return tickers.split("|")[0], []
 
 
+RBA_TABLES = ["https://www.rba.gov.au/statistics/tables/csv/f2-data.csv",
+              "https://www.rba.gov.au/statistics/tables/csv/f2.1-data.csv"]
+
+
+def fetch_rba(series_id, errors):
+    """Daily Australian Government bond yields from the RBA's statistical table F2 (CSV)."""
+    for url in RBA_TABLES:
+        try:
+            r = requests.get(url, timeout=30, headers={"User-Agent": "Mozilla/5.0 DailyBrief"})
+            r.raise_for_status()
+            rows = list(csv.reader(io.StringIO(r.content.decode("utf-8-sig", errors="replace"))))
+            ids = next(row for row in rows if row and row[0].strip() == "Series ID")
+            col = [c.strip() for c in ids].index(series_id)
+            points = []
+            for row in rows:
+                if len(row) <= col or not row[col].strip():
+                    continue
+                try:
+                    d = datetime.strptime(row[0].strip(), "%d-%b-%Y").date().isoformat()
+                    points.append((d, float(row[col])))
+                except ValueError:
+                    continue
+            if points:
+                return sorted(points)
+            errors.append(f"{url}: no data for {series_id}")
+        except Exception as exc:
+            errors.append(f"{url}: {type(exc).__name__}: {str(exc)[:100]}")
+    return []
+
+
 def status_for(last_date, tz, open_h, close_h, now_utc):
     """'close' if the latest bar is finished, 'intraday' if the market is still trading."""
     if tz is None:
@@ -111,7 +145,10 @@ def main():
                "chg_type": chg_type, "level": None, "prev": None, "chg": None,
                "last_date": None, "status": "no data", "history": []}
         if ticker:
-            ticker, points = fetch(ticker, errors)
+            if ticker.startswith("RBA:"):
+                points = fetch_rba(ticker[4:], errors)
+            else:
+                ticker, points = fetch(ticker, errors)
             row["ticker"] = ticker
             # Keep earlier history from the last run so gaps in Yahoo's feed fill over time.
             merged = dict((d, v) for d, v in previous.get(key, []))
