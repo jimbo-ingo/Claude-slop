@@ -1,0 +1,375 @@
+{
+ "fetched_at_utc": "2026-12-03T04:43:12+00:00",
+ "source": "Yahoo Finance via yfinance; ASX 200 members from Wikipedia",
+ "errors": [],
+ "asx_date": "2026-12-03",
+ "asx_count": 191,
+ "asx_top": [
+  {
+   "code": "DRO",
+   "name": "Droneshield",
+   "sector": "Industrials",
+   "level": 1.445,
+   "chg": 9.47
+  },
+  {
+   "code": "4DX",
+   "name": "4DMedical",
+   "sector": "Healthcare",
+   "level": 2.46,
+   "chg": 6.96
+  },
+  {
+   "code": "LTR",
+   "name": "Liontown Resources",
+   "sector": "Materials",
+   "level": 0.615,
+   "chg": 6.96
+  },
+  {
+   "code": "ZIP",
+   "name": "Zip",
+   "sector": "Financials",
+   "level": 8.9,
+   "chg": 6.71
+  },
+  {
+   "code": "CYL",
+   "name": "Catalyst Metals",
+   "sector": "Materials",
+   "level": 4.54,
+   "chg": 6.57
+  },
+  {
+   "code": "MXT",
+   "name": "Metrics Master Income Trust",
+   "sector": "Financials",
+   "level": 1.565,
+   "chg": 6.46
+  }
+ ],
+ "asx_bottom": [
+  {
+   "code": "CSL",
+   "name": "CSL",
+   "sector": "Healthcare",
+   "level": 191.89,
+   "chg": -7.57
+  },
+  {
+   "code": "SNZ",
+   "name": "Summerset Group Holdings",
+   "sector": "Healthcare",
+   "level": 4.655,
+   "chg": -5.77
+  },
+  {
+   "code": "JBH",
+   "name": "JB Hi-Fi",
+   "sector": "Consumer Discretionary",
+   "level": 73.31,
+   "chg": -4.36
+  },
+  {
+   "code": "STO",
+   "name": "Santos",
+   "sector": "Energy",
+   "level": 9.68,
+   "chg": -3.68
+  },
+  {
+   "code": "VEA",
+   "name": "Viva Energy",
+   "sector": "Energy",
+   "level": 2.625,
+   "chg": -3.49
+  },
+  {
+   "code": "ARB",
+   "name": "ARB Corporation",
+   "sector": "Consumer Discretionary",
+   "level": 18.01,
+   "chg": -3.38
+  }
+ ],
+ "highs": [
+  {
+   "code": "AUB",
+   "name": "AUB Group",
+   "sector": "Financials",
+   "level": 32.755,
+   "chg": 1.16
+  },
+  {
+   "code": "QBE",
+   "name": "QBE Insurance",
+   "sector": "Financials",
+   "level": 28.375,
+   "chg": 0.91
+  },
+  {
+   "code": "ARG",
+   "name": "Argo Investments",
+   "sector": "Financials",
+   "level": 9.67,
+   "chg": 0.62
+  },
+  {
+   "code": "ASX",
+   "name": "ASX",
+   "sector": "Financials",
+   "level": 68.68,
+   "chg": 0.37
+  },
+  {
+   "code": "ALL",
+   "name": "Aristocrat Leisure",
+   "sector": "Consumer Discretionary",
+   "level": 67.385,
+   "chg": 0.25
+  },
+  {
+   "code": "SUN",
+   "name": "Suncorp",
+   "sector": "Financials",
+   "level": 21.47,
+   "chg": 0.09
+  }
+ ],
+ "lows": [
+  {
+   "code": "APE",
+   "name": "Eagers Automotive",
+   "sector": "Consumer Discretionary",
+   "level": 13.57,
+   "chg": -0.95
+  }
+ ],
+ "advancers": 120,
+ "decliners": 65,
+ "sectors": [
+  {
+   "name": "Materials",
+   "count": 46,
+   "chg": 2.27,
+   "m1": 7.61,
+   "m3": -12.92
+  },
+  {
+   "name": "Information Technology",
+   "count": 7,
+   "chg": 1.78,
+   "m1": 19.95,
+   "m3": 16.4
+  },
+  {
+   "name": "Industrials",
+   "count": 22,
+   "chg": 1.26,
+   "m1": 5.75,
+   "m3": 2.69
+  },
+  {
+   "name": "Financials",
+   "count": 35,
+   "chg": 0.89,
+   "m1": 0.49,
+   "m3": -0.19
+  },
+  {
+   "name": "Energy",
+   "count": 11,
+   "chg": 0.8,
+   "m1": 2.94,
+   "m3": -11.22
+  },
+  {
+   "name": "Healthcare",
+   "count": 15,
+   "chg": 0.18,
+   "m1": 3.64,
+   "m3": 1.25
+  },
+  {
+   "name": "Real Estate",
+   "count": 16,
+   "chg": -0.04,
+   "m1": 0.44,
+   "m3": 1.41
+  },
+  {
+   "name": "Utilities",
+   "count": 7,
+   "chg": -0.27,
+   "m1": 2.44,
+   "m3": 2.25
+  },
+  {
+   "name": "Communication Services",
+   "count": 10,
+   "chg": -0.39,
+   "m1": 1.44,
+   "m3": -3.15
+  },
+  {
+   "name": "Consumer Staples",
+   "count": 7,
+   "chg": -0.49,
+   "m1": -1.24,
+   "m3": 3.16
+  },
+  {
+   "name": "Consumer Discretionary",
+   "count": 15,
+   "chg": -0.75,
+   "m1": -2.08,
+   "m3": 5.17
+  }
+ ],
+ "themes": [
+  {
+   "name": "Semiconductors",
+   "ticker": "SMH",
+   "level": 455.42,
+   "date": "2026-12-02",
+   "chg": -2.51,
+   "m1": -10.41,
+   "m3": -17.27
+  },
+  {
+   "name": "Software",
+   "ticker": "IGV",
+   "level": 100.4,
+   "date": "2026-12-02",
+   "chg": 0.59,
+   "m1": -1.47,
+   "m3": -2.92
+  },
+  {
+   "name": "Robotics and AI",
+   "ticker": "BOTZ",
+   "level": 31.17,
+   "date": "2026-12-02",
+   "chg": -0.29,
+   "m1": -3.41,
+   "m3": -11.42
+  },
+  {
+   "name": "Quantum computing",
+   "ticker": "QTUM",
+   "level": 127.35,
+   "date": "2026-12-02",
+   "chg": -0.08,
+   "m1": -2.55,
+   "m3": -12.0
+  },
+  {
+   "name": "Space",
+   "ticker": "UFO",
+   "level": 40.42,
+   "date": "2026-12-02",
+   "chg": 0.47,
+   "m1": 1.33,
+   "m3": -6.31
+  },
+  {
+   "name": "US aerospace and defence",
+   "ticker": "ITA",
+   "level": 72.71,
+   "date": "2026-12-02",
+   "chg": 0.8,
+   "m1": 1.61,
+   "m3": -2.35
+  },
+  {
+   "name": "Uranium",
+   "ticker": "URA",
+   "level": 30.66,
+   "date": "2026-12-02",
+   "chg": 0.56,
+   "m1": -6.89,
+   "m3": -30.82
+  },
+  {
+   "name": "Lithium and batteries",
+   "ticker": "LIT",
+   "level": 56.53,
+   "date": "2026-12-02",
+   "chg": -0.49,
+   "m1": -5.86,
+   "m3": -23.88
+  },
+  {
+   "name": "Rare earths and strategic metals",
+   "ticker": "REMX",
+   "level": 48.74,
+   "date": "2026-12-02",
+   "chg": 1.56,
+   "m1": -3.02,
+   "m3": -36.11
+  },
+  {
+   "name": "Copper miners",
+   "ticker": "COPX",
+   "level": 63.7,
+   "date": "2026-12-02",
+   "chg": 0.63,
+   "m1": -12.55,
+   "m3": -29.14
+  },
+  {
+   "name": "Gold miners",
+   "ticker": "GDX",
+   "level": 79.58,
+   "date": "2026-12-02",
+   "chg": 1.84,
+   "m1": 0.54,
+   "m3": -18.49
+  },
+  {
+   "name": "Grid infrastructure",
+   "ticker": "GRID",
+   "level": 161.77,
+   "date": "2026-12-02",
+   "chg": 0.35,
+   "m1": -1.53,
+   "m3": -7.84
+  },
+  {
+   "name": "Clean energy",
+   "ticker": "ICLN",
+   "level": 15.35,
+   "date": "2026-12-02",
+   "chg": -0.26,
+   "m1": -2.42,
+   "m3": -11.63
+  },
+  {
+   "name": "Biotech",
+   "ticker": "XBI",
+   "level": 164.29,
+   "date": "2026-12-02",
+   "chg": 2.45,
+   "m1": 8.05,
+   "m3": -0.65
+  },
+  {
+   "name": "Water",
+   "ticker": "PHO",
+   "level": 78.22,
+   "date": "2026-12-02",
+   "chg": 0.85,
+   "m1": 2.57,
+   "m3": 11.04
+  },
+  {
+   "name": "China internet",
+   "ticker": "KWEB",
+   "level": 21.75,
+   "date": "2026-12-02",
+   "chg": 0.18,
+   "m1": -6.85,
+   "m3": -15.37
+  }
+ ]
+}
