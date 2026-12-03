@@ -176,7 +176,7 @@ ASX_KEYWORDS = re.compile(r"contract|award|offtake|agreement|order|guidance|upgr
                           r"trial|results|record|first|production|commission|resource|reserve|discovery|defence|data cent|"
                           r"government|grant|funding|investment|binding|memorandum|supply|licen[cs]e", re.I)
 ASX_ROUTINE = re.compile(r"appendix|change (in|of) (substantial|director)|becoming a substantial|ceasing to be|"
-                         r"notice of (annual|general|extraordinary)|results of (meeting|agm|entitlement)|cleansing|"
+                         r"notice of (annual|general|extraordinary)|cessation of securities|issue of securities|results of (meeting|agm|entitlement)|cleansing|"
                          r"application for quotation|proposed issue|notification regarding|update - |daily fund|"
                          r"net tangible|\\bnta\\b|top 20|constitution|letter to shareholders|presentation|"
                          r"trading halt|pause in trading|reinstatement|suspension|dividend|distribution (reinvestment|announcement|rate|payment)|estimated distribution|reinvestment|"
