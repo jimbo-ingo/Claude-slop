@@ -1,0 +1,47 @@
+name: Scan sources into candidates list
+
+# Rolling scan: every 2 hours, all day, re-run the source sweep and merge
+# anything new into data/candidates.json — the long list the 6am edition
+# run picks from. The morning sweep (sources.yml, 5:05am) and this job both
+# write data/sources.json; they share the data-commits concurrency group so
+# they never commit over each other.
+on:
+  schedule:
+    # Every 2 hours UTC: 1am, 3am, 5am, 7am ... Sydney (AEDT, summer).
+    # That covers the US close (8am Sydney) and the European morning.
+    - cron: "0 */2 * * *"
+  workflow_dispatch:
+  push:
+    paths:
+      - "scripts/build_candidates.py"
+      - ".github/workflows/candidates.yml"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: data-commits
+  cancel-in-progress: false
+
+jobs:
+  scan:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install feedparser==6.0.11 requests==2.32.3 beautifulsoup4==4.12.3 googlenewsdecoder==0.2.2
+      - run: python scripts/fetch_sources.py
+      - run: python scripts/build_candidates.py
+      - name: Commit data
+        run: |
+          git config user.name "market-data-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add data/sources.json data/seen_links.json data/candidates.json
+          git diff --cached --quiet && exit 0
+          git commit -m "Candidate scan $(date -u +%Y-%m-%dT%H:%MZ)"
+          git pull --rebase -X theirs
+          git push
