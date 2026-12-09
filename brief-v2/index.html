@@ -166,13 +166,24 @@ svg.sp{width:56px;height:30px;display:block;overflow:visible}
   <label class="search"><svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><circle cx="7" cy="7" r="5.5" fill="none" stroke="currentColor" stroke-opacity=".5" stroke-width="1.8"/><path d="m11 11 4 4" stroke="currentColor" stroke-opacity=".5" stroke-width="1.8" stroke-linecap="round"/></svg><input id="q" type="search" placeholder="Search ideas and themes" aria-label="Search ideas"></label>
   <div class="seg" id="ideaSeg" role="group" aria-label="Status"></div>
   <div id="ideas"></div>
-  <p style="margin:14px 0"><button class="btn" id="csv">Export as spreadsheet (CSV)</button></p>
-  <p class="note">Ideas are saved on this device only — they do not sync between phones.</p>
+  <p style="margin:14px 0;display:flex;gap:10px;flex-wrap:wrap"><button class="btn" id="csv">Export as spreadsheet (CSV)</button><button class="btn" id="md">Export as Markdown (.md)</button></p>
+  <p class="note">The Markdown file includes your saved ideas, your theme log, and today's signals — so nothing from the brief is lost when you file it away.</p>
+  <p class="note">Ideas and themes are saved on this device only — they do not sync between phones.</p>
   <p class="note" id="csvMsg"></p>
 </section>
 <section class="view" id="v-themes" hidden>
-  <div class="lt"><div class="sub">Emerging to crowded</div><h1>Themes</h1></div>
+  <div class="lt"><div class="sub">Theme log — Pursue, Watch or Pass</div><h1>Themes</h1></div>
   <div id="watch"></div>
+  <div class="idea" style="margin-top:14px">
+    <strong>Log a theme yourself</strong>
+    <span class="sm">A theme you spotted — it does not need to have started as a signal.</span>
+    <input id="ntTheme" type="text" placeholder="Theme name, e.g. Sticky inflation" aria-label="Theme name" style="width:100%;min-height:44px;border:0;border-radius:10px;background:var(--card2);padding:10px;font-size:16px">
+    <textarea id="ntSummary" placeholder="What it is, in one or two lines" aria-label="Theme summary"></textarea>
+    <div class="ctl"><select id="ntStage" aria-label="Stage"><option>Emerging</option><option>Building</option><option>Consensus</option><option>Crowded</option><option>Broken</option></select><button class="btn" id="ntAdd" type="button">Log theme</button></div>
+    <p class="note" id="ntMsg"></p>
+  </div>
+  <p style="margin:14px 0"><button class="btn" id="mdThemes">Export themes &amp; signals as Markdown (.md)</button></p>
+  <p class="note">Themes and their Pursue / Watch / Pass decisions are saved on this device only — they do not sync between phones.</p>
 </section>
 <section class="view" id="v-past" hidden>
   <div class="lt"><div class="sub">Every edition</div><h1>Past briefs</h1></div>
@@ -491,9 +502,61 @@ $('#csv').addEventListener('click',()=>{
   const csv=[cols.join(',')].concat(ideas.map(i=>cols.map(c=>'"'+String(i[c]??'').replace(/"/g,'""')+'"').join(','))).join('\n');
   try{const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([csv],{type:'text/csv'}));a.download='idea-log.csv';document.body.appendChild(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(a.href),5000);$('#csvMsg').textContent='Downloaded idea-log.csv.'}catch(e){$('#csvMsg').textContent='Export was blocked by the browser.'}
 });
-function renderWatch(){
-  $('#watch').innerHTML=watch.length?watch.map(w=>{const si=STAGES.indexOf(w.stage);const L=a=>(a||[]).map(esc).join(', ')||'–';return `<div class="idea"><strong>${esc(w.theme)}</strong><div><div class="track">${STAGES.map((s,i)=>`<span class="${i<=si?'on'+(si>=3?' hot':''):''}"></span>`).join('')}</div><div class="tlab">${STAGES.map((s,i)=>`<span class="${i===si?'cur':''}">${s}</span>`).join('')}</div></div><span class="sm">${esc(w.summary)}</span><dl class="kv" style="margin:0"><dt>Direct winners</dt><dd>${L(w.winners)}</dd><dt>Picks and shovels</dt><dd>${L(w.picks)}</dd><dt>Likely losers</dt><dd>${L(w.losers)}</dd></dl><span class="when">First seen ${esc(dshort(w.first_seen))}, updated ${esc(dshort(w.updated))}</span></div>`}).join(''):'<p class="empty">No themes yet. The brief adds them as signals appear.</p>';
+function mdEscape(s){return String(s??'').replace(/\r/g,'')}
+function mdLink(name,url){return url?`[${mdEscape(name||'Source')}](${url})`:mdEscape(name||'')}
+function buildMarkdown(){
+  const today=current?current.date:new Date().toISOString().slice(0,10);
+  const L=[];
+  L.push('# Ideas & Themes — '+today,'');
+  L.push('Exported from the Daily Brief v2. Ideas and themes are saved on this device; signals below are from today\'s edition ('+(current?current.date:today)+').','');
+  L.push('## Signals — today','');
+  const sigs=current?(current.signals||[]):[];
+  if(sigs.length)sigs.forEach(x=>{L.push('### '+mdEscape(x.theme),'','- Strength: '+mdEscape(x.strength||'')+', horizon: '+mdEscape(x.horizon||''),'- Signal: '+mdEscape(x.signal),'- Why: '+mdEscape(x.why),'- Direct winners: '+((x.winners||[]).join(', ')||'–'),'- Picks and shovels: '+((x.picks||[]).join(', ')||'–'),'- Likely losers: '+((x.losers||[]).join(', ')||'–'),'- Confirms it: '+mdEscape(x.confirm||'–'),'- Breaks it: '+mdEscape(x.kill||'–'),'- Source: '+mdLink(x.source?.name,x.source?.url),'')});
+  else L.push('No signals in today\'s edition.','');
+  const radar=current?(current.radar||[]):[];
+  if(radar.length){L.push('### Edge signals','');radar.forEach(q=>{L.push('- **'+mdEscape(q.headline)+'** — '+mdEscape(q.note||'')+(q.url?' ('+q.url+')':''))});L.push('')}
+  L.push('## Ideas ('+ideas.length+')','');
+  if(ideas.length)ideas.forEach(i=>{L.push('### '+mdEscape(i.headline),'','- Date: '+mdEscape(i.date)+', section: '+mdEscape(i.section)+(i.theme?', theme: '+mdEscape(i.theme):''),'- Status: '+mdEscape(i.status),'- Summary: '+mdEscape(i.summary),'- Source: '+mdLink(i.source,i.url),i.note?'- Note: '+mdEscape(i.note):'- Note: —','')});
+  else L.push('Nothing saved yet. Tap the bookmark on any story or signal in today\'s brief.','');
+  L.push('## Themes ('+watch.length+')','');
+  if(watch.length)watch.forEach(w=>{L.push('### '+mdEscape(w.theme),'','- Decision: '+mdEscape(w.decision||'Watch')+', stage: '+mdEscape(w.stage||''),'- Summary: '+mdEscape(w.summary),'- Direct winners: '+((w.winners||[]).join(', ')||'–'),'- Picks and shovels: '+((w.picks||[]).join(', ')||'–'),'- Likely losers: '+((w.losers||[]).join(', ')||'–'),'- First seen: '+mdEscape(w.first_seen||'')+', updated: '+mdEscape(w.updated||''),w.note?'- Note: '+mdEscape(w.note):'- Note: —','')});
+  else L.push('No themes logged yet. Log one below, or in the Themes tab.','');
+  return L.join('\n');
 }
+function downloadMarkdown(){
+  const md=buildMarkdown();
+  try{const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([md],{type:'text/markdown'}));a.download='ideas-and-themes.md';document.body.appendChild(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(a.href),5000);const m=$('#csvMsg');if(m)m.textContent='Downloaded ideas-and-themes.md.'}catch(e){const m=$('#csvMsg');if(m)m.textContent='Export was blocked by the browser.'}
+}
+$('#md').addEventListener('click',downloadMarkdown);
+$('#mdThemes').addEventListener('click',downloadMarkdown);
+const DECISIONS=['Pursue','Watch','Pass'];
+function themeId(w){return w.id||slug(w.theme||'theme')}
+function renderWatch(){
+  const el=$('#watch');if(!el)return;
+  if(!watch.length){el.innerHTML='<p class="empty">No themes yet. Log one below — a theme does not need to have started as a signal.</p>';return}
+  const card=w=>{const si=STAGES.indexOf(w.stage);const L=a=>(a||[]).map(esc).join(', ')||'–';const dec=w.decision||'Watch';
+    return `<div class="idea" data-tid="${esc(themeId(w))}"><strong>${esc(w.theme)}</strong><div><div class="track">${STAGES.map((s,i)=>`<span class="${i<=si?'on'+(si>=3?' hot':''):''}"></span>`).join('')}</div><div class="tlab">${STAGES.map((s,i)=>`<span class="${i===si?'cur':''}">${s}</span>`).join('')}</div></div><span class="sm">${esc(w.summary)}</span><dl class="kv" style="margin:0"><dt>Direct winners</dt><dd>${L(w.winners)}</dd><dt>Picks and shovels</dt><dd>${L(w.picks)}</dd><dt>Likely losers</dt><dd>${L(w.losers)}</dd></dl><div class="ctl" role="group" aria-label="Decision"><span style="font-size:14px;color:var(--ink2)">Decision:</span>${DECISIONS.map(d=>`<button class="btn${d===dec?'':' ghost'}" style="height:36px;padding:0 12px" data-dec="${d}" aria-pressed="${d===dec}">${d}</button>`).join('')}</div><textarea data-f="note" placeholder="Add a note">${esc(w.note||'')}</textarea><span class="when">First seen ${esc(dshort(w.first_seen))}, updated ${esc(dshort(w.updated))}</span></div>`};
+  const groups=DECISIONS.map(d=>({d,items:watch.filter(w=>(w.decision||'Watch')===d)}));
+  el.innerHTML=groups.filter(g=>g.items.length).map(g=>`<h3 class="h2" style="font-size:17px;margin:18px 0 8px">${g.d} (${g.items.length})</h3>${g.items.map(card).join('')}`).join('');
+}
+$('#watch').addEventListener('click',ev=>{
+  const b=ev.target.closest('button[data-dec]');if(!b)return;
+  const id=ev.target.closest('.idea')?.dataset.tid;const w=watch.find(x=>themeId(x)===id);if(!w)return;
+  w.decision=b.dataset.dec;w.updated=new Date().toISOString().slice(0,10);store.set('watch',watch);renderWatch();
+});
+$('#watch').addEventListener('change',ev=>{
+  const f=ev.target.dataset.f,id=ev.target.closest('.idea')?.dataset.tid;if(!f||!id)return;
+  const w=watch.find(x=>themeId(x)===id);if(!w)return;w[f]=ev.target.value;store.set('watch',watch);
+});
+$('#ntAdd').addEventListener('click',()=>{
+  const name=$('#ntTheme').value.trim(),summary=$('#ntSummary').value.trim(),stage=$('#ntStage').value;
+  if(!name){$('#ntMsg').textContent='Give the theme a name first.';return}
+  if(watch.some(w=>(w.theme||'').toLowerCase()===name.toLowerCase())){$('#ntMsg').textContent='That theme is already in the log.';return}
+  const today=new Date().toISOString().slice(0,10);
+  watch=[{id:slug(name),theme:name,summary:summary||'',stage,winners:[],picks:[],losers:[],first_seen:today,updated:today,decision:'Watch',note:''},...watch];
+  store.set('watch',watch);renderWatch();
+  $('#ntTheme').value='';$('#ntSummary').value='';$('#ntMsg').textContent='Logged “'+name+'” as Watching.';
+});
 function renderArch(){
   $('#arch').innerHTML=editions.length?editions.map(e=>`<a href="#d-${esc(e.date)}"><div><div class="d">${esc(new Date(e.date+'T12:00:00').toLocaleDateString('en-AU',{weekday:'short',day:'numeric',month:'short'}))}</div><div class="t">${esc((e.topline||[])[0]||'')}</div></div><svg class="chev" width="8" height="14" viewBox="0 0 8 14" aria-hidden="true"><path d="m1 1 6 6-6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></a>`).join(''):'<p class="note" style="padding:12px 16px;margin:0">No editions yet.</p>';
 }
