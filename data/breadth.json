@@ -1,95 +1,95 @@
 {
- "fetched_at_utc": "2026-12-22T02:42:18+00:00",
+ "fetched_at_utc": "2026-12-22T23:19:26+00:00",
  "source": "Yahoo Finance via yfinance; ASX 200 members from Wikipedia",
  "errors": [],
  "asx_date": "2026-12-22",
- "asx_count": 191,
+ "asx_count": 192,
  "asx_top": [
-  {
-   "code": "MCY",
-   "name": "Mercury NZ",
-   "sector": "Utilities",
-   "level": 5.95,
-   "chg": 4.39
-  },
   {
    "code": "SNZ",
    "name": "Summerset Group Holdings",
    "sector": "Healthcare",
-   "level": 5.0,
-   "chg": 4.17
+   "level": 5.11,
+   "chg": 6.46
+  },
+  {
+   "code": "GNE",
+   "name": "Genesis Energy",
+   "sector": "Utilities",
+   "level": 2.15,
+   "chg": 6.44
+  },
+  {
+   "code": "MCY",
+   "name": "Mercury NZ",
+   "sector": "Utilities",
+   "level": 5.96,
+   "chg": 4.56
+  },
+  {
+   "code": "SUN",
+   "name": "Suncorp",
+   "sector": "Financials",
+   "level": 21.33,
+   "chg": 2.4
   },
   {
    "code": "CTD",
    "name": "Corporate Travel Management",
    "sector": "Consumer Discretionary",
-   "level": 4.395,
-   "chg": 3.41
+   "level": 4.35,
+   "chg": 2.35
   },
   {
-   "code": "OBM",
-   "name": "Ora Banda Mining",
-   "sector": "Materials",
-   "level": 1.465,
-   "chg": 2.45
-  },
-  {
-   "code": "DBI",
-   "name": "Dalrymple Bay Infrastructure",
-   "sector": "Industrials",
-   "level": 5.7,
-   "chg": 2.33
-  },
-  {
-   "code": "EMR",
-   "name": "Emerald Resources",
-   "sector": "Materials",
-   "level": 7.23,
-   "chg": 2.26
+   "code": "MTS",
+   "name": "Metcash",
+   "sector": "Consumer Staples",
+   "level": 2.88,
+   "chg": 2.13
   }
  ],
  "asx_bottom": [
   {
-   "code": "NXG",
-   "name": "Nexgen Energy",
-   "sector": "Energy",
-   "level": 11.44,
-   "chg": -2.97
-  },
-  {
    "code": "4DX",
    "name": "4DMedical",
    "sector": "Healthcare",
-   "level": 2.18,
-   "chg": -2.68
+   "level": 2.15,
+   "chg": -4.02
   },
   {
    "code": "DYL",
    "name": "Deep Yellow",
    "sector": "Energy",
-   "level": 0.755,
-   "chg": -2.58
+   "level": 0.75,
+   "chg": -3.23
   },
   {
-   "code": "SGM",
-   "name": "Sims Metal",
-   "sector": "Materials",
-   "level": 19.39,
-   "chg": -2.51
+   "code": "NXG",
+   "name": "Nexgen Energy",
+   "sector": "Energy",
+   "level": 11.43,
+   "chg": -3.05
   },
   {
    "code": "PDN",
    "name": "Paladin Energy",
    "sector": "Energy",
-   "level": 7.265,
-   "chg": -2.35
+   "level": 7.24,
+   "chg": -2.69
   },
   {
-   "code": "PME",
-   "name": "Pro Medicus",
-   "sector": "Healthcare",
-   "level": 275.32,
-   "chg": -2.25
+   "code": "ALK",
+   "name": "Alkane Resources",
+   "sector": "Materials",
+   "level": 1.74,
+   "chg": -2.52
+  },
+  {
+   "code": "XRO",
+   "name": "Xero",
+   "sector": "Information Technology",
+   "level": 82.71,
+   "chg": -2.21
   }
  ],
  "highs": [
@@ -97,21 +97,28 @@
    "code": "CDA",
    "name": "Codan",
    "sector": "Information Technology",
-   "level": 69.81,
-   "chg": 1.88
+   "level": 69.96,
+   "chg": 2.1
   },
   {
    "code": "ALL",
    "name": "Aristocrat Leisure",
    "sector": "Consumer Discretionary",
-   "level": 69.13,
-   "chg": 0.92
+   "level": 69.51,
+   "chg": 1.47
   },
   {
    "code": "SOL",
    "name": "Soul Patts",
    "sector": "Financials",
-   "level": 48.96,
+   "level": 49.06,
+   "chg": 0.95
+  },
+  {
+   "code": "FPH",
+   "name": "Fisher & Paykel Healthcare",
+   "sector": "Healthcare",
+   "level": 41.01,
    "chg": 0.74
   },
   {
@@ -125,243 +132,257 @@
    "code": "ASX",
    "name": "ASX",
    "sector": "Financials",
-   "level": 71.94,
-   "chg": 0.22
+   "level": 72.07,
+   "chg": 0.4
+  },
+  {
+   "code": "CWY",
+   "name": "Cleanaway",
+   "sector": "Industrials",
+   "level": 3.04,
+   "chg": 0.33
   },
   {
    "code": "TPG",
    "name": "TPG Telecom",
    "sector": "Communication Services",
-   "level": 4.355,
-   "chg": 0.11
+   "level": 4.36,
+   "chg": 0.23
+  },
+  {
+   "code": "RHC",
+   "name": "Ramsay Health Care",
+   "sector": "Healthcare",
+   "level": 57.07,
+   "chg": 0.14
   }
  ],
  "lows": [],
- "advancers": 128,
- "decliners": 59,
+ "advancers": 111,
+ "decliners": 74,
  "sectors": [
   {
    "name": "Utilities",
    "count": 7,
-   "chg": 1.25,
-   "m1": 3.24,
-   "m3": 7.11
-  },
-  {
-   "name": "Communication Services",
-   "count": 10,
-   "chg": 0.71,
-   "m1": 10.27,
-   "m3": 12.36
+   "chg": 2.08,
+   "m1": 4.13,
+   "m3": 7.95
   },
   {
    "name": "Consumer Staples",
    "count": 7,
-   "chg": 0.55,
-   "m1": -2.37,
-   "m3": 3.69
-  },
-  {
-   "name": "Consumer Discretionary",
-   "count": 15,
-   "chg": 0.5,
-   "m1": 3.14,
-   "m3": 5.96
+   "chg": 0.8,
+   "m1": -2.15,
+   "m3": 3.93
   },
   {
    "name": "Real Estate",
    "count": 16,
-   "chg": 0.4,
-   "m1": 5.19,
-   "m3": 8.82
+   "chg": 0.57,
+   "m1": 5.34,
+   "m3": 9.02
   },
   {
-   "name": "Industrials",
-   "count": 21,
-   "chg": 0.35,
-   "m1": 8.63,
-   "m3": 3.21
+   "name": "Consumer Discretionary",
+   "count": 15,
+   "chg": 0.44,
+   "m1": 3.05,
+   "m3": 5.85
   },
   {
-   "name": "Materials",
-   "count": 46,
-   "chg": 0.33,
-   "m1": 13.42,
-   "m3": -6.83
-  },
-  {
-   "name": "Financials",
-   "count": 35,
-   "chg": 0.08,
-   "m1": 3.11,
-   "m3": 1.05
+   "name": "Communication Services",
+   "count": 10,
+   "chg": 0.37,
+   "m1": 9.92,
+   "m3": 11.97
   },
   {
    "name": "Healthcare",
    "count": 16,
-   "chg": -0.03,
-   "m1": 7.02,
-   "m3": 4.53
+   "chg": 0.36,
+   "m1": 7.43,
+   "m3": 4.98
+  },
+  {
+   "name": "Industrials",
+   "count": 22,
+   "chg": 0.13,
+   "m1": 8.04,
+   "m3": 2.79
+  },
+  {
+   "name": "Financials",
+   "count": 35,
+   "chg": 0.1,
+   "m1": 3.12,
+   "m3": 1.12
   },
   {
    "name": "Information Technology",
    "count": 7,
-   "chg": -0.19,
-   "m1": 20.65,
-   "m3": 30.32
+   "chg": -0.14,
+   "m1": 20.75,
+   "m3": 30.35
+  },
+  {
+   "name": "Materials",
+   "count": 46,
+   "chg": -0.39,
+   "m1": 12.58,
+   "m3": -7.49
   },
   {
    "name": "Energy",
    "count": 11,
-   "chg": -0.36,
-   "m1": 12.1,
-   "m3": -8.69
+   "chg": -0.57,
+   "m1": 11.87,
+   "m3": -8.86
   }
  ],
  "themes": [
   {
    "name": "Semiconductors",
    "ticker": "SMH",
-   "level": 465.93,
-   "date": "2026-12-21",
-   "chg": -0.99,
-   "m1": 4.12,
-   "m3": -23.3
+   "level": 443.85,
+   "date": "2026-12-22",
+   "chg": -4.74,
+   "m1": 10.95,
+   "m3": -26.2
   },
   {
    "name": "Software",
    "ticker": "IGV",
-   "level": 104.61,
-   "date": "2026-12-21",
-   "chg": 0.17,
-   "m1": 8.86,
-   "m3": -2.0
+   "level": 103.49,
+   "date": "2026-12-22",
+   "chg": -1.07,
+   "m1": 12.91,
+   "m3": -4.26
   },
   {
    "name": "Robotics and AI",
    "ticker": "BOTZ",
-   "level": 31.62,
-   "date": "2026-12-21",
-   "chg": 1.8,
-   "m1": 9.03,
-   "m3": -12.19
+   "level": 31.31,
+   "date": "2026-12-22",
+   "chg": -0.98,
+   "m1": 14.52,
+   "m3": -11.28
   },
   {
    "name": "Quantum computing",
    "ticker": "QTUM",
-   "level": 132.9,
-   "date": "2026-12-21",
-   "chg": -0.82,
-   "m1": 11.02,
-   "m3": -13.94
+   "level": 128.35,
+   "date": "2026-12-22",
+   "chg": -3.42,
+   "m1": 15.18,
+   "m3": -15.81
   },
   {
    "name": "Space",
    "ticker": "UFO",
-   "level": 42.17,
-   "date": "2026-12-21",
-   "chg": 2.6,
-   "m1": 11.06,
-   "m3": -4.68
+   "level": 41.45,
+   "date": "2026-12-22",
+   "chg": -1.71,
+   "m1": 15.56,
+   "m3": -4.21
   },
   {
    "name": "US aerospace and defence",
    "ticker": "ITA",
-   "level": 74.67,
-   "date": "2026-12-21",
-   "chg": 1.94,
-   "m1": 9.49,
-   "m3": 4.68
+   "level": 74.33,
+   "date": "2026-12-22",
+   "chg": -0.46,
+   "m1": 12.33,
+   "m3": 4.24
   },
   {
    "name": "Uranium",
    "ticker": "URA",
-   "level": 30.26,
-   "date": "2026-12-21",
-   "chg": -0.1,
-   "m1": 5.55,
-   "m3": -30.82
+   "level": 30.03,
+   "date": "2026-12-22",
+   "chg": -0.76,
+   "m1": 12.09,
+   "m3": -28.48
   },
   {
    "name": "Lithium and batteries",
    "ticker": "LIT",
-   "level": 56.27,
-   "date": "2026-12-21",
-   "chg": 1.11,
-   "m1": 3.57,
-   "m3": -21.11
+   "level": 55.57,
+   "date": "2026-12-22",
+   "chg": -1.24,
+   "m1": 6.91,
+   "m3": -20.14
   },
   {
    "name": "Rare earths and strategic metals",
    "ticker": "REMX",
-   "level": 45.93,
-   "date": "2026-12-21",
-   "chg": -0.22,
-   "m1": 3.63,
-   "m3": -35.28
+   "level": 46.59,
+   "date": "2026-12-22",
+   "chg": 1.44,
+   "m1": 10.77,
+   "m3": -32.24
   },
   {
    "name": "Copper miners",
    "ticker": "COPX",
-   "level": 60.88,
-   "date": "2026-12-21",
-   "chg": -0.18,
-   "m1": 2.7,
-   "m3": -32.34
+   "level": 60.26,
+   "date": "2026-12-22",
+   "chg": -1.02,
+   "m1": 6.98,
+   "m3": -30.76
   },
   {
    "name": "Gold miners",
    "ticker": "GDX",
-   "level": 76.47,
-   "date": "2026-12-21",
-   "chg": -0.78,
-   "m1": 6.21,
-   "m3": -21.83
+   "level": 76.05,
+   "date": "2026-12-22",
+   "chg": -0.55,
+   "m1": 11.18,
+   "m3": -18.72
   },
   {
    "name": "Grid infrastructure",
    "ticker": "GRID",
-   "level": 160.06,
-   "date": "2026-12-21",
-   "chg": 0.66,
-   "m1": 5.01,
-   "m3": -12.47
+   "level": 158.69,
+   "date": "2026-12-22",
+   "chg": -0.86,
+   "m1": 9.11,
+   "m3": -11.64
   },
   {
    "name": "Clean energy",
    "ticker": "ICLN",
-   "level": 14.93,
-   "date": "2026-12-21",
-   "chg": 0.27,
-   "m1": 3.04,
-   "m3": -16.26
+   "level": 14.82,
+   "date": "2026-12-22",
+   "chg": -0.74,
+   "m1": 7.08,
+   "m3": -14.93
   },
   {
    "name": "Biotech",
    "ticker": "XBI",
-   "level": 158.12,
-   "date": "2026-12-21",
-   "chg": -0.2,
-   "m1": 9.71,
-   "m3": -2.32
+   "level": 155.5,
+   "date": "2026-12-22",
+   "chg": -1.66,
+   "m1": 10.93,
+   "m3": 0.19
   },
   {
    "name": "Water",
    "ticker": "PHO",
-   "level": 75.16,
-   "date": "2026-12-21",
-   "chg": -0.05,
-   "m1": 0.01,
-   "m3": 9.07
+   "level": 75.15,
+   "date": "2026-12-22",
+   "chg": -0.01,
+   "m1": 1.87,
+   "m3": 9.26
   },
   {
    "name": "China internet",
    "ticker": "KWEB",
-   "level": 22.19,
-   "date": "2026-12-21",
-   "chg": 1.7,
-   "m1": 4.13,
-   "m3": -12.53
+   "level": 22.21,
+   "date": "2026-12-22",
+   "chg": 0.09,
+   "m1": 7.19,
+   "m3": -10.62
   }
  ]
 }
