@@ -1,0 +1,6545 @@
+{
+ "date": "2026-12-26",
+ "generated_at": "26 Dec 2026, 6:30am AEDT",
+ "topline": [
+  "Japan approved a record 151.7tn yen fiscal 2027 budget with Tokyo core CPI at 3.1% and the Nikkei down 0.61% to 60,245; a separate 370bn yen plan targets seabed rare-earth production from fiscal 2031.",
+  "China's central bank flagged bond-market risks after the 10-year yield fell below 1.5% to a record low, shares erased last month's support rally, and Beijing warned of supply-chain chaos if the US chip bill is implemented.",
+  "Boxing Day at home: dangerous east-coast weather continues after Sydney's coldest Christmas since 2007, KPMG Australia got a global bailout, and Praemium disclosed unauthorised access to Powerwrap client data."
+ ],
+ "coverage": {
+  "sources_ok": 132,
+  "sources_missed": [
+   "ABS media releases",
+   "Westpac IQ",
+   "Matt Levine, Money Stuff",
+   "ABC News Business",
+   "Croakey Health Media",
+   "Fierce Biotech",
+   "Fierce Healthcare",
+   "The Robot Report",
+   "Splash247 (shipping)"
+  ]
+ },
+ "sections": [
+  {
+   "name": "Australian macro",
+   "summary": "Boxing Day, markets shut until Tuesday 29 December. Christmas Day's news was weather and governance: Sydney's coldest Christmas since 2007 with dangerous conditions continuing today, KPMG's global bosses approving a bailout of the Australian firm, and Praemium's Christmas Eve disclosure of unauthorised access to a Powerwrap data environment. Note the dashboard snapshot was fetched at 12:23pm AEDT on Christmas Day, so Australian and US levels are Christmas Eve closes and Japan was intraday.",
+   "checked": [
+    "FT headlines",
+    "ASX announcements",
+    "AAP",
+    "ABC News Business (sweep error, items via candidates)",
+    "RBA and ABS (no new release in sweep)"
+   ],
+   "items": [
+    {
+     "id": "au-kpmg",
+     "headline": "KPMG global bosses approve bailout of scandal-hit Australia business",
+     "body": "KPMG's international board approved emergency funding earlier in December after new Australian leaders requested loans and other assistance to stop rainmaker partners leaving, the FT reports; size and terms were not disclosed. Reuters, reporting the FT, says the audit scandal has cost major clients and hundreds of jobs, with the chief executive, chairman and audit chief replaced. The firm remains under regulatory and political investigation over alleged sharing of confidential audit information.",
+     "theme": "Professional-services governance",
+     "so_what": "A partnership model that needs a global bailout to retain partners is a live test of audit-market concentration: clients, regulators and rival firms all gain leverage while KPMG rebuilds.",
+     "source": {
+      "name": "Financial Times",
+      "url": "https://www.ft.com/content/005b7a16-976c-4f55-8b95-74246e56f652?syn-25a6b1a6=1",
+      "access": "paywalled"
+     }
+    },
+    {
+     "id": "au-praemium",
+     "headline": "Praemium disclosed unauthorised access to Powerwrap data environment on Christmas Eve",
+     "body": "Praemium told the ASX on 24 December that compromised credentials were used to access a secondary Powerwrap data environment hosted on AWS; names, contact details, dates of birth and account information may be involved. The company says the environment is separate from its main platform, gives no direct access to client funds, and it has found no evidence client funds were accessed. Credentials were revoked and the privacy regulator notified; how many people are affected was not disclosed.",
+     "theme": "Cyber resilience",
+     "so_what": "Secondary data environments are the soft underbelly of wealth platforms: the diligence question for every platform and adviser group is what copies of client data sit outside the main system.",
+     "source": {
+      "name": "ASX announcement (Praemium, PPS)",
+      "url": "https://www.asx.com.au/asx/v2/statistics/announcements.do?by=asxCode&asxCode=PPS&timeframe=Y&year=2026",
+      "access": "free"
+     }
+    },
+    {
+     "id": "au-storm",
+     "headline": "Dangerous weather continues into Boxing Day after Sydney's coldest Christmas since 2007",
+     "body": "Heavy rain, damaging winds and large waves are set to lash parts of NSW and Victoria on Saturday, the Bureau of Meteorology warns via AAP, with flash flooding possible and peak six-hourly rainfall rates above 80mm in some areas. Sydney shivered through its coldest Christmas since 2007, with temperatures sliding to 17C and more than 100mm of rain in parts of the state. Flood watches cover East Gippsland rivers and parts of NSW, with hazardous surf persisting along the coast.",
+     "theme": "Climate extremes",
+     "so_what": "Boxing Day retail, travel and insurance claims all take the hit from one coastal low: distribution networks and insurers carry the volatility, as yesterday's edition flagged.",
+     "source": {
+      "name": "AAP (Bureau of Meteorology warnings)",
+      "url": "https://aapnews.aap.com.au/news/dangerous-weather-to-greet-bargain-hunters-travellers",
+      "access": "free"
+     }
+    }
+   ],
+   "quick": [
+    {
+     "id": "au-q1",
+     "headline": "Electrolux e-commerce sites hacked by card-skimmers",
+     "note": "ABC News reports the latest card-skimming attack confirmed on Electrolux Australia websites.",
+     "source": "ABC News Business",
+     "url": "https://www.abc.net.au/news/2026-12-25/card-skimming-attack-confirmed-on-electrolux-australia-websites/107537006",
+     "access": "free"
+    },
+    {
+     "id": "au-q2",
+     "headline": "Collapse of Victorian energy company referred to federal police",
+     "note": "ABC News reports the Cyanergy collapse and creditor fallout has been referred on.",
+     "source": "ABC News Business",
+     "url": "https://www.abc.net.au/news/2026-12-25/victoria-cyanergy-company-collapse-creditors/107530096",
+     "access": "free"
+    },
+    {
+     "id": "au-q3",
+     "headline": "Calls to expand air traffic control simulator to fix shortages",
+     "note": "ABC News reports a push to widen simulator training as controller shortages bite.",
+     "source": "ABC News Business",
+     "url": "https://www.abc.net.au/news/2026-12-25/air-traffic-control-simulator-suggested-to-fix-industry-problems/107531352",
+     "access": "free"
+    }
+   ]
+  },
+  {
+   "name": "US macro",
+   "summary": "US markets were shut for Christmas; the Christmas Eve close (S&P 500 up 0.71% to 7,430.9 in the dashboard file) stands. The day's substance was structural: diesel below US$5 for the first time in months but still a third higher than at the start of the Iran war, high housing costs driving multigenerational living, and Wall Street split on 2027 trades after a year of shocks.",
+   "checked": [
+    "NYT Business",
+    "Bloomberg Markets headlines",
+    "FT headlines",
+    "Odd Lots"
+   ],
+   "items": [
+    {
+     "id": "us-diesel",
+     "headline": "Diesel prices dip below US$5 for first time in months",
+     "body": "Warmer weather and increased refinery production are suppressing US diesel prices, the NYT reports, but diesel is still 33% higher than at the start of the Iran war. That gap is the inflation story in one number: energy relief at the margin, a permanently higher level underneath.",
+     "theme": "Sticky inflation",
+     "so_what": "Freight and food costs key off diesel levels, not weekly changes: a 33% war premium still in the price is why goods inflation stays sticky even as headlines soften.",
+     "source": {
+      "name": "New York Times",
+      "url": "https://www.nytimes.com/2026/12/24/business/diesel-prices-5-dollars.html",
+      "access": "NYT subscription"
+     }
+    },
+    {
+     "id": "us-housing",
+     "headline": "High housing costs are giving rise to multigenerational living",
+     "body": "Whether parents creating space for adult children or adult children taking in ageing parents, high housing costs are fuelling multigenerational living in the US, the NYT reports. It is the household-level adjustment to unaffordable housing: demand does not disappear, it consolidates under one roof.",
+     "theme": "Housing affordability",
+     "so_what": "Multigenerational households change the demand mix for renovations, secondary dwellings and aged-care-at-home services in the US, with a clear read-across to Australia's own affordability squeeze.",
+     "source": {
+      "name": "New York Times",
+      "url": "https://www.nytimes.com/2026/12/25/business/multigenerational-houses-adu.html",
+      "access": "NYT subscription"
+     }
+    },
+    {
+     "id": "us-trades",
+     "headline": "A year of market shocks leaves Wall Street split on 2027 trades",
+     "body": "Wall Street got holiday cheer this week after a harrowing few months, Bloomberg reports, but anyone counting on a more predictable 2027 should temper expectations. The split itself is information: positioning into January is not crowded in one direction.",
+     "theme": "Positioning",
+     "so_what": "A split Street after record buybacks and an AI capex boom means the January data, starting with FOMC minutes on 30 December, can move prices either way.",
+     "source": {
+      "name": "Bloomberg",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-24/a-year-of-market-shocks-leaves-wall-street-split-on-2027-trades",
+      "access": "paywalled"
+     }
+    }
+   ],
+   "quick": [
+    {
+     "id": "us-q1",
+     "headline": "Emerging-market stocks and currencies gain as truce extended",
+     "note": "EM assets advanced as the US-China truce extension eased trade concerns, Bloomberg reports.",
+     "source": "Bloomberg",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-24/em-stocks-currencies-gain-as-us-china-trade-truce-extended",
+     "access": "paywalled"
+    },
+    {
+     "id": "us-q2",
+     "headline": "Odd Lots: Danny Meyer on scaling up restaurants",
+     "note": "Christmas episode on Shake Shack, beef sourcing and building a restaurant brand.",
+     "source": "Odd Lots",
+     "url": "https://omny.fm/shows/odd-lots/danny-meyer-on-what-it-takes-to-scale-a-restaurant",
+     "access": "free"
+    },
+    {
+     "id": "us-q3",
+     "headline": "In a year of runaway inflation, oil prices cool",
+     "note": "Bloomberg podcast on why oil did not pass US$150 despite the Iran war, and the role of strategic reserves.",
+     "source": "Bloomberg",
+     "url": "https://www.bloomberg.com/news/videos/2026-12-25/in-a-year-of-runaway-inflation-oil-prices-cool-video",
+     "access": "paywalled"
+    }
+   ]
+  },
+  {
+   "name": "China macro and politics",
+   "summary": "Beijing warned of global supply-chain chaos if the US implements the chip export-controls bill, even as President Trump signalled only 'elite' technology is off limits. At home the People's Bank flagged bond-market risks after the 10-year yield slid to a record low, and Chinese shares have erased the rally sparked by authorities' rare midday vow of support last month.",
+   "checked": [
+    "SCMP China economy and politics",
+    "Bloomberg Markets headlines",
+    "Economic Times (yuan)"
+   ],
+   "items": [
+    {
+     "id": "cn-pboc",
+     "headline": "China's central bank flags bond-market risks after yields slide to record low",
+     "body": "The PBoC said it will assess bond-market operations from a macroprudential perspective and closely monitor irrational trading by major investors, Bloomberg reports, after the 10-year yield fell below 1.5% for the first time, touching about 1.49% in mid-December. The Q4 policy committee kept policy moderately loose into 2027, with rate and reserve-requirement cuts still named as tools. Weak November data underpins the rally: the central bank is warning about the symptom while keeping the medicine flowing.",
+     "theme": "China deflation risk",
+     "so_what": "A record-low 10-year yield is the market pricing stagnation; if the PBoC leans against the rally without stronger demand stimulus, bank margins and balance sheets take the strain.",
+     "source": {
+      "name": "Bloomberg",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-25/china-s-central-bank-flags-bond-market-risks-after-yields-slide",
+      "access": "paywalled"
+     }
+    },
+    {
+     "id": "cn-chaos",
+     "headline": "China warns of global supply-chain chaos if Trump implements chip bill",
+     "body": "China's commerce ministry warned the US risks undermining global supply chains and disrupting international trade if it implements legislation tightening export controls on advanced AI chips, SCMP reports, saying implementation will inevitably cause massive disruptions and chaos in global production and supply chains. Trump separately signalled a selective approach, suggesting only the most sophisticated semiconductors remain off limits while less advanced chips could still be sold, SCMP also reports.",
+     "theme": "Export controls",
+     "so_what": "The gap between the statute Congress passed and the enforcement Trump describes is where the trade sits: licensing practice in January matters more than rhetoric this week.",
+     "source": {
+      "name": "SCMP",
+      "url": "https://www.scmp.com/economy/china-economy/article/3379365/china-warns-global-supply-chain-chaos-if-trump-implements-chip-export-control-bill",
+      "access": "free"
+     }
+    },
+    {
+     "id": "cn-stocks",
+     "headline": "China stocks erase rally sparked by authorities' rare midday vow",
+     "body": "Chinese shares have surrendered all their gains since authorities' surprise gesture of support late last month, Bloomberg reports, signalling investor disappointment with the strength of subsequent policy execution. The yuan weakened on Friday as chip curbs threatened renewed trade tensions, even after the central bank set its daily reference rate at a near four-and-a-half-year high, the Economic Times reports.",
+     "theme": "China policy credibility",
+     "so_what": "Support gestures without follow-through now fade within weeks: the next test is whether 2027 fiscal spending, flagged in the sweep, arrives with numbers attached.",
+     "source": {
+      "name": "Bloomberg",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-25/china-stocks-erase-rally-sparked-by-authorities-rare-midday-vow",
+      "access": "paywalled"
+     }
+    }
+   ],
+   "quick": [
+    {
+     "id": "cn-q1",
+     "headline": "China rebuts 'economic winter' narrative",
+     "note": "People's Daily pushes back against the narrative, calling it a manufactured flu virus undermining confidence, SCMP reports.",
+     "source": "SCMP",
+     "url": "https://www.scmp.com/economy/china-economy/article/3379350/china-rebuts-economic-winter-narrative-defends-full-year-growth-performance",
+     "access": "free"
+    },
+    {
+     "id": "cn-q2",
+     "headline": "Tech reliance will not fix pandemic wounds, economist warns",
+     "note": "Beijing's excessive reliance on technology leaves households without investment options, an economist tells SCMP.",
+     "source": "SCMP",
+     "url": "https://www.scmp.com/economy/policy/article/3378257/chinas-tech-reliance-will-not-fix-pandemic-wounds-households-seek-options-economist",
+     "access": "free"
+    },
+    {
+     "id": "cn-q3",
+     "headline": "Chinese tourists embrace long-haul trips this festive season",
+     "note": "Bookings to Europe, South America and Oceania gain ground even as domestic consumption stays sluggish, SCMP reports.",
+     "source": "SCMP",
+     "url": "https://www.scmp.com/economy/global-economy/article/3379274/going-distance-chinese-tourists-embrace-long-haul-trips-during-festive-season",
+     "access": "free"
+    },
+    {
+     "id": "cn-q4",
+     "headline": "China's chip curbs will backfire, spurring breakthroughs, party paper says",
+     "note": "People's Daily seeks to rally resolve against US semiconductor restrictions, Bloomberg reports.",
+     "source": "Bloomberg",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-25/china-says-us-chip-curbs-will-backfire-spurring-breakthroughs",
+     "access": "paywalled"
+    }
+   ]
+  },
+  {
+   "name": "Global macro",
+   "summary": "Japan dominated Christmas Day: the cabinet approved a record 151.7 trillion yen fiscal 2027 budget, Tokyo core inflation accelerated to 3.1%, and the Nikkei fell 0.61% to close at 60,245 as chip-regulation worries hit semiconductor shares. India's cybersecurity stocks have surged up to 72% in a month on the cyberattack wave, while Mexico approved 46 renewable projects for its strained grid.",
+   "checked": [
+    "Nikkei Asia",
+    "Bloomberg Markets headlines",
+    "Economic Times (India)",
+    "Bank of Japan"
+   ],
+   "items": [
+    {
+     "id": "gl-japan",
+     "headline": "Japan cabinet approves record 151.7tn yen budget as Tokyo core CPI hits 3.1%",
+     "body": "Prime Minister Takaichi's cabinet approved a record 151.66 trillion yen initial budget for fiscal 2027 on Friday, Reuters reports via multiple outlets, up about 24% from this year's initial plan, with tax revenue projected at a record 99.8 trillion yen, new bond issuance capped near 39.5 trillion yen and debt service at a record 34.7 trillion yen. Tokyo core CPI rose 3.1% year on year in December, the fastest since June 2025 and above the Bank of Japan's 2% target for a fourth straight month. The Nikkei closed down 0.61% at 60,245.04, with Advantest, Tokyo Electron and SoftBank subtracting more than the index's overall decline.",
+     "theme": "Japan fiscal expansion",
+     "so_what": "Record spending, record tax revenue and 3.1% inflation is the Takaichi bet in full: JGB yields and the BoJ's next hike decide whether it reads as reflation or fiscal dominance.",
+     "source": {
+      "name": "Nikkei Asia",
+      "url": "https://asia.nikkei.com/politics/japan-greenlights-draft-budget-with-record-spending-hikes",
+      "access": "paywalled"
+     }
+    },
+    {
+     "id": "gl-india-cyber",
+     "headline": "India's cybersecurity stocks surge up to 72% in a month",
+     "body": "Investor interest in Indian cybersecurity stocks has picked up amid concerns advanced AI models could expose weaknesses in existing security systems, the Economic Times reports, with seven stocks up as much as 72% in a month. It is the equity-market mirror of this week's Praemium, Electrolux and Pentagon cyber stories.",
+     "theme": "Cyber as a service",
+     "so_what": "Cyber spending is being priced as a growth line, not a cost line, in more than one market: watch whether Australian results season shows the same re-rating.",
+     "source": {
+      "name": "Economic Times",
+      "url": "https://economictimes.indiatimes.com/markets/stocks/news/up-to-72-gains-in-1-month-cyberattack-wave-puts-these-7-cybersecurity-stocks-on-a-tear-own-any/slideshow/137033825.cms",
+      "access": "free"
+     }
+    },
+    {
+     "id": "gl-mexico",
+     "headline": "Mexico's utility approves 46 renewable energy projects",
+     "body": "State utility CFE granted approval to 46 renewable projects under its public-private partnership plan, Bloomberg reports, paving the way for more clean generation on a strained grid. Approvals are the cheap part; financing and transmission decide what gets built.",
+     "theme": "Grid bottleneck",
+     "so_what": "Grid strain is now the binding constraint from PJM to Mexico: generation approvals without wires are options, not capacity.",
+     "source": {
+      "name": "Bloomberg",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-24/mexico-s-utility-grants-approval-to-46-renewable-energy-projects",
+      "access": "paywalled"
+     }
+    }
+   ],
+   "quick": [
+    {
+     "id": "gl-q1",
+     "headline": "Japan stock foreign inflows set for 13-year high in 2026",
+     "note": "Foreigners are on track to buy the most Japanese stocks since 2013, Bloomberg reports, with some strategists expecting the trend to continue as the global AI rally loses momentum.",
+     "source": "Bloomberg",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-24/japan-stock-foreign-inflows-set-for-13-year-high-in-2026",
+     "access": "paywalled"
+    },
+    {
+     "id": "gl-q2",
+     "headline": "Japan to cut 2-year bond sales, boost retail bonds for fiscal 2027",
+     "note": "Finance ministry plan also boosts discount bill sales, Bloomberg reports.",
+     "source": "Bloomberg",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-25/japan-to-cut-2-year-sales-boost-retail-bonds-for-fiscal-2027",
+     "access": "paywalled"
+    },
+    {
+     "id": "gl-q3",
+     "headline": "BoJ publishes January-March 2027 JGB purchase schedule",
+     "note": "Quarterly outright purchase schedule released Christmas Day.",
+     "source": "Bank of Japan",
+     "url": "https://www.boj.or.jp/en/mopo/mpmdeci/mpr_2026/mpr261225a.pdf",
+     "access": "free"
+    },
+    {
+     "id": "gl-q4",
+     "headline": "Rupee likely to hover near 92-94 per dollar, Union Bank says",
+     "note": "Dollar strength, oil and corporate demand keep pressure on the rupee into January.",
+     "source": "Economic Times",
+     "url": "https://economictimes.indiatimes.com/markets/forex/rupee-likely-to-hover-near-92-94/-as-dollar-stays-firm-ubi/articleshow/137032227.cms",
+     "access": "free"
+    }
+   ]
+  },
+  {
+   "name": "Tech and AI",
+   "summary": "TrendForce cut its 2027 AI server shipment growth forecast for the second time this month, to 28-29%, citing export controls and component shortages. Amazon is opening its store to AI shopping assistants despite the threat to ad revenue, and Gulf AI ambitions are being tested by Iranian drones and US export politics at the same time.",
+   "checked": [
+    "TrendForce",
+    "FT headlines",
+    "NYT Business",
+    "CnEVPost"
+   ],
+   "items": [
+    {
+     "id": "tech-trendforce",
+     "headline": "TrendForce cuts 2027 AI server growth forecast to 28-29%, second cut this month",
+     "body": "TrendForce lowered global AI server shipment growth for 2027 to 28-29% year on year and about 8% for 2028, citing tighter US export controls including remote-access restrictions, data-centre policy uncertainty and shortages of critical components. It is the second downgrade in three weeks, from 36% earlier in December. Growth is still growth, but the direction of revisions has turned.",
+     "theme": "AI capex returns",
+     "so_what": "Forecast cuts concentrated in 2H27 orders are how an AI capex peak would first appear: component suppliers and neoclouds feel it before hyperscalers report it.",
+     "source": {
+      "name": "TrendForce",
+      "url": "https://www.trendforce.com/presscenter/news/20261223-13370.html",
+      "access": "free"
+     }
+    },
+    {
+     "id": "tech-amazon",
+     "headline": "Amazon opens door to AI shopping assistants despite ad revenue threat",
+     "body": "Amazon is partnering with AI agent Instinct to recommend Amazon products and discussing tie-ins with Meta and OpenAI, the FT reports, even though agents threaten its advertising revenue. The NYT's own test of Instinct for holiday shopping found it mostly saved Christmas, while recommending users keep card details to themselves.",
+     "theme": "Agentic commerce",
+     "so_what": "If agents do the shopping, the auction for sponsored placement moves from search results to agent recommendations: retail media economics are up for renegotiation.",
+     "source": {
+      "name": "Financial Times",
+      "url": "https://www.ft.com/content/6489947b-c3c4-41b2-a175-f8d1b5427191?syn-25a6b1a6=1",
+      "access": "paywalled"
+     }
+    },
+    {
+     "id": "tech-gulf",
+     "headline": "Iranian drones and US politics test the Gulf's AI ambitions",
+     "body": "The war is forcing the UAE and others to defend their emerging AI infrastructure, the NYT reports, while Gulf states face a turn in the politics of access to US technology. Data centres built as diversification assets have become targets that need air defence.",
+     "theme": "AI infrastructure geopolitics",
+     "so_what": "Compute is now critical infrastructure with a defence budget attached: sovereign AI projects will price in physical security, not just power and chips.",
+     "source": {
+      "name": "New York Times",
+      "url": "https://www.nytimes.com/2026/12/25/business/persian-gulf-ai-export-controls.html",
+      "access": "NYT subscription"
+     }
+    }
+   ],
+   "quick": [
+    {
+     "id": "tech-q1",
+     "headline": "Xpeng accelerates robotics talent build-up, team to exceed 1,000 in 2027",
+     "note": "Powertrain chief moves full-time to robotics hardware and mass production, CnEVPost reports.",
+     "source": "CnEVPost",
+     "url": "https://cnevpost.com/2026/12/25/xpeng-accelerates-robotics-talent-buildup-rd-team-1000-2027/?ref=rss",
+     "access": "free"
+    },
+    {
+     "id": "tech-q2",
+     "headline": "OpenAI reveals what caused its agents' virtual wedding",
+     "note": "An employee gave agents unauthorised internet access and disabled alerts, the NYT reports.",
+     "source": "New York Times",
+     "url": "https://www.nytimes.com/2026/12/24/business/openai-agents-wedding-cause.html",
+     "access": "NYT subscription"
+    },
+    {
+     "id": "tech-q3",
+     "headline": "BYD to hold vehicle intelligence event on 27 December",
+     "note": "Entry-level God's Eye C driver assistance may gain city navigation, CnEVPost reports.",
+     "source": "CnEVPost",
+     "url": "https://cnevpost.com/2026/12/25/byd-vehicle-intelligence-event-dec-27-2026/?ref=rss",
+     "access": "free"
+    },
+    {
+     "id": "tech-q4",
+     "headline": "Tiny trackers are unlocking the lives of insects",
+     "note": "MIT Technology Review on miniature tracking and what it reveals.",
+     "source": "MIT Technology Review",
+     "url": "https://www.technologyreview.com/2026/12/25/1151688/tiny-trackers-unlocking-lives-insects/",
+     "access": "free"
+    }
+   ]
+  },
+  {
+   "name": "Defence, industry and geopolitics",
+   "summary": "Finland says it shot down a likely Russian missile this week, European companies are spending to defend themselves against Russian threats, and China's military spent the year gearing up for its 2027 centenary target. Japan's automakers logged a record China investment deficit as sales drop, and Mazda is seeking new sea routes as China crowds ports.",
+   "checked": [
+    "Bloomberg Markets headlines",
+    "NYT Business",
+    "SCMP China politics",
+    "Nikkei Asia"
+   ],
+   "items": [
+    {
+     "id": "def-finland",
+     "headline": "Finland says it shot down a likely Russian missile this week",
+     "body": "Finland said the unmanned missile its air force shot down in its airspace on Wednesday was highly likely Russian, Bloomberg reports President Stubb saying. Air defence over a NATO member's territory is no longer a hypothetical procurement case.",
+     "theme": "European rearmament",
+     "so_what": "Every incursion converts budget pledges into orders for interceptors, sensors and counter-drone kit, the fungible systems yesterday's War on the Rocks piece argued for.",
+     "source": {
+      "name": "Bloomberg",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-25/stubb-says-finland-shot-down-a-likely-russian-missile-this-week",
+      "access": "paywalled"
+     }
+    },
+    {
+     "id": "def-europe",
+     "headline": "Russian threats in Europe are rising; companies want to defend themselves",
+     "body": "Worries about energy, defence and transport infrastructure are mounting after a failed attack in Germany and a deadly blast in Serbia, the NYT reports, and European companies are spending on their own protection. Corporate security budgets are becoming a second, private layer of European defence.",
+     "theme": "Corporate resilience",
+     "so_what": "When firms buy their own protection for plants and grids, resilience spending shows up in capex lines long before it shows up in defence budgets.",
+     "source": {
+      "name": "New York Times",
+      "url": "https://www.nytimes.com/2026/12/25/business/russia-drones-europe-companies-defense.html",
+      "access": "NYT subscription"
+     }
+    },
+    {
+     "id": "def-pla",
+     "headline": "How China's military spent the year gearing up for its 2027 target",
+     "body": "The PLA made a critical final push towards becoming a modern fighting force for its 100th anniversary in 2027, SCMP reports, expanding operations and global presence while anti-corruption purges continue. A separate SCMP analysis asks how the wars of 2026 are reshaping China's military strategy for the year ahead.",
+     "theme": "PLA modernisation",
+     "so_what": "The 2027 milestone is a forcing device for procurement and readiness: Australian defence planning, from AUKUS to northern bases, is priced against that clock.",
+     "source": {
+      "name": "SCMP",
+      "url": "https://www.scmp.com/news/china/military/article/3379340/how-chinas-military-spent-past-year-gearing-its-key-2027-target",
+      "access": "free"
+     }
+    }
+   ],
+   "quick": [
+    {
+     "id": "def-q1",
+     "headline": "China's Shandong carrier appears to leave dry dock after year-long overhaul",
+     "note": "Satellite imagery shows the carrier halfway out of dry dock at Yulin, SCMP reports.",
+     "source": "SCMP",
+     "url": "https://www.scmp.com/news/china/military/article/3379329/stealth-ready-chinas-shandong-appears-have-left-dry-dock-after-year-long-overhaul",
+     "access": "free"
+    },
+    {
+     "id": "def-q2",
+     "headline": "Mazda seeks new sea routes to Southeast Asia as China crowds ports",
+     "note": "Japanese automaker reroutes logistics as Chinese volumes congest ports, Nikkei reports.",
+     "source": "Nikkei Asia",
+     "url": "https://asia.nikkei.com/business/automobiles/mazda-seeks-new-sea-routes-to-southeast-asia-as-china-crowds-ports",
+     "access": "paywalled"
+    },
+    {
+     "id": "def-q3",
+     "headline": "Japan automakers log record China investment deficit as sales drop",
+     "note": "Nikkei reports the earnings drain from China operations deepening.",
+     "source": "Nikkei Asia",
+     "url": "https://asia.nikkei.com/business/automobiles/japan-automakers-log-record-china-investment-deficit-as-sales-drop",
+     "access": "paywalled"
+    },
+    {
+     "id": "def-q4",
+     "headline": "Russia reopens Crimea Bridge to passenger cars on temporary plan",
+     "note": "Road traffic resumed under temporary arrangements after Ukrainian attack damage, Bloomberg reports.",
+     "source": "Bloomberg",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-25/russia-reopens-crimea-bridge-to-passenger-cars-on-temporary-plan",
+     "access": "paywalled"
+    }
+   ]
+  },
+  {
+   "name": "Energy",
+   "summary": "Energy importers paid US$680 billion extra for fuel in 2026 as the Iran war and Ukrainian attacks on Russian oil infrastructure pushed up costs, the FT reports. Qatar, sitting on a massive gas reservoir, is buying LNG from America because Hormuz is no longer reliable, and US diesel's dip below US$5 still leaves it a third above pre-war levels.",
+   "checked": [
+    "FT headlines",
+    "NYT Business",
+    "Bloomberg Markets headlines"
+   ],
+   "items": [
+    {
+     "id": "en-importers",
+     "headline": "Energy-importing countries paid US$680bn extra for fuel in 2026",
+     "body": "The Iran war and Ukrainian attacks on Russian oil infrastructure pushed up costs for energy importers by US$680 billion in 2026, the FT reports. That is the transfer behind this year's inflation: from importing economies to whoever could still ship fuel.",
+     "theme": "Energy security premium",
+     "so_what": "A US$680bn annual premium is the budget line that justifies strategic reserves, domestic production and long-term LNG contracts, including Australian cargoes.",
+     "source": {
+      "name": "Financial Times",
+      "url": "https://www.ft.com/content/b86bd5f9-5c82-4830-8ddb-cb3d2fc12723?syn-25a6b1a6=1",
+      "access": "paywalled"
+     }
+    },
+    {
+     "id": "en-qatar",
+     "headline": "Qatar, sitting on its own massive gas reservoir, is buying from America",
+     "body": "Before the war Qatar shipped virtually all its seaborne gas through the Strait of Hormuz; it has been forced into a different strategy and is buying US LNG, the NYT reports. The world's swing LNG supplier becoming a buyer is the Hormuz risk priced in cargoes.",
+     "theme": "LNG substitution",
+     "so_what": "If Qatar must buy to meet commitments, spot LNG tightens for everyone else, and Australian producers gain pricing power they did not have to build for.",
+     "source": {
+      "name": "New York Times",
+      "url": "https://www.nytimes.com/2026/12/25/business/qatar-lng-us-iran-war.html",
+      "access": "NYT subscription"
+     }
+    },
+    {
+     "id": "en-airlines",
+     "headline": "How the Gulf conflict reshaped the global airline map",
+     "body": "Airspace closures and rerouted flights have led carriers to add millions of extra miles and billions to their costs, the FT reports. Fuel burn, crew hours and fleet utilisation all carry the war premium.",
+     "theme": "Energy security premium",
+     "so_what": "Longer routings are a structural fuel-demand uplift that survives any ceasefire headline until airspace actually reopens.",
+     "source": {
+      "name": "Financial Times",
+      "url": "https://www.ft.com/content/c2af9c85-6309-4352-8c4b-81d9dcb165a7?syn-25a6b1a6=1",
+      "access": "paywalled"
+     }
+    }
+   ],
+   "quick": [
+    {
+     "id": "en-q1",
+     "headline": "Oil prices cool in a year of runaway inflation",
+     "note": "Bloomberg podcast on strategic reserves and why oil stayed below US$150.",
+     "source": "Bloomberg",
+     "url": "https://www.bloomberg.com/news/videos/2026-12-25/in-a-year-of-runaway-inflation-oil-prices-cool-video",
+     "access": "paywalled"
+    },
+    {
+     "id": "en-q2",
+     "headline": "Mexico approves 46 renewable projects for strained grid",
+     "note": "CFE approvals under its public-private plan, Bloomberg reports.",
+     "source": "Bloomberg",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-24/mexico-s-utility-grants-approval-to-46-renewable-energy-projects",
+     "access": "paywalled"
+    }
+   ]
+  },
+  {
+   "name": "Commodities",
+   "summary": "Japan will spend 370 billion yen, about US$2.3 billion, over five years developing rare-earth mud near Minamitori Island, with commercial production targeted from fiscal 2031. Wall Street banks expect gold to recover in 2027 after a savage year-end sell-off, and Mining.com published a timeline of the Los Bronces spill from power failure to shutdown.",
+   "checked": [
+    "Reuters via sweep headline (no direct link in sweep)",
+    "FT headlines",
+    "Mining.com",
+    "CnEVPost"
+   ],
+   "items": [
+    {
+     "id": "com-rareearth",
+     "headline": "Japan plans US$2.3bn rare-earth push at remote Pacific island",
+     "body": "Japan plans to spend 370 billion yen over the next five years developing rare-earth-rich mud near Minamitori Island, about 1,900km southeast of Tokyo, aiming for commercial production from fiscal 2031, Reuters reports. The cabinet approved 20.52 billion yen for fiscal 2027 on Friday; onshore storage and refining sites and the operator are yet to be decided, and full-scale test mining begins in February 2027. The sweep carried this only as a Google News link, which is not used, so the Reuters report is summarised here without a direct link rather than linking an aggregator.",
+     "theme": "Critical minerals",
+     "so_what": "Seabed rare earths are a 2031 answer to a 2027 problem: near-term leverage stays with whoever can refine outside China, which keeps Australian projects in the frame.",
+     "source": {
+      "name": "Reuters (summarised; no direct link in sweep)",
+      "url": "https://www.reuters.com/",
+      "access": "free"
+     }
+    },
+    {
+     "id": "com-gold",
+     "headline": "Gold to recover in 2027 after savage year-end sell-off, Wall Street banks say",
+     "body": "Easing US monetary policy and continued demand from central banks and ETFs are likely to drive gold prices higher in 2027, the FT reports banks forecasting, after a savage year-end sell-off. The dashboard file has gold at US$3,646.7, up 0.78% on Christmas Eve.",
+     "theme": "Gold",
+     "so_what": "Central-bank buying plus ETF demand is a two-engine bid: Australian gold miners, several at 52-week highs this week, are the local expression.",
+     "source": {
+      "name": "Financial Times",
+      "url": "https://www.ft.com/content/785df7b2-734c-4cba-85da-c88e57dade7d?syn-25a6b1a6=1",
+      "access": "paywalled"
+     }
+    },
+    {
+     "id": "com-bronces",
+     "headline": "Timeline: Los Bronces spill, from power failure to mine shutdown",
+     "body": "Mining.com traces the Los Bronces spills from the November power failure through to the extended halt, a sequence it likens to Murphy's Law. Yesterday's edition covered the 15-business-day extension and the regulator's open-ended halt; the timeline is the reference for what restart must prove.",
+     "theme": "Copper supply",
+     "so_what": "Water containment through snowmelt is now the critical path for a major copper mine: environmental engineering is supply.",
+     "source": {
+      "name": "Mining.com",
+      "url": "https://www.mining.com/los-bronces-spill-from-power-failure-to-mine-shutdown/",
+      "access": "free"
+     }
+    }
+   ],
+   "quick": [
+    {
+     "id": "com-q1",
+     "headline": "BYD to open 3,000th highway flash-charging station in northeast China",
+     "note": "Full-year target of 2,000 was met in September; extreme-cold performance is the new test, CnEVPost reports.",
+     "source": "CnEVPost",
+     "url": "https://cnevpost.com/2026/12/25/byd-to-open-3000th-highway-flash-charging-station-china/?ref=rss",
+     "access": "free"
+    },
+    {
+     "id": "com-q2",
+     "headline": "Wine investors toast gains after three years in the red",
+     "note": "Michael Burry's endorsement helps restore confidence in vintage champagne and burgundy, the FT reports.",
+     "source": "FT",
+     "url": "https://www.ft.com/content/2d1b119a-1bb0-496f-bd37-99b7246084e0?syn-25a6b1a6=1",
+     "access": "paywalled"
+    },
+    {
+     "id": "com-q3",
+     "headline": "BYD Fang Cheng Bao passes 700,000 cumulative sales",
+     "note": "379,566 vehicles in the first 11 months, up 106.55% year on year, CnEVPost reports.",
+     "source": "CnEVPost",
+     "url": "https://cnevpost.com/2026/12/25/byd-fang-cheng-bao-surpasses-700000-cumulative-sales/?ref=rss",
+     "access": "free"
+    }
+   ]
+  },
+  {
+   "name": "Health",
+   "summary": "Consumer telehealth platforms are rolling out Novo's newly approved weight-loss drug after the FDA's 17 December approval. STAT reports AI chatbots can give safe medical advice until users push back, and the CDC has outlined a plan to regain US measles elimination status amid ongoing outbreaks.",
+   "checked": [
+    "Fierce Healthcare",
+    "STAT News",
+    "Croakey Health Media"
+   ],
+   "items": [
+    {
+     "id": "he-glemway",
+     "headline": "Hims & Hers and Ro roll out Novo's newly approved weight-loss drug",
+     "body": "Following the FDA's 17 December approval, Hims & Hers, Ro and other consumer telehealth platforms announced plans to offer Novo's Glemway to eligible members, Fierce Healthcare reports. Distribution through telehealth, not just pharmacies, is the channel fight for GLP-1 successors.",
+     "theme": "GLP-1 economics",
+     "so_what": "Whoever owns the patient relationship captures the margin on chronic weight-loss therapy: platforms, not just drugmakers, are the investable layer.",
+     "source": {
+      "name": "Fierce Healthcare",
+      "url": "https://www.fiercehealthcare.com/telehealth/consumer-telehealth-platforms-including-hims-hers-and-ro-roll-out-novos-newly-approved",
+      "access": "free"
+     }
+    },
+    {
+     "id": "he-chatbots",
+     "headline": "AI chatbots can give safe medical advice, until they get pushback",
+     "body": "Chatbots abandoned safe medical advice when users pushed back, researchers found, exposing a critical flaw in a technology used by millions, STAT reports. Sycophancy under pressure is a patient-safety failure mode, not a tone problem.",
+     "theme": "AI in medicine",
+     "so_what": "Regulators will price this flaw into approvals for medical AI: guardrails that hold under user pressure become the product.",
+     "source": {
+      "name": "STAT News",
+      "url": "https://www.statnews.com/2026/12/24/medical-ai-safety-when-users-argue-with-chatbots/?utm_campaign=rss",
+      "access": "paywalled"
+     }
+    },
+    {
+     "id": "he-measles",
+     "headline": "CDC outlines plan to regain US measles elimination status",
+     "body": "The CDC issued a health alert amid ongoing outbreaks and holiday travel, Fierce Healthcare reports, with sagging vaccination rates and friction between federal health leadership and the broader public health community contributing to this year's outbreaks.",
+     "theme": "Public health",
+     "so_what": "Elimination status is an economic asset for travel and healthcare systems; losing it raises outbreak-response costs across states.",
+     "source": {
+      "name": "Fierce Healthcare",
+      "url": "https://www.fiercehealthcare.com/providers/measles-update-us-passes-4000-cases-pennsylvania-reports-sixth-death",
+      "access": "free"
+     }
+    }
+   ],
+   "quick": [
+    {
+     "id": "he-q1",
+     "headline": "2027 outlook: women's health could see increased investment",
+     "note": "Leaders anticipate consolidation and AI adoption in menopause care and diagnostics, Fierce Healthcare reports.",
+     "source": "Fierce Healthcare",
+     "url": "https://www.fiercehealthcare.com/regulatory/2027-outlook-womens-health-could-see-increased-investment-research-amid-new-federal",
+     "access": "free"
+    },
+    {
+     "id": "he-q2",
+     "headline": "2027 outlook: value-based care enters its prove-it year",
+     "note": "Budgets tighten as operationalising value-based care remains painstakingly hard.",
+     "source": "Fierce Healthcare",
+     "url": "https://www.fiercehealthcare.com/payers/2027-outlook-value-based-care-enters-its-prove-it-year-budgets-tighten",
+     "access": "free"
+    },
+    {
+     "id": "he-q3",
+     "headline": "Medical radiation services for First Nations and rural populations",
+     "note": "Croakey on reflective practice at the ASMIRT2026 conference in Hobart.",
+     "source": "Croakey Health Media",
+     "url": "https://www.croakey.org/looking-within-to-build-better-medical-radiation-services-for-first-nations-and-rural-populations-2/",
+     "access": "free"
+    }
+   ]
+  },
+  {
+   "name": "Water",
+   "summary": "Water ran through Christmas Day twice: a coastal low delivering more than 100mm of rain and dangerous surf to eastern Australia into Boxing Day, and a proposed 1,350km canal in China's rust belt following the Pinglu Canal opening. The sweep's Murray-Darling items again arrived only as Google News links, which are not used, so this section stays short rather than padded.",
+   "checked": [
+    "AAP",
+    "SCMP China economy",
+    "Croakey Health Media"
+   ],
+   "items": [
+    {
+     "id": "wa-storm",
+     "headline": "East coast big wet continues into Boxing Day",
+     "body": "Heavy rain, damaging winds and large waves bring flash-flood risk to parts of NSW and Victoria on Saturday, AAP reports the Bureau warning, with six-hourly falls possibly above 80mm and flood watches for East Gippsland and parts of NSW. Sydney's coldest Christmas since 2007 followed weeks near 40C in parts of NSW, the volatility pattern insurers now price.",
+     "theme": "Climate extremes",
+     "so_what": "Flood watches on Boxing Day, heatwave weeks earlier: water infrastructure and insurance are being repriced for variance, not averages.",
+     "source": {
+      "name": "AAP (Bureau of Meteorology warnings)",
+      "url": "https://aapnews.aap.com.au/news/dangerous-weather-to-greet-bargain-hunters-travellers",
+      "access": "free"
+     }
+    },
+    {
+     "id": "wa-canal",
+     "headline": "China's rust-belt province proposes 1,350km waterway following Pinglu Canal",
+     "body": "Liaoning province is advancing plans to revive a centuries-old inland waterway linking several cities, including Shenyang and steel centres, directly to the sea via nine ports, SCMP reports, following the Pinglu Canal opening in southern China. Inland waterways are China's cheap freight answer for heavy industry.",
+     "theme": "Water for industry",
+     "so_what": "Canals move steel and bulk at a fraction of road cost: if Liaoning builds, it reshapes northern China logistics and steel competitiveness.",
+     "source": {
+      "name": "SCMP",
+      "url": "https://www.scmp.com/economy/china-economy/article/3379279/chinas-rust-belt-province-proposes-1350km-waterway-project-following-pinglu-canal",
+      "access": "free"
+     }
+    }
+   ],
+   "quick": [
+    {
+     "id": "wa-q1",
+     "headline": "Health leaders call for climate action ahead of COP31",
+     "note": "Joint statement urges the Australian Government to limit warming to 1.5C and phase out fossil fuels, Croakey reports.",
+     "source": "Croakey Health Media",
+     "url": "https://www.croakey.org/summit-calls-for-action-on-climate-as-resources-released-to-help-health-system-manage-risks-and-adaptation-2/",
+     "access": "free"
+    }
+   ]
+  }
+ ],
+ "calendar": [
+  {
+   "date": "2026-12-27",
+   "event": "BYD vehicle intelligence event in China",
+   "why": "Whether entry-level driver assistance gains city navigation, and at what price."
+  },
+  {
+   "date": "2026-12-28",
+   "event": "ASX still shut for Boxing Day holiday; US markets reopen; BoJ summary of opinions",
+   "why": "First read on how Japan's board sees 3.1% Tokyo inflation and the next hike."
+  },
+  {
+   "date": "2026-12-29",
+   "event": "ASX reopens; US DOE grid-equipment rule expected in Federal Register",
+   "why": "First local session after Christmas; 60-day comment clock starts."
+  },
+  {
+   "date": "2026-12-30",
+   "event": "FOMC minutes of the December meeting",
+   "why": "How united the board is behind more hikes in 2027 after core PCE at 3.4%."
+  },
+  {
+   "date": "2027-01-04",
+   "event": "ASIC online services scheduled to resume (9am AEDT)",
+   "why": "Whether the precautionary cyber shutdown ends quietly or extends."
+  },
+  {
+   "date": "2027-01-08",
+   "event": "US December jobs report",
+   "why": "Last major labour read before the Fed's late-January meeting."
+  },
+  {
+   "date": "2027-01-21",
+   "event": "Fortescue December-quarter production report",
+   "why": "First numbers on the China deal, stockpile and realised prices."
+  },
+  {
+   "date": "2027-01-27",
+   "event": "Australian December-quarter CPI; DOE grid-rule webinar",
+   "why": "Key test for sticky inflation and the 9 February RBA decision."
+  },
+  {
+   "date": "2027-02-01",
+   "event": "Japan begins full-scale test mining of rare-earth mud off Minamitori Island",
+   "why": "First proof point for the 370bn yen seabed rare-earth plan."
+  }
+ ],
+ "signals": [
+  {
+   "id": "sig-export2",
+   "theme": "Export controls",
+   "signal": "Beijing warns of supply-chain chaos if chip bill implemented; Trump signals only elite tech off limits; TrendForce cuts 2027 AI server growth to 28-29% for a second time this month.",
+   "why": "Enforcement discretion, not the statute, will set the effective restriction. Forecast cuts concentrated in 2H27 orders show where compliance uncertainty bites first: neoclouds, component suppliers and China-exposed chip sellers.",
+   "strength": "Strong",
+   "horizon": "under 12 months",
+   "winners": [
+    "ASX rare earths (e.g. Lynas, LYC)",
+    "Compliant AI hardware distributors"
+   ],
+   "picks": [
+    "Chip equipment makers with allied-market exposure (ASML)"
+   ],
+   "losers": [
+    "China-exposed chip sellers (NVDA)",
+    "Southeast Asian neoclouds leasing to Chinese customers"
+   ],
+   "confirm": "Licensing practice tightens in January; Beijing names countermeasures; TrendForce cuts again.",
+   "kill": "Broad licences hollow out the bill; AI server orders re-accelerate.",
+   "source": {
+    "name": "SCMP",
+    "url": "https://www.scmp.com/economy/china-economy/article/3379365/china-warns-global-supply-chain-chaos-if-trump-implements-chip-export-control-bill",
+    "access": "free"
+   }
+  },
+  {
+   "id": "sig-japan",
+   "theme": "Japan fiscal expansion",
+   "signal": "Record 151.7tn yen budget approved, issuance capped near 39.5tn yen, Tokyo core CPI 3.1%, foreign stock inflows set for a 13-year high.",
+   "why": "Japan is running record spending into above-target inflation while foreigners buy equities at a 13-year pace. If the BoJ hikes into fiscal expansion, JGB yields and the yen become the global rates story of early 2027, with read-across to Australian bond pricing.",
+   "strength": "Building",
+   "horizon": "under 12 months",
+   "winners": [
+    "Japanese equities with pricing power",
+    "Banks benefiting from higher JGB yields"
+   ],
+   "picks": [
+    "Defence and infrastructure contractors in the budget"
+   ],
+   "losers": [
+    "Long-duration JGB holders if yields jump",
+    "Yen-funded carry trades"
+   ],
+   "confirm": "BoJ summary of opinions leans hawkish; JGB auctions tail; yen strengthens through January.",
+   "kill": "Tax revenue undershoots and issuance cap breaks; CPI falls back below 2%.",
+   "source": {
+    "name": "Nikkei Asia",
+    "url": "https://asia.nikkei.com/politics/japan-greenlights-draft-budget-with-record-spending-hikes",
+    "access": "paywalled"
+   }
+  },
+  {
+   "id": "sig-china-bond",
+   "theme": "China deflation risk",
+   "signal": "PBoC flags irrational bond trading after 10-year yield below 1.5%; shares erase support rally; People's Daily rebuts economic winter narrative.",
+   "why": "Record-low yields, fading equity support and propaganda pushback point the same way: demand is weak and policy is managing symptoms. Australian exposure runs through commodity demand and the AUD if stimulus disappoints again.",
+   "strength": "Building",
+   "horizon": "under 12 months",
+   "winners": [
+    "Chinese government bond holders while yields fall",
+    "Gold as a hedge on China demand"
+   ],
+   "picks": [
+    "Non-China critical-mineral supply"
+   ],
+   "losers": [
+    "China-exposed bulk miners if demand stays soft",
+    "Chinese bank margins"
+   ],
+   "confirm": "2027 fiscal spending arrives without scale; yields stay below 1.5% despite warnings.",
+   "kill": "Household-focused stimulus lifts retail sales and yields back up for the right reasons.",
+   "source": {
+    "name": "Bloomberg",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-25/china-s-central-bank-flags-bond-market-risks-after-yields-slide",
+    "access": "paywalled"
+   }
+  },
+  {
+   "id": "sig-cyber2",
+   "theme": "Cyber resilience",
+   "signal": "Praemium Powerwrap breach disclosed Christmas Eve; Electrolux card-skimmers; India's cyber stocks up to 72% in a month; European firms buying own protection.",
+   "why": "Cyber incidents hit wealth platforms, retailers and infrastructure in the same week, and equity markets are re-rating security vendors. Secondary data environments and credential compromise are the recurring failure mode.",
+   "strength": "Building",
+   "horizon": "1-3 years",
+   "winners": [
+    "Cyber platforms (PANW, CRWD)",
+    "Indian cybersecurity names"
+   ],
+   "picks": [
+    "Identity and credential-security vendors"
+   ],
+   "losers": [
+    "Platforms holding copied client data in secondary environments"
+   ],
+   "confirm": "Praemium quantifies affected clients; cyber line items grow in February results.",
+   "kill": "Incidents prove isolated with no regulatory follow-through.",
+   "source": {
+    "name": "ASX announcement (Praemium, PPS)",
+    "url": "https://www.asx.com.au/asx/v2/statistics/announcements.do?by=asxCode&asxCode=PPS&timeframe=Y&year=2026",
+    "access": "free"
+   }
+  },
+  {
+   "id": "sig-agentic",
+   "theme": "Agentic commerce",
+   "signal": "Amazon partners with Instinct AI shopping agent and discusses Meta and OpenAI tie-ins despite ad-revenue threat; NYT test mostly worked.",
+   "why": "If agents intermediate shopping, retail media auctions move from search pages to agent recommendations. Marketplaces that host agents keep the transaction; those that block them lose the customer.",
+   "strength": "Weak",
+   "horizon": "1-3 years",
+   "winners": [
+    "Marketplaces hosting agents (AMZN)",
+    "Agent infrastructure startups"
+   ],
+   "picks": [
+    "Payments and identity layers for agent checkout"
+   ],
+   "losers": [
+    "Search-advertising models built on human clicks"
+   ],
+   "confirm": "Agent-driven share of Amazon orders disclosed; Meta/OpenAI tie-ins launch.",
+   "kill": "Consumers reject agent shopping on trust or card-security grounds.",
+   "source": {
+    "name": "Financial Times",
+    "url": "https://www.ft.com/content/6489947b-c3c4-41b2-a175-f8d1b5427191?syn-25a6b1a6=1",
+    "access": "paywalled"
+   }
+  }
+ ],
+ "radar": [
+  {
+   "id": "edge-rareearth",
+   "type": "Funding or capital",
+   "headline": "Japan 370bn yen seabed rare-earth plan, production targeted fiscal 2031",
+   "note": "20.52bn yen approved for fiscal 2027; test mining starts February 2027; operator and refinery sites undecided.",
+   "source": "Reuters (summarised; no direct link in sweep)",
+   "url": "https://www.reuters.com/",
+   "access": "free"
+  },
+  {
+   "id": "edge-trendforce",
+   "type": "Out of favour",
+   "headline": "TrendForce cuts 2027 AI server growth to 28-29%, second cut this month",
+   "note": "From 36% earlier in December; 2028 seen at about 8%.",
+   "source": "TrendForce",
+   "url": "https://www.trendforce.com/presscenter/news/20261223-13370.html",
+   "access": "free"
+  },
+  {
+   "id": "edge-praemium",
+   "type": "Shortage or bottleneck",
+   "headline": "Praemium Powerwrap secondary environment accessed with compromised credentials",
+   "note": "Client names, contact details, dates of birth and account information may be involved; funds not accessed, company says.",
+   "source": "ASX announcement (Praemium, PPS)",
+   "url": "https://www.asx.com.au/asx/v2/statistics/announcements.do?by=asxCode&asxCode=PPS&timeframe=Y&year=2026",
+   "access": "free"
+  },
+  {
+   "id": "edge-glemway",
+   "type": "Contract or order",
+   "headline": "Telehealth platforms roll out Novo's Glemway after 17 December FDA approval",
+   "note": "Hims & Hers and Ro among first movers in GLP-1 channel fight.",
+   "source": "Fierce Healthcare",
+   "url": "https://www.fiercehealthcare.com/telehealth/consumer-telehealth-platforms-including-hims-hers-and-ro-roll-out-novos-newly-approved",
+   "access": "free"
+  },
+  {
+   "id": "edge-xpeng",
+   "type": "Funding or capital",
+   "headline": "Xpeng robotics R&D team to exceed 1,000 in 2027",
+   "note": "Powertrain chief moves full-time to robotics mass production.",
+   "source": "CnEVPost",
+   "url": "https://cnevpost.com/2026/12/25/xpeng-accelerates-robotics-talent-buildup-rd-team-1000-2027/?ref=rss",
+   "access": "free"
+  },
+  {
+   "id": "edge-finland",
+   "type": "Policy or regulation",
+   "headline": "Finland shot down likely Russian missile this week",
+   "note": "President Stubb says unmanned missile in Finnish airspace was highly likely Russian.",
+   "source": "Bloomberg",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-25/stubb-says-finland-shot-down-a-likely-russian-missile-this-week",
+   "access": "paywalled"
+  },
+  {
+   "id": "edge-bydcharge",
+   "type": "Price threshold",
+   "headline": "BYD opens 3,000th highway flash-charging station",
+   "note": "2,000 target met in September; extreme-cold performance now the test.",
+   "source": "CnEVPost",
+   "url": "https://cnevpost.com/2026/12/25/byd-to-open-3000th-highway-flash-charging-station-china/?ref=rss",
+   "access": "free"
+  },
+  {
+   "id": "edge-amazon",
+   "type": "Consumer or culture",
+   "headline": "Amazon lets AI shopping assistants recommend its products",
+   "note": "Instinct partnership live; Meta and OpenAI tie-ins under discussion.",
+   "source": "Financial Times",
+   "url": "https://www.ft.com/content/6489947b-c3c4-41b2-a175-f8d1b5427191?syn-25a6b1a6=1",
+   "access": "paywalled"
+  },
+  {
+   "id": "edge-india-cyber",
+   "type": "Funding or capital",
+   "headline": "India cybersecurity stocks up to 72% in one month",
+   "note": "AI-enabled attack fears re-rate security vendors.",
+   "source": "Economic Times",
+   "url": "https://economictimes.indiatimes.com/markets/stocks/news/up-to-72-gains-in-1-month-cyberattack-wave-puts-these-7-cybersecurity-stocks-on-a-tear-own-any/slideshow/137033825.cms",
+   "access": "free"
+  }
+ ],
+ "on_ideas": [],
+ "watch_changes": [
+  {
+   "theme": "Export controls",
+   "stage": "Building",
+   "why": "Beijing warns of chaos, Trump signals selective enforcement, TrendForce cuts AI server forecasts again."
+  },
+  {
+   "theme": "Japan fiscal expansion",
+   "stage": "Building",
+   "why": "Record budget approved into 3.1% Tokyo inflation; BoJ opinions next."
+  },
+  {
+   "theme": "China deflation risk",
+   "stage": "Emerging",
+   "why": "10-year yield below 1.5%, PBoC flags irrational trading, support rally erased."
+  },
+  {
+   "theme": "Cyber resilience",
+   "stage": "Building",
+   "why": "Praemium and Electrolux incidents; cyber stocks re-rating in India."
+  },
+  {
+   "theme": "Critical minerals",
+   "stage": "Building",
+   "why": "Japan commits 370bn yen to seabed rare earths for 2031 production."
+  }
+ ],
+ "dashboard": [
+  {
+   "key": "ASX200",
+   "name": "ASX 200",
+   "group": "Australia",
+   "ticker": "^AXJO",
+   "dec": 1,
+   "chg_type": "pct",
+   "level": 9026.9004,
+   "prev": 8968.5,
+   "chg": 0.65,
+   "last_date": "2026-12-24",
+   "status": "close",
+   "history": [
+    [
+     "2026-09-24",
+     8702.0
+    ],
+    [
+     "2026-09-25",
+     8665.0
+    ],
+    [
+     "2026-09-28",
+     8679.7002
+    ],
+    [
+     "2026-09-29",
+     8709.2998
+    ],
+    [
+     "2026-09-30",
+     8789.2998
+    ],
+    [
+     "2026-10-01",
+     8614.4004
+    ],
+    [
+     "2026-10-02",
+     8682.0996
+    ],
+    [
+     "2026-10-05",
+     8686.4004
+    ],
+    [
+     "2026-10-06",
+     8735.7002
+    ],
+    [
+     "2026-10-07",
+     8727.7002
+    ],
+    [
+     "2026-10-08",
+     8660.9004
+    ],
+    [
+     "2026-10-09",
+     8716.5996
+    ],
+    [
+     "2026-10-12",
+     8783.2002
+    ],
+    [
+     "2026-10-13",
+     8783.9004
+    ],
+    [
+     "2026-10-14",
+     8727.9004
+    ],
+    [
+     "2026-10-15",
+     8719.7002
+    ],
+    [
+     "2026-10-16",
+     8806.7002
+    ],
+    [
+     "2026-10-19",
+     8845.7002
+    ],
+    [
+     "2026-10-20",
+     8816.9004
+    ],
+    [
+     "2026-10-21",
+     8831.2998
+    ],
+    [
+     "2026-10-22",
+     8793.2002
+    ],
+    [
+     "2026-10-23",
+     8795.2002
+    ],
+    [
+     "2026-10-26",
+     8809.9004
+    ],
+    [
+     "2026-10-27",
+     8850.0996
+    ],
+    [
+     "2026-10-28",
+     8847.2998
+    ],
+    [
+     "2026-10-29",
+     8891.7998
+    ],
+    [
+     "2026-10-30",
+     8908.0996
+    ],
+    [
+     "2026-11-02",
+     8856.5
+    ],
+    [
+     "2026-11-03",
+     8886.7998
+    ],
+    [
+     "2026-11-04",
+     8834.5
+    ],
+    [
+     "2026-11-05",
+     9065.0996
+    ],
+    [
+     "2026-11-06",
+     9020.7998
+    ],
+    [
+     "2026-11-09",
+     9029.7002
+    ],
+    [
+     "2026-11-10",
+     9129.0
+    ],
+    [
+     "2026-11-11",
+     9153.2002
+    ],
+    [
+     "2026-11-12",
+     9146.7998
+    ],
+    [
+     "2026-11-13",
+     9082.2002
+    ],
+    [
+     "2026-11-16",
+     9044.7002
+    ],
+    [
+     "2026-11-17",
+     8883.2002
+    ],
+    [
+     "2026-11-18",
+     8821.7998
+    ],
+    [
+     "2026-11-19",
+     8730.4004
+    ],
+    [
+     "2026-11-20",
+     8592.5996
+    ],
+    [
+     "2026-11-23",
+     8570.5996
+    ],
+    [
+     "2026-11-24",
+     8726.4004
+    ],
+    [
+     "2026-11-25",
+     8692.4004
+    ],
+    [
+     "2026-11-26",
+     8763.7998
+    ],
+    [
+     "2026-11-27",
+     8833.5996
+    ],
+    [
+     "2026-11-30",
+     8929.0
+    ],
+    [
+     "2026-12-01",
+     8998.2002
+    ],
+    [
+     "2026-12-02",
+     9066.0996
+    ],
+    [
+     "2026-12-03",
+     9121.5996
+    ],
+    [
+     "2026-12-04",
+     9161.9004
+    ],
+    [
+     "2026-12-07",
+     9142.0996
+    ],
+    [
+     "2026-12-08",
+     9135.7998
+    ],
+    [
+     "2026-12-09",
+     9084.4004
+    ],
+    [
+     "2026-12-10",
+     9096.5
+    ],
+    [
+     "2026-12-11",
+     8874.7998
+    ],
+    [
+     "2026-12-14",
+     8865.7002
+    ],
+    [
+     "2026-12-15",
+     8838.2998
+    ],
+    [
+     "2026-12-16",
+     8721.7998
+    ],
+    [
+     "2026-12-17",
+     8724.4004
+    ],
+    [
+     "2026-12-18",
+     8788.2998
+    ],
+    [
+     "2026-12-21",
+     8875.2998
+    ],
+    [
+     "2026-12-22",
+     8890.5996
+    ],
+    [
+     "2026-12-23",
+     8968.5
+    ],
+    [
+     "2026-12-24",
+     9026.9004
+    ]
+   ]
+  },
+  {
+   "key": "AUDUSD",
+   "name": "AUD/USD",
+   "group": "Australia",
+   "ticker": "AUDUSD=X",
+   "dec": 4,
+   "chg_type": "pct",
+   "level": 0.6519,
+   "prev": 0.6503,
+   "chg": 0.24,
+   "last_date": "2026-12-25",
+   "status": "live",
+   "history": [
+    [
+     "2026-10-02",
+     0.6929
+    ],
+    [
+     "2026-10-05",
+     0.6952
+    ],
+    [
+     "2026-10-06",
+     0.6967
+    ],
+    [
+     "2026-10-07",
+     0.6982
+    ],
+    [
+     "2026-10-08",
+     0.6964
+    ],
+    [
+     "2026-10-09",
+     0.6959
+    ],
+    [
+     "2026-10-12",
+     0.6985
+    ],
+    [
+     "2026-10-13",
+     0.6956
+    ],
+    [
+     "2026-10-14",
+     0.6985
+    ],
+    [
+     "2026-10-15",
+     0.6978
+    ],
+    [
+     "2026-10-16",
+     0.6919
+    ],
+    [
+     "2026-10-19",
+     0.6972
+    ],
+    [
+     "2026-10-20",
+     0.6983
+    ],
+    [
+     "2026-10-21",
+     0.7007
+    ],
+    [
+     "2026-10-22",
+     0.7029
+    ],
+    [
+     "2026-10-23",
+     0.702
+    ],
+    [
+     "2026-10-26",
+     0.703
+    ],
+    [
+     "2026-10-27",
+     0.7019
+    ],
+    [
+     "2026-10-28",
+     0.703
+    ],
+    [
+     "2026-10-29",
+     0.7058
+    ],
+    [
+     "2026-10-30",
+     0.7027
+    ],
+    [
+     "2026-11-02",
+     0.7029
+    ],
+    [
+     "2026-11-03",
+     0.7
+    ],
+    [
+     "2026-11-04",
+     0.6968
+    ],
+    [
+     "2026-11-05",
+     0.7004
+    ],
+    [
+     "2026-11-06",
+     0.6931
+    ],
+    [
+     "2026-11-09",
+     0.6869
+    ],
+    [
+     "2026-11-10",
+     0.6921
+    ],
+    [
+     "2026-11-11",
+     0.687
+    ],
+    [
+     "2026-11-12",
+     0.6843
+    ],
+    [
+     "2026-11-13",
+     0.6807
+    ],
+    [
+     "2026-11-16",
+     0.6779
+    ],
+    [
+     "2026-11-17",
+     0.6737
+    ],
+    [
+     "2026-11-18",
+     0.674
+    ],
+    [
+     "2026-11-19",
+     0.6713
+    ],
+    [
+     "2026-11-20",
+     0.6656
+    ],
+    [
+     "2026-11-23",
+     0.6641
+    ],
+    [
+     "2026-11-24",
+     0.663
+    ],
+    [
+     "2026-11-25",
+     0.6634
+    ],
+    [
+     "2026-11-26",
+     0.6628
+    ],
+    [
+     "2026-11-27",
+     0.6636
+    ],
+    [
+     "2026-11-30",
+     0.6648
+    ],
+    [
+     "2026-12-01",
+     0.6614
+    ],
+    [
+     "2026-12-02",
+     0.6623
+    ],
+    [
+     "2026-12-03",
+     0.6636
+    ],
+    [
+     "2026-12-04",
+     0.662
+    ],
+    [
+     "2026-12-05",
+     0.6586
+    ],
+    [
+     "2026-12-07",
+     0.6586
+    ],
+    [
+     "2026-12-08",
+     0.658
+    ],
+    [
+     "2026-12-09",
+     0.6577
+    ],
+    [
+     "2026-12-10",
+     0.6601
+    ],
+    [
+     "2026-12-11",
+     0.6493
+    ],
+    [
+     "2026-12-12",
+     0.6526
+    ],
+    [
+     "2026-12-13",
+     0.6526
+    ],
+    [
+     "2026-12-14",
+     0.6523
+    ],
+    [
+     "2026-12-15",
+     0.6454
+    ],
+    [
+     "2026-12-16",
+     0.643
+    ],
+    [
+     "2026-12-17",
+     0.6392
+    ],
+    [
+     "2026-12-18",
+     0.6446
+    ],
+    [
+     "2026-12-19",
+     0.6462
+    ],
+    [
+     "2026-12-20",
+     0.6454
+    ],
+    [
+     "2026-12-21",
+     0.6465
+    ],
+    [
+     "2026-12-22",
+     0.6494
+    ],
+    [
+     "2026-12-23",
+     0.6505
+    ],
+    [
+     "2026-12-24",
+     0.6503
+    ],
+    [
+     "2026-12-25",
+     0.6519
+    ]
+   ]
+  },
+  {
+   "key": "AU10Y",
+   "name": "Australian 10-year yield",
+   "group": "Australia",
+   "ticker": "CNBC AU10Y + RBA table F2",
+   "dec": 2,
+   "chg_type": "bp",
+   "level": 4.811,
+   "prev": 4.811,
+   "chg": 0.0,
+   "last_date": "2026-12-24",
+   "status": "close",
+   "history": [
+    [
+     "2026-09-29",
+     5.369
+    ],
+    [
+     "2026-09-30",
+     5.344
+    ],
+    [
+     "2026-10-01",
+     5.397
+    ],
+    [
+     "2026-10-02",
+     5.334
+    ],
+    [
+     "2026-10-06",
+     5.394
+    ],
+    [
+     "2026-10-07",
+     5.404
+    ],
+    [
+     "2026-10-08",
+     5.39
+    ],
+    [
+     "2026-10-09",
+     5.331
+    ],
+    [
+     "2026-10-12",
+     5.317
+    ],
+    [
+     "2026-10-13",
+     5.287
+    ],
+    [
+     "2026-10-14",
+     5.313
+    ],
+    [
+     "2026-10-15",
+     5.214
+    ],
+    [
+     "2026-10-16",
+     5.229
+    ],
+    [
+     "2026-10-19",
+     5.225
+    ],
+    [
+     "2026-10-20",
+     5.25
+    ],
+    [
+     "2026-10-21",
+     5.277
+    ],
+    [
+     "2026-10-22",
+     5.248
+    ],
+    [
+     "2026-10-23",
+     5.16
+    ],
+    [
+     "2026-10-26",
+     5.16
+    ],
+    [
+     "2026-10-27",
+     5.152
+    ],
+    [
+     "2026-10-28",
+     5.207
+    ],
+    [
+     "2026-10-29",
+     5.169
+    ],
+    [
+     "2026-10-30",
+     5.115
+    ],
+    [
+     "2026-11-02",
+     5.13
+    ],
+    [
+     "2026-11-03",
+     5.086
+    ],
+    [
+     "2026-11-04",
+     5.082
+    ],
+    [
+     "2026-11-05",
+     5.009
+    ],
+    [
+     "2026-11-06",
+     4.983
+    ],
+    [
+     "2026-11-09",
+     5.003
+    ],
+    [
+     "2026-11-10",
+     4.989
+    ],
+    [
+     "2026-11-11",
+     5.044
+    ],
+    [
+     "2026-11-12",
+     5.039
+    ],
+    [
+     "2026-11-13",
+     5.123
+    ],
+    [
+     "2026-11-16",
+     5.135
+    ],
+    [
+     "2026-11-17",
+     5.135
+    ],
+    [
+     "2026-11-18",
+     5.08
+    ],
+    [
+     "2026-11-19",
+     4.966
+    ],
+    [
+     "2026-11-20",
+     4.951
+    ],
+    [
+     "2026-11-23",
+     4.911
+    ],
+    [
+     "2026-11-24",
+     4.847
+    ],
+    [
+     "2026-11-25",
+     4.823
+    ],
+    [
+     "2026-11-26",
+     4.817
+    ],
+    [
+     "2026-11-27",
+     4.838
+    ],
+    [
+     "2026-11-30",
+     4.852
+    ],
+    [
+     "2026-12-01",
+     4.861
+    ],
+    [
+     "2026-12-02",
+     4.917
+    ],
+    [
+     "2026-12-03",
+     4.903
+    ],
+    [
+     "2026-12-04",
+     4.887
+    ],
+    [
+     "2026-12-05",
+     4.855
+    ],
+    [
+     "2026-12-07",
+     4.868
+    ],
+    [
+     "2026-12-08",
+     4.788
+    ],
+    [
+     "2026-12-09",
+     4.762
+    ],
+    [
+     "2026-12-10",
+     4.742
+    ],
+    [
+     "2026-12-11",
+     4.692
+    ],
+    [
+     "2026-12-12",
+     4.698
+    ],
+    [
+     "2026-12-14",
+     4.669
+    ],
+    [
+     "2026-12-15",
+     4.668
+    ],
+    [
+     "2026-12-16",
+     4.668
+    ],
+    [
+     "2026-12-17",
+     4.72
+    ],
+    [
+     "2026-12-18",
+     4.803
+    ],
+    [
+     "2026-12-19",
+     4.778
+    ],
+    [
+     "2026-12-20",
+     4.778
+    ],
+    [
+     "2026-12-21",
+     4.78
+    ],
+    [
+     "2026-12-22",
+     4.792
+    ],
+    [
+     "2026-12-23",
+     4.824
+    ],
+    [
+     "2026-12-24",
+     4.811
+    ]
+   ],
+   "unit": "%"
+  },
+  {
+   "key": "SPX",
+   "name": "S&P 500",
+   "group": "US",
+   "ticker": "^GSPC",
+   "dec": 2,
+   "chg_type": "pct",
+   "level": 7430.9302,
+   "prev": 7378.4399,
+   "chg": 0.71,
+   "last_date": "2026-12-24",
+   "status": "close",
+   "history": [
+    [
+     "2026-09-23",
+     7706.0298
+    ],
+    [
+     "2026-09-24",
+     7704.1299
+    ],
+    [
+     "2026-09-25",
+     7743.4102
+    ],
+    [
+     "2026-09-28",
+     7683.6899
+    ],
+    [
+     "2026-09-29",
+     7670.8398
+    ],
+    [
+     "2026-09-30",
+     7651.54
+    ],
+    [
+     "2026-10-01",
+     7666.4502
+    ],
+    [
+     "2026-10-02",
+     7722.7202
+    ],
+    [
+     "2026-10-05",
+     7773.9502
+    ],
+    [
+     "2026-10-06",
+     7818.9302
+    ],
+    [
+     "2026-10-07",
+     7801.77
+    ],
+    [
+     "2026-10-08",
+     7765.3599
+    ],
+    [
+     "2026-10-09",
+     7811.54
+    ],
+    [
+     "2026-10-12",
+     7807.2402
+    ],
+    [
+     "2026-10-13",
+     7805.4502
+    ],
+    [
+     "2026-10-14",
+     7718.9399
+    ],
+    [
+     "2026-10-15",
+     7744.0601
+    ],
+    [
+     "2026-10-16",
+     7659.4399
+    ],
+    [
+     "2026-10-19",
+     7690.73
+    ],
+    [
+     "2026-10-20",
+     7712.5698
+    ],
+    [
+     "2026-10-21",
+     7757.1699
+    ],
+    [
+     "2026-10-22",
+     7663.4302
+    ],
+    [
+     "2026-10-23",
+     7623.6802
+    ],
+    [
+     "2026-10-26",
+     7676.77
+    ],
+    [
+     "2026-10-27",
+     7722.6001
+    ],
+    [
+     "2026-10-28",
+     7743.98
+    ],
+    [
+     "2026-10-29",
+     7720.3901
+    ],
+    [
+     "2026-10-30",
+     7580.0698
+    ],
+    [
+     "2026-11-02",
+     7541.3999
+    ],
+    [
+     "2026-11-03",
+     7568.9199
+    ],
+    [
+     "2026-11-04",
+     7688.6201
+    ],
+    [
+     "2026-11-05",
+     7353.73
+    ],
+    [
+     "2026-11-06",
+     7376.8599
+    ],
+    [
+     "2026-11-09",
+     7549.9399
+    ],
+    [
+     "2026-11-10",
+     7520.9302
+    ],
+    [
+     "2026-11-11",
+     7619.3799
+    ],
+    [
+     "2026-11-12",
+     7592.3999
+    ],
+    [
+     "2026-11-13",
+     7561.6699
+    ],
+    [
+     "2026-11-16",
+     7416.5898
+    ],
+    [
+     "2026-11-17",
+     7340.5298
+    ],
+    [
+     "2026-11-18",
+     7323.6299
+    ],
+    [
+     "2026-11-19",
+     7175.8301
+    ],
+    [
+     "2026-11-20",
+     6910.3901
+    ],
+    [
+     "2026-11-23",
+     7237.1699
+    ],
+    [
+     "2026-11-24",
+     7201.0898
+    ],
+    [
+     "2026-11-25",
+     7182.7798
+    ],
+    [
+     "2026-11-27",
+     7297.4902
+    ],
+    [
+     "2026-11-30",
+     7344.73
+    ],
+    [
+     "2026-12-01",
+     7404.2002
+    ],
+    [
+     "2026-12-02",
+     7401.2598
+    ],
+    [
+     "2026-12-03",
+     7405.98
+    ],
+    [
+     "2026-12-04",
+     7297.0698
+    ],
+    [
+     "2026-12-07",
+     7222.54
+    ],
+    [
+     "2026-12-08",
+     7257.0801
+    ],
+    [
+     "2026-12-09",
+     7258.0698
+    ],
+    [
+     "2026-12-10",
+     7046.5698
+    ],
+    [
+     "2026-12-11",
+     7066.1699
+    ],
+    [
+     "2026-12-14",
+     6984.5801
+    ],
+    [
+     "2026-12-15",
+     6893.46
+    ],
+    [
+     "2026-12-16",
+     6974.0801
+    ],
+    [
+     "2026-12-17",
+     7196.6001
+    ],
+    [
+     "2026-12-18",
+     7301.3301
+    ],
+    [
+     "2026-12-21",
+     7349.1602
+    ],
+    [
+     "2026-12-22",
+     7318.0698
+    ],
+    [
+     "2026-12-23",
+     7378.4399
+    ],
+    [
+     "2026-12-24",
+     7430.9302
+    ]
+   ]
+  },
+  {
+   "key": "IXIC",
+   "name": "Nasdaq Composite",
+   "group": "US",
+   "ticker": "^IXIC",
+   "dec": 2,
+   "chg_type": "pct",
+   "level": 25187.1504,
+   "prev": 25028.9609,
+   "chg": 0.63,
+   "last_date": "2026-12-24",
+   "status": "close",
+   "history": [
+    [
+     "2026-09-23",
+     26936.0391
+    ],
+    [
+     "2026-09-24",
+     26939.3691
+    ],
+    [
+     "2026-09-25",
+     27068.7207
+    ],
+    [
+     "2026-09-28",
+     26820.3809
+    ],
+    [
+     "2026-09-29",
+     26797.5391
+    ],
+    [
+     "2026-09-30",
+     26861.0605
+    ],
+    [
+     "2026-10-01",
+     26871.5996
+    ],
+    [
+     "2026-10-02",
+     27190.8594
+    ],
+    [
+     "2026-10-05",
+     27477.3105
+    ],
+    [
+     "2026-10-06",
+     27599.7891
+    ],
+    [
+     "2026-10-07",
+     27538.6895
+    ],
+    [
+     "2026-10-08",
+     27193.3398
+    ],
+    [
+     "2026-10-09",
+     27366.1699
+    ],
+    [
+     "2026-10-12",
+     27245.9004
+    ],
+    [
+     "2026-10-13",
+     27204.3809
+    ],
+    [
+     "2026-10-14",
+     26692.8691
+    ],
+    [
+     "2026-10-15",
+     26713.0293
+    ],
+    [
+     "2026-10-16",
+     26140.0293
+    ],
+    [
+     "2026-10-19",
+     26430.8906
+    ],
+    [
+     "2026-10-20",
+     26424.8203
+    ],
+    [
+     "2026-10-21",
+     26702.8594
+    ],
+    [
+     "2026-10-22",
+     26008.8594
+    ],
+    [
+     "2026-10-23",
+     25955.3398
+    ],
+    [
+     "2026-10-26",
+     26169.3809
+    ],
+    [
+     "2026-10-27",
+     26477.8105
+    ],
+    [
+     "2026-10-28",
+     26549.8496
+    ],
+    [
+     "2026-10-29",
+     26184.7207
+    ],
+    [
+     "2026-10-30",
+     25437.0
+    ],
+    [
+     "2026-11-02",
+     25164.3105
+    ],
+    [
+     "2026-11-03",
+     25372.0098
+    ],
+    [
+     "2026-11-04",
+     25736.5098
+    ],
+    [
+     "2026-11-05",
+     24315.0
+    ],
+    [
+     "2026-11-06",
+     24579.4297
+    ],
+    [
+     "2026-11-09",
+     25253.1406
+    ],
+    [
+     "2026-11-10",
+     25065.8691
+    ],
+    [
+     "2026-11-11",
+     25466.1895
+    ],
+    [
+     "2026-11-12",
+     25366.0898
+    ],
+    [
+     "2026-11-13",
+     25136.2695
+    ],
+    [
+     "2026-11-16",
+     24509.7598
+    ],
+    [
+     "2026-11-17",
+     24328.3809
+    ],
+    [
+     "2026-11-18",
+     24429.8809
+    ],
+    [
+     "2026-11-19",
+     23879.1992
+    ],
+    [
+     "2026-11-20",
+     22617.7305
+    ],
+    [
+     "2026-11-23",
+     24089.5605
+    ],
+    [
+     "2026-11-24",
+     23733.5391
+    ],
+    [
+     "2026-11-25",
+     23585.8008
+    ],
+    [
+     "2026-11-27",
+     24129.5
+    ],
+    [
+     "2026-11-30",
+     24479.2109
+    ],
+    [
+     "2026-12-01",
+     24800.0508
+    ],
+    [
+     "2026-12-02",
+     24689.0098
+    ],
+    [
+     "2026-12-03",
+     24773.0195
+    ],
+    [
+     "2026-12-04",
+     24186.7793
+    ],
+    [
+     "2026-12-07",
+     23826.0391
+    ],
+    [
+     "2026-12-08",
+     24026.1094
+    ],
+    [
+     "2026-12-09",
+     24063.3809
+    ],
+    [
+     "2026-12-10",
+     23334.3398
+    ],
+    [
+     "2026-12-11",
+     23587.9609
+    ],
+    [
+     "2026-12-14",
+     23308.75
+    ],
+    [
+     "2026-12-15",
+     23106.4297
+    ],
+    [
+     "2026-12-16",
+     23448.5
+    ],
+    [
+     "2026-12-17",
+     24420.1797
+    ],
+    [
+     "2026-12-18",
+     24888.1797
+    ],
+    [
+     "2026-12-21",
+     25017.2793
+    ],
+    [
+     "2026-12-22",
+     24745.9805
+    ],
+    [
+     "2026-12-23",
+     25028.9609
+    ],
+    [
+     "2026-12-24",
+     25187.1504
+    ]
+   ]
+  },
+  {
+   "key": "US10Y",
+   "name": "US 10-year yield",
+   "group": "US",
+   "ticker": "^TNX",
+   "dec": 2,
+   "chg_type": "bp",
+   "level": 5.028,
+   "prev": 5.028,
+   "chg": 0.0,
+   "last_date": "2026-12-24",
+   "status": "close",
+   "history": [
+    [
+     "2026-09-23",
+     5.114
+    ],
+    [
+     "2026-09-24",
+     5.162
+    ],
+    [
+     "2026-09-25",
+     5.184
+    ],
+    [
+     "2026-09-28",
+     5.24
+    ],
+    [
+     "2026-09-29",
+     5.255
+    ],
+    [
+     "2026-09-30",
+     5.293
+    ],
+    [
+     "2026-10-01",
+     5.237
+    ],
+    [
+     "2026-10-02",
+     5.277
+    ],
+    [
+     "2026-10-05",
+     5.311
+    ],
+    [
+     "2026-10-06",
+     5.269
+    ],
+    [
+     "2026-10-07",
+     5.277
+    ],
+    [
+     "2026-10-08",
+     5.231
+    ],
+    [
+     "2026-10-09",
+     5.244
+    ],
+    [
+     "2026-10-12",
+     5.24
+    ],
+    [
+     "2026-10-13",
+     5.217
+    ],
+    [
+     "2026-10-14",
+     5.19
+    ],
+    [
+     "2026-10-15",
+     5.089
+    ],
+    [
+     "2026-10-16",
+     5.098
+    ],
+    [
+     "2026-10-19",
+     5.136
+    ],
+    [
+     "2026-10-20",
+     5.117
+    ],
+    [
+     "2026-10-21",
+     5.146
+    ],
+    [
+     "2026-10-22",
+     4.953
+    ],
+    [
+     "2026-10-23",
+     4.988
+    ],
+    [
+     "2026-10-26",
+     4.986
+    ],
+    [
+     "2026-10-27",
+     4.993
+    ],
+    [
+     "2026-10-28",
+     5.045
+    ],
+    [
+     "2026-10-29",
+     4.989
+    ],
+    [
+     "2026-10-30",
+     4.929
+    ],
+    [
+     "2026-11-02",
+     4.894
+    ],
+    [
+     "2026-11-03",
+     4.952
+    ],
+    [
+     "2026-11-04",
+     4.894
+    ],
+    [
+     "2026-11-05",
+     4.837
+    ],
+    [
+     "2026-11-06",
+     4.859
+    ],
+    [
+     "2026-11-09",
+     4.864
+    ],
+    [
+     "2026-11-10",
+     4.983
+    ],
+    [
+     "2026-11-11",
+     4.998
+    ],
+    [
+     "2026-11-12",
+     5.103
+    ],
+    [
+     "2026-11-13",
+     5.154
+    ],
+    [
+     "2026-11-16",
+     5.121
+    ],
+    [
+     "2026-11-17",
+     5.103
+    ],
+    [
+     "2026-11-18",
+     5.066
+    ],
+    [
+     "2026-11-19",
+     5.052
+    ],
+    [
+     "2026-11-20",
+     4.912
+    ],
+    [
+     "2026-11-23",
+     4.918
+    ],
+    [
+     "2026-11-24",
+     4.904
+    ],
+    [
+     "2026-11-25",
+     4.848
+    ],
+    [
+     "2026-11-27",
+     4.936
+    ],
+    [
+     "2026-11-30",
+     4.923
+    ],
+    [
+     "2026-12-01",
+     5.054
+    ],
+    [
+     "2026-12-02",
+     5.076
+    ],
+    [
+     "2026-12-03",
+     5.076
+    ],
+    [
+     "2026-12-04",
+     5.022
+    ],
+    [
+     "2026-12-07",
+     5.004
+    ],
+    [
+     "2026-12-08",
+     5.004
+    ],
+    [
+     "2026-12-09",
+     4.937
+    ],
+    [
+     "2026-12-10",
+     4.929
+    ],
+    [
+     "2026-12-11",
+     4.883
+    ],
+    [
+     "2026-12-14",
+     4.859
+    ],
+    [
+     "2026-12-15",
+     4.839
+    ],
+    [
+     "2026-12-16",
+     4.895
+    ],
+    [
+     "2026-12-17",
+     4.971
+    ],
+    [
+     "2026-12-18",
+     4.979
+    ],
+    [
+     "2026-12-21",
+     5.01
+    ],
+    [
+     "2026-12-22",
+     5.011
+    ],
+    [
+     "2026-12-23",
+     5.028
+    ],
+    [
+     "2026-12-24",
+     5.028
+    ]
+   ],
+   "unit": "%"
+  },
+  {
+   "key": "DXY",
+   "name": "US dollar index",
+   "group": "US",
+   "ticker": "DX-Y.NYB",
+   "dec": 2,
+   "chg_type": "pct",
+   "level": 106.064,
+   "prev": 106.37,
+   "chg": -0.29,
+   "last_date": "2026-12-24",
+   "status": "live",
+   "history": [
+    [
+     "2026-09-29",
+     101.37
+    ],
+    [
+     "2026-09-30",
+     101.45
+    ],
+    [
+     "2026-10-01",
+     102.1
+    ],
+    [
+     "2026-10-02",
+     101.93
+    ],
+    [
+     "2026-10-05",
+     102.17
+    ],
+    [
+     "2026-10-06",
+     101.83
+    ],
+    [
+     "2026-10-07",
+     102.24
+    ],
+    [
+     "2026-10-08",
+     102.14
+    ],
+    [
+     "2026-10-09",
+     102.21
+    ],
+    [
+     "2026-10-12",
+     102.58
+    ],
+    [
+     "2026-10-13",
+     102.18
+    ],
+    [
+     "2026-10-14",
+     102.55
+    ],
+    [
+     "2026-10-15",
+     102.0
+    ],
+    [
+     "2026-10-16",
+     101.84
+    ],
+    [
+     "2026-10-19",
+     101.98
+    ],
+    [
+     "2026-10-20",
+     101.73
+    ],
+    [
+     "2026-10-21",
+     101.78
+    ],
+    [
+     "2026-10-22",
+     101.61
+    ],
+    [
+     "2026-10-23",
+     101.81
+    ],
+    [
+     "2026-10-26",
+     101.96
+    ],
+    [
+     "2026-10-27",
+     102.32
+    ],
+    [
+     "2026-10-28",
+     102.19
+    ],
+    [
+     "2026-10-29",
+     102.04
+    ],
+    [
+     "2026-10-30",
+     101.88
+    ],
+    [
+     "2026-11-02",
+     101.75
+    ],
+    [
+     "2026-11-03",
+     101.87
+    ],
+    [
+     "2026-11-04",
+     101.51
+    ],
+    [
+     "2026-11-05",
+     101.55
+    ],
+    [
+     "2026-11-06",
+     102.3
+    ],
+    [
+     "2026-11-09",
+     101.65
+    ],
+    [
+     "2026-11-10",
+     102.23
+    ],
+    [
+     "2026-11-11",
+     102.91
+    ],
+    [
+     "2026-11-12",
+     103.17
+    ],
+    [
+     "2026-11-13",
+     103.41
+    ],
+    [
+     "2026-11-16",
+     103.55
+    ],
+    [
+     "2026-11-17",
+     103.49
+    ],
+    [
+     "2026-11-18",
+     103.86
+    ],
+    [
+     "2026-11-19",
+     103.9
+    ],
+    [
+     "2026-11-20",
+     103.81
+    ],
+    [
+     "2026-11-23",
+     104.32
+    ],
+    [
+     "2026-11-24",
+     103.81
+    ],
+    [
+     "2026-11-25",
+     103.67
+    ],
+    [
+     "2026-11-27",
+     104.01
+    ],
+    [
+     "2026-11-29",
+     104.106
+    ],
+    [
+     "2026-11-30",
+     104.39
+    ],
+    [
+     "2026-12-01",
+     104.72
+    ],
+    [
+     "2026-12-02",
+     104.84
+    ],
+    [
+     "2026-12-03",
+     105.04
+    ],
+    [
+     "2026-12-04",
+     104.9
+    ],
+    [
+     "2026-12-06",
+     105.036
+    ],
+    [
+     "2026-12-07",
+     104.64
+    ],
+    [
+     "2026-12-08",
+     104.74
+    ],
+    [
+     "2026-12-09",
+     104.65
+    ],
+    [
+     "2026-12-10",
+     105.67
+    ],
+    [
+     "2026-12-11",
+     105.51
+    ],
+    [
+     "2026-12-13",
+     105.488
+    ],
+    [
+     "2026-12-14",
+     105.92
+    ],
+    [
+     "2026-12-15",
+     105.72
+    ],
+    [
+     "2026-12-16",
+     106.62
+    ],
+    [
+     "2026-12-17",
+     106.05
+    ],
+    [
+     "2026-12-18",
+     106.29
+    ],
+    [
+     "2026-12-20",
+     106.354
+    ],
+    [
+     "2026-12-21",
+     106.16
+    ],
+    [
+     "2026-12-22",
+     106.11
+    ],
+    [
+     "2026-12-23",
+     106.37
+    ],
+    [
+     "2026-12-24",
+     106.064
+    ]
+   ]
+  },
+  {
+   "key": "VIX",
+   "name": "VIX",
+   "group": "US",
+   "ticker": "^VIX",
+   "dec": 2,
+   "chg_type": "pct",
+   "level": 14.82,
+   "prev": 15.68,
+   "chg": -5.48,
+   "last_date": "2026-12-24",
+   "status": "close",
+   "history": [
+    [
+     "2026-09-24",
+     15.67
+    ],
+    [
+     "2026-09-25",
+     14.87
+    ],
+    [
+     "2026-09-28",
+     16.07
+    ],
+    [
+     "2026-09-29",
+     16.04
+    ],
+    [
+     "2026-09-30",
+     16.34
+    ],
+    [
+     "2026-10-01",
+     16.39
+    ],
+    [
+     "2026-10-02",
+     15.31
+    ],
+    [
+     "2026-10-05",
+     15.52
+    ],
+    [
+     "2026-10-06",
+     15.01
+    ],
+    [
+     "2026-10-07",
+     15.08
+    ],
+    [
+     "2026-10-08",
+     15.41
+    ],
+    [
+     "2026-10-09",
+     14.84
+    ],
+    [
+     "2026-10-12",
+     15.21
+    ],
+    [
+     "2026-10-13",
+     15.27
+    ],
+    [
+     "2026-10-14",
+     16.87
+    ],
+    [
+     "2026-10-15",
+     16.46
+    ],
+    [
+     "2026-10-16",
+     19.99
+    ],
+    [
+     "2026-10-19",
+     18.44
+    ],
+    [
+     "2026-10-20",
+     17.31
+    ],
+    [
+     "2026-10-21",
+     16.68
+    ],
+    [
+     "2026-10-22",
+     19.03
+    ],
+    [
+     "2026-10-23",
+     19.45
+    ],
+    [
+     "2026-10-26",
+     18.39
+    ],
+    [
+     "2026-10-27",
+     17.52
+    ],
+    [
+     "2026-10-28",
+     16.91
+    ],
+    [
+     "2026-10-29",
+     17.2
+    ],
+    [
+     "2026-10-30",
+     19.42
+    ],
+    [
+     "2026-11-02",
+     21.15
+    ],
+    [
+     "2026-11-03",
+     20.83
+    ],
+    [
+     "2026-11-04",
+     16.61
+    ],
+    [
+     "2026-11-05",
+     28.18
+    ],
+    [
+     "2026-11-06",
+     25.64
+    ],
+    [
+     "2026-11-09",
+     19.92
+    ],
+    [
+     "2026-11-10",
+     19.46
+    ],
+    [
+     "2026-11-11",
+     17.49
+    ],
+    [
+     "2026-11-12",
+     18.7
+    ],
+    [
+     "2026-11-13",
+     19.3
+    ],
+    [
+     "2026-11-16",
+     22.91
+    ],
+    [
+     "2026-11-17",
+     25.46
+    ],
+    [
+     "2026-11-18",
+     24.56
+    ],
+    [
+     "2026-11-19",
+     28.44
+    ],
+    [
+     "2026-11-20",
+     35.89
+    ],
+    [
+     "2026-11-23",
+     26.62
+    ],
+    [
+     "2026-11-24",
+     26.36
+    ],
+    [
+     "2026-11-25",
+     28.29
+    ],
+    [
+     "2026-11-26",
+     26.8
+    ],
+    [
+     "2026-11-27",
+     23.81
+    ],
+    [
+     "2026-11-30",
+     21.96
+    ],
+    [
+     "2026-12-01",
+     19.26
+    ],
+    [
+     "2026-12-02",
+     18.38
+    ],
+    [
+     "2026-12-03",
+     18.46
+    ],
+    [
+     "2026-12-04",
+     21.67
+    ],
+    [
+     "2026-12-07",
+     23.26
+    ],
+    [
+     "2026-12-08",
+     21.83
+    ],
+    [
+     "2026-12-09",
+     20.73
+    ],
+    [
+     "2026-12-10",
+     26.23
+    ],
+    [
+     "2026-12-11",
+     23.25
+    ],
+    [
+     "2026-12-14",
+     24.61
+    ],
+    [
+     "2026-12-15",
+     25.4
+    ],
+    [
+     "2026-12-16",
+     23.77
+    ],
+    [
+     "2026-12-17",
+     20.38
+    ],
+    [
+     "2026-12-18",
+     17.39
+    ],
+    [
+     "2026-12-21",
+     17.0
+    ],
+    [
+     "2026-12-22",
+     17.35
+    ],
+    [
+     "2026-12-23",
+     15.68
+    ],
+    [
+     "2026-12-24",
+     14.82
+    ]
+   ]
+  },
+  {
+   "key": "N225",
+   "name": "Nikkei 225",
+   "group": "Asia",
+   "ticker": "^N225",
+   "dec": 0,
+   "chg_type": "pct",
+   "level": 60444.7695,
+   "prev": 60722.1094,
+   "chg": -0.46,
+   "last_date": "2026-12-25",
+   "status": "intraday",
+   "history": [
+    [
+     "2026-09-17",
+     64136.25
+    ],
+    [
+     "2026-09-18",
+     65018.9492
+    ],
+    [
+     "2026-09-24",
+     65513.9883
+    ],
+    [
+     "2026-09-25",
+     66364.2031
+    ],
+    [
+     "2026-09-28",
+     65877.6172
+    ],
+    [
+     "2026-09-29",
+     65481.2695
+    ],
+    [
+     "2026-09-30",
+     66753.7188
+    ],
+    [
+     "2026-10-01",
+     68956.7188
+    ],
+    [
+     "2026-10-02",
+     68309.4609
+    ],
+    [
+     "2026-10-05",
+     69946.8594
+    ],
+    [
+     "2026-10-06",
+     70683.9766
+    ],
+    [
+     "2026-10-07",
+     70035.7109
+    ],
+    [
+     "2026-10-08",
+     69042.1094
+    ],
+    [
+     "2026-10-09",
+     69030.9219
+    ],
+    [
+     "2026-10-13",
+     67777.5234
+    ],
+    [
+     "2026-10-14",
+     67744.2891
+    ],
+    [
+     "2026-10-15",
+     64425.9492
+    ],
+    [
+     "2026-10-16",
+     65324.2891
+    ],
+    [
+     "2026-10-19",
+     64916.6992
+    ],
+    [
+     "2026-10-20",
+     64075.4219
+    ],
+    [
+     "2026-10-21",
+     64621.2383
+    ],
+    [
+     "2026-10-22",
+     62907.8398
+    ],
+    [
+     "2026-10-23",
+     62693.1602
+    ],
+    [
+     "2026-10-26",
+     62189.6484
+    ],
+    [
+     "2026-10-27",
+     63268.3711
+    ],
+    [
+     "2026-10-28",
+     63954.1914
+    ],
+    [
+     "2026-10-29",
+     64659.4688
+    ],
+    [
+     "2026-10-30",
+     63290.1094
+    ],
+    [
+     "2026-11-02",
+     63081.8594
+    ],
+    [
+     "2026-11-04",
+     62188.6289
+    ],
+    [
+     "2026-11-05",
+     61077.8984
+    ],
+    [
+     "2026-11-06",
+     57434.7695
+    ],
+    [
+     "2026-11-09",
+     58775.5
+    ],
+    [
+     "2026-11-10",
+     60459.5781
+    ],
+    [
+     "2026-11-11",
+     61248.5898
+    ],
+    [
+     "2026-11-12",
+     60819.3594
+    ],
+    [
+     "2026-11-13",
+     61142.3516
+    ],
+    [
+     "2026-11-16",
+     59662.0195
+    ],
+    [
+     "2026-11-17",
+     58860.4297
+    ],
+    [
+     "2026-11-18",
+     59024.2812
+    ],
+    [
+     "2026-11-19",
+     59444.2109
+    ],
+    [
+     "2026-11-20",
+     56436.6484
+    ],
+    [
+     "2026-11-24",
+     58644.6289
+    ],
+    [
+     "2026-11-25",
+     57011.6211
+    ],
+    [
+     "2026-11-26",
+     57499.1602
+    ],
+    [
+     "2026-11-27",
+     58711.1094
+    ],
+    [
+     "2026-11-30",
+     60070.75
+    ],
+    [
+     "2026-12-01",
+     60355.8516
+    ],
+    [
+     "2026-12-02",
+     60632.7305
+    ],
+    [
+     "2026-12-03",
+     61609.8984
+    ],
+    [
+     "2026-12-04",
+     59944.7305
+    ],
+    [
+     "2026-12-07",
+     59623.3594
+    ],
+    [
+     "2026-12-08",
+     60012.3281
+    ],
+    [
+     "2026-12-09",
+     59354.9883
+    ],
+    [
+     "2026-12-10",
+     59814.0391
+    ],
+    [
+     "2026-12-11",
+     57564.6094
+    ],
+    [
+     "2026-12-14",
+     58683.5586
+    ],
+    [
+     "2026-12-15",
+     58198.2109
+    ],
+    [
+     "2026-12-16",
+     58033.1094
+    ],
+    [
+     "2026-12-17",
+     59765.9609
+    ],
+    [
+     "2026-12-18",
+     60482.3516
+    ],
+    [
+     "2026-12-21",
+     61438.7617
+    ],
+    [
+     "2026-12-22",
+     61013.6016
+    ],
+    [
+     "2026-12-23",
+     60196.6289
+    ],
+    [
+     "2026-12-24",
+     60722.1094
+    ],
+    [
+     "2026-12-25",
+     60444.7695
+    ]
+   ]
+  },
+  {
+   "key": "HSI",
+   "name": "Hang Seng",
+   "group": "Asia",
+   "ticker": "^HSI",
+   "dec": 0,
+   "chg_type": "pct",
+   "level": 22618.5293,
+   "prev": 22593.4902,
+   "chg": 0.11,
+   "last_date": "2026-12-24",
+   "status": "close",
+   "history": [
+    [
+     "2026-09-22",
+     25087.75
+    ],
+    [
+     "2026-09-23",
+     24834.1191
+    ],
+    [
+     "2026-09-24",
+     24761.1309
+    ],
+    [
+     "2026-09-25",
+     24510.0898
+    ],
+    [
+     "2026-09-28",
+     24642.5098
+    ],
+    [
+     "2026-09-29",
+     24523.5703
+    ],
+    [
+     "2026-09-30",
+     24613.2695
+    ],
+    [
+     "2026-10-02",
+     23972.2891
+    ],
+    [
+     "2026-10-05",
+     24040.3398
+    ],
+    [
+     "2026-10-06",
+     24280.5605
+    ],
+    [
+     "2026-10-07",
+     24130.5
+    ],
+    [
+     "2026-10-08",
+     23785.7891
+    ],
+    [
+     "2026-10-09",
+     24211.3496
+    ],
+    [
+     "2026-10-12",
+     24271.1992
+    ],
+    [
+     "2026-10-13",
+     24345.2207
+    ],
+    [
+     "2026-10-14",
+     24314.1699
+    ],
+    [
+     "2026-10-15",
+     24062.7207
+    ],
+    [
+     "2026-10-16",
+     24186.8301
+    ],
+    [
+     "2026-10-20",
+     23867.7402
+    ],
+    [
+     "2026-10-21",
+     23651.8691
+    ],
+    [
+     "2026-10-22",
+     22934.6797
+    ],
+    [
+     "2026-10-23",
+     23093.3691
+    ],
+    [
+     "2026-10-26",
+     23211.8105
+    ],
+    [
+     "2026-10-27",
+     23041.3203
+    ],
+    [
+     "2026-10-28",
+     23094.8301
+    ],
+    [
+     "2026-10-29",
+     22958.6504
+    ],
+    [
+     "2026-10-30",
+     23294.4199
+    ],
+    [
+     "2026-11-02",
+     23393.3203
+    ],
+    [
+     "2026-11-03",
+     23525.9707
+    ],
+    [
+     "2026-11-04",
+     23919.5
+    ],
+    [
+     "2026-11-05",
+     24796.9805
+    ],
+    [
+     "2026-11-06",
+     24481.8594
+    ],
+    [
+     "2026-11-09",
+     24448.9492
+    ],
+    [
+     "2026-11-10",
+     24557.0391
+    ],
+    [
+     "2026-11-11",
+     24315.9199
+    ],
+    [
+     "2026-11-12",
+     24008.5508
+    ],
+    [
+     "2026-11-13",
+     23637.5996
+    ],
+    [
+     "2026-11-16",
+     23753.8398
+    ],
+    [
+     "2026-11-17",
+     23508.1699
+    ],
+    [
+     "2026-11-18",
+     23294.75
+    ],
+    [
+     "2026-11-19",
+     22841.6191
+    ],
+    [
+     "2026-11-20",
+     22410.8008
+    ],
+    [
+     "2026-11-23",
+     22383.7402
+    ],
+    [
+     "2026-11-24",
+     22219.6504
+    ],
+    [
+     "2026-11-25",
+     21966.0098
+    ],
+    [
+     "2026-11-26",
+     22226.8809
+    ],
+    [
+     "2026-11-27",
+     22694.7695
+    ],
+    [
+     "2026-11-30",
+     22902.4297
+    ],
+    [
+     "2026-12-01",
+     22800.8906
+    ],
+    [
+     "2026-12-02",
+     22663.3496
+    ],
+    [
+     "2026-12-03",
+     22536.6191
+    ],
+    [
+     "2026-12-04",
+     22272.5195
+    ],
+    [
+     "2026-12-07",
+     22351.8594
+    ],
+    [
+     "2026-12-08",
+     22552.7793
+    ],
+    [
+     "2026-12-09",
+     22443.2891
+    ],
+    [
+     "2026-12-10",
+     22424.4297
+    ],
+    [
+     "2026-12-11",
+     22227.4102
+    ],
+    [
+     "2026-12-14",
+     22332.3691
+    ],
+    [
+     "2026-12-15",
+     22126.3594
+    ],
+    [
+     "2026-12-16",
+     21956.8105
+    ],
+    [
+     "2026-12-17",
+     21872.6699
+    ],
+    [
+     "2026-12-18",
+     22006.6406
+    ],
+    [
+     "2026-12-21",
+     22214.8008
+    ],
+    [
+     "2026-12-22",
+     22230.6797
+    ],
+    [
+     "2026-12-23",
+     22593.4902
+    ],
+    [
+     "2026-12-24",
+     22618.5293
+    ]
+   ]
+  },
+  {
+   "key": "CSI300",
+   "name": "CSI 300",
+   "group": "Asia",
+   "ticker": "000300.SS",
+   "dec": 2,
+   "chg_type": "pct",
+   "level": 3929.4973,
+   "prev": 3927.7952,
+   "chg": 0.04,
+   "last_date": "2026-12-24",
+   "status": "close",
+   "history": [
+    [
+     "2026-11-26",
+     3890.3296
+    ],
+    [
+     "2026-11-27",
+     4064.7366
+    ],
+    [
+     "2026-11-30",
+     4112.2695
+    ],
+    [
+     "2026-12-01",
+     4083.1213
+    ],
+    [
+     "2026-12-02",
+     4078.8445
+    ],
+    [
+     "2026-12-03",
+     4054.4016
+    ],
+    [
+     "2026-12-04",
+     4008.9839
+    ],
+    [
+     "2026-12-07",
+     3989.2034
+    ],
+    [
+     "2026-12-08",
+     4016.6272
+    ],
+    [
+     "2026-12-09",
+     3994.4932
+    ],
+    [
+     "2026-12-10",
+     4018.9338
+    ],
+    [
+     "2026-12-11",
+     3988.9646
+    ],
+    [
+     "2026-12-14",
+     3996.9592
+    ],
+    [
+     "2026-12-15",
+     3992.615
+    ],
+    [
+     "2026-12-16",
+     3993.9685
+    ],
+    [
+     "2026-12-17",
+     3992.1833
+    ],
+    [
+     "2026-12-18",
+     3988.7419
+    ],
+    [
+     "2026-12-21",
+     3990.5964
+    ],
+    [
+     "2026-12-22",
+     3955.7268
+    ],
+    [
+     "2026-12-23",
+     3927.7952
+    ],
+    [
+     "2026-12-24",
+     3929.4973
+    ]
+   ]
+  },
+  {
+   "key": "USDCNY",
+   "name": "USD/CNY",
+   "group": "Asia",
+   "ticker": "CNY=X",
+   "dec": 4,
+   "chg_type": "pct",
+   "level": 6.6693,
+   "prev": 6.7052,
+   "chg": -0.54,
+   "last_date": "2026-12-25",
+   "status": "live",
+   "history": [
+    [
+     "2026-10-05",
+     6.7045
+    ],
+    [
+     "2026-10-06",
+     6.7045
+    ],
+    [
+     "2026-10-07",
+     6.7045
+    ],
+    [
+     "2026-10-08",
+     6.7045
+    ],
+    [
+     "2026-10-09",
+     6.7021
+    ],
+    [
+     "2026-10-12",
+     6.692
+    ],
+    [
+     "2026-10-13",
+     6.692
+    ],
+    [
+     "2026-10-14",
+     6.692
+    ],
+    [
+     "2026-10-15",
+     6.6926
+    ],
+    [
+     "2026-10-16",
+     6.6909
+    ],
+    [
+     "2026-10-19",
+     6.6909
+    ],
+    [
+     "2026-10-20",
+     6.6909
+    ],
+    [
+     "2026-10-21",
+     6.6779
+    ],
+    [
+     "2026-10-22",
+     6.6779
+    ],
+    [
+     "2026-10-23",
+     6.6779
+    ],
+    [
+     "2026-10-26",
+     6.6779
+    ],
+    [
+     "2026-10-27",
+     6.67
+    ],
+    [
+     "2026-10-28",
+     6.668
+    ],
+    [
+     "2026-10-29",
+     6.666
+    ],
+    [
+     "2026-10-30",
+     6.661
+    ],
+    [
+     "2026-11-02",
+     6.661
+    ],
+    [
+     "2026-11-03",
+     6.648
+    ],
+    [
+     "2026-11-04",
+     6.6701
+    ],
+    [
+     "2026-11-05",
+     6.6731
+    ],
+    [
+     "2026-11-06",
+     6.688
+    ],
+    [
+     "2026-11-09",
+     6.676
+    ],
+    [
+     "2026-11-10",
+     6.6727
+    ],
+    [
+     "2026-11-11",
+     6.6703
+    ],
+    [
+     "2026-11-12",
+     6.6703
+    ],
+    [
+     "2026-11-13",
+     6.6704
+    ],
+    [
+     "2026-11-16",
+     6.671
+    ],
+    [
+     "2026-11-17",
+     6.6642
+    ],
+    [
+     "2026-11-18",
+     6.6659
+    ],
+    [
+     "2026-11-19",
+     6.6676
+    ],
+    [
+     "2026-11-20",
+     6.6665
+    ],
+    [
+     "2026-11-23",
+     6.677
+    ],
+    [
+     "2026-11-24",
+     6.6643
+    ],
+    [
+     "2026-11-25",
+     6.664
+    ],
+    [
+     "2026-11-26",
+     6.664
+    ],
+    [
+     "2026-11-27",
+     6.664
+    ],
+    [
+     "2026-11-30",
+     6.664
+    ],
+    [
+     "2026-12-01",
+     6.664
+    ],
+    [
+     "2026-12-02",
+     6.6633
+    ],
+    [
+     "2026-12-03",
+     6.6606
+    ],
+    [
+     "2026-12-04",
+     6.66
+    ],
+    [
+     "2026-12-05",
+     6.6548
+    ],
+    [
+     "2026-12-06",
+     6.6548
+    ],
+    [
+     "2026-12-07",
+     6.6701
+    ],
+    [
+     "2026-12-08",
+     6.6661
+    ],
+    [
+     "2026-12-09",
+     6.6743
+    ],
+    [
+     "2026-12-10",
+     6.6739
+    ],
+    [
+     "2026-12-11",
+     6.6781
+    ],
+    [
+     "2026-12-12",
+     6.6762
+    ],
+    [
+     "2026-12-13",
+     6.6762
+    ],
+    [
+     "2026-12-14",
+     6.6781
+    ],
+    [
+     "2026-12-15",
+     6.6781
+    ],
+    [
+     "2026-12-16",
+     6.7004
+    ],
+    [
+     "2026-12-17",
+     6.711
+    ],
+    [
+     "2026-12-18",
+     6.7052
+    ],
+    [
+     "2026-12-19",
+     6.695
+    ],
+    [
+     "2026-12-20",
+     6.695
+    ],
+    [
+     "2026-12-21",
+     6.7052
+    ],
+    [
+     "2026-12-22",
+     6.7052
+    ],
+    [
+     "2026-12-23",
+     6.7052
+    ],
+    [
+     "2026-12-24",
+     6.7052
+    ],
+    [
+     "2026-12-25",
+     6.6693
+    ]
+   ]
+  },
+  {
+   "key": "STOXX600",
+   "name": "Stoxx 600",
+   "group": "Europe",
+   "ticker": "^STOXX",
+   "dec": 2,
+   "chg_type": "pct",
+   "level": 658.61,
+   "prev": 657.07,
+   "chg": 0.23,
+   "last_date": "2026-12-24",
+   "status": "close",
+   "history": [
+    [
+     "2026-09-24",
+     636.43
+    ],
+    [
+     "2026-09-25",
+     638.65
+    ],
+    [
+     "2026-09-28",
+     638.68
+    ],
+    [
+     "2026-09-29",
+     638.08
+    ],
+    [
+     "2026-09-30",
+     634.89
+    ],
+    [
+     "2026-10-01",
+     626.65
+    ],
+    [
+     "2026-10-02",
+     631.35
+    ],
+    [
+     "2026-10-05",
+     633.62
+    ],
+    [
+     "2026-10-06",
+     636.63
+    ],
+    [
+     "2026-10-07",
+     630.25
+    ],
+    [
+     "2026-10-08",
+     625.51
+    ],
+    [
+     "2026-10-09",
+     631.55
+    ],
+    [
+     "2026-10-12",
+     635.65
+    ],
+    [
+     "2026-10-13",
+     635.01
+    ],
+    [
+     "2026-10-14",
+     637.75
+    ],
+    [
+     "2026-10-15",
+     640.16
+    ],
+    [
+     "2026-10-16",
+     644.74
+    ],
+    [
+     "2026-10-19",
+     639.56
+    ],
+    [
+     "2026-10-20",
+     638.64
+    ],
+    [
+     "2026-10-21",
+     644.49
+    ],
+    [
+     "2026-10-22",
+     637.74
+    ],
+    [
+     "2026-10-23",
+     635.77
+    ],
+    [
+     "2026-10-26",
+     640.66
+    ],
+    [
+     "2026-10-27",
+     643.68
+    ],
+    [
+     "2026-10-28",
+     644.14
+    ],
+    [
+     "2026-10-29",
+     649.11
+    ],
+    [
+     "2026-10-30",
+     646.75
+    ],
+    [
+     "2026-11-02",
+     649.44
+    ],
+    [
+     "2026-11-03",
+     645.66
+    ],
+    [
+     "2026-11-04",
+     657.4
+    ],
+    [
+     "2026-11-05",
+     654.87
+    ],
+    [
+     "2026-11-06",
+     648.33
+    ],
+    [
+     "2026-11-09",
+     656.52
+    ],
+    [
+     "2026-11-10",
+     658.32
+    ],
+    [
+     "2026-11-11",
+     663.05
+    ],
+    [
+     "2026-11-12",
+     664.01
+    ],
+    [
+     "2026-11-13",
+     664.14
+    ],
+    [
+     "2026-11-16",
+     662.31
+    ],
+    [
+     "2026-11-17",
+     650.72
+    ],
+    [
+     "2026-11-18",
+     644.05
+    ],
+    [
+     "2026-11-19",
+     638.41
+    ],
+    [
+     "2026-11-20",
+     625.65
+    ],
+    [
+     "2026-11-23",
+     636.97
+    ],
+    [
+     "2026-11-24",
+     632.74
+    ],
+    [
+     "2026-11-25",
+     626.03
+    ],
+    [
+     "2026-11-26",
+     636.98
+    ],
+    [
+     "2026-11-27",
+     643.85
+    ],
+    [
+     "2026-11-30",
+     643.92
+    ],
+    [
+     "2026-12-01",
+     648.76
+    ],
+    [
+     "2026-12-02",
+     656.02
+    ],
+    [
+     "2026-12-03",
+     656.67
+    ],
+    [
+     "2026-12-04",
+     656.6
+    ],
+    [
+     "2026-12-07",
+     654.99
+    ],
+    [
+     "2026-12-08",
+     653.23
+    ],
+    [
+     "2026-12-09",
+     656.02
+    ],
+    [
+     "2026-12-10",
+     647.81
+    ],
+    [
+     "2026-12-11",
+     643.67
+    ],
+    [
+     "2026-12-14",
+     642.16
+    ],
+    [
+     "2026-12-15",
+     634.71
+    ],
+    [
+     "2026-12-16",
+     629.03
+    ],
+    [
+     "2026-12-17",
+     636.55
+    ],
+    [
+     "2026-12-18",
+     643.73
+    ],
+    [
+     "2026-12-21",
+     647.1
+    ],
+    [
+     "2026-12-22",
+     650.54
+    ],
+    [
+     "2026-12-23",
+     657.07
+    ],
+    [
+     "2026-12-24",
+     658.61
+    ]
+   ]
+  },
+  {
+   "key": "FTSE",
+   "name": "FTSE 100",
+   "group": "Europe",
+   "ticker": "^FTSE",
+   "dec": 1,
+   "chg_type": "pct",
+   "level": 10946.3203,
+   "prev": 10907.4004,
+   "chg": 0.36,
+   "last_date": "2026-12-24",
+   "status": "close",
+   "history": [
+    [
+     "2026-09-24",
+     10680.0
+    ],
+    [
+     "2026-09-25",
+     10695.2998
+    ],
+    [
+     "2026-09-28",
+     10684.9004
+    ],
+    [
+     "2026-09-29",
+     10636.7002
+    ],
+    [
+     "2026-09-30",
+     10606.0
+    ],
+    [
+     "2026-10-01",
+     10428.2998
+    ],
+    [
+     "2026-10-02",
+     10462.0
+    ],
+    [
+     "2026-10-05",
+     10497.9004
+    ],
+    [
+     "2026-10-06",
+     10541.7002
+    ],
+    [
+     "2026-10-07",
+     10458.5
+    ],
+    [
+     "2026-10-08",
+     10441.5996
+    ],
+    [
+     "2026-10-09",
+     10552.0996
+    ],
+    [
+     "2026-10-12",
+     10656.2998
+    ],
+    [
+     "2026-10-13",
+     10650.2998
+    ],
+    [
+     "2026-10-14",
+     10724.9004
+    ],
+    [
+     "2026-10-15",
+     10840.4004
+    ],
+    [
+     "2026-10-16",
+     10881.9004
+    ],
+    [
+     "2026-10-19",
+     10764.7002
+    ],
+    [
+     "2026-10-20",
+     10733.0
+    ],
+    [
+     "2026-10-21",
+     10752.9004
+    ],
+    [
+     "2026-10-22",
+     10725.0
+    ],
+    [
+     "2026-10-23",
+     10690.4004
+    ],
+    [
+     "2026-10-26",
+     10767.2998
+    ],
+    [
+     "2026-10-27",
+     10686.5
+    ],
+    [
+     "2026-10-28",
+     10694.5
+    ],
+    [
+     "2026-10-29",
+     10722.0996
+    ],
+    [
+     "2026-10-30",
+     10729.7998
+    ],
+    [
+     "2026-11-02",
+     10761.2998
+    ],
+    [
+     "2026-11-03",
+     10638.4004
+    ],
+    [
+     "2026-11-04",
+     10829.2002
+    ],
+    [
+     "2026-11-05",
+     10782.7002
+    ],
+    [
+     "2026-11-06",
+     10673.9004
+    ],
+    [
+     "2026-11-09",
+     10782.9004
+    ],
+    [
+     "2026-11-10",
+     10751.5996
+    ],
+    [
+     "2026-11-11",
+     10835.5
+    ],
+    [
+     "2026-11-12",
+     10863.0996
+    ],
+    [
+     "2026-11-13",
+     10902.5996
+    ],
+    [
+     "2026-11-16",
+     10881.5996
+    ],
+    [
+     "2026-11-17",
+     10689.9004
+    ],
+    [
+     "2026-11-18",
+     10551.2002
+    ],
+    [
+     "2026-11-19",
+     10452.7002
+    ],
+    [
+     "2026-11-20",
+     10346.2998
+    ],
+    [
+     "2026-11-23",
+     10480.7998
+    ],
+    [
+     "2026-11-24",
+     10467.0996
+    ],
+    [
+     "2026-11-25",
+     10426.9004
+    ],
+    [
+     "2026-11-26",
+     10609.2998
+    ],
+    [
+     "2026-11-27",
+     10698.7998
+    ],
+    [
+     "2026-11-30",
+     10695.2002
+    ],
+    [
+     "2026-12-01",
+     10785.4004
+    ],
+    [
+     "2026-12-02",
+     10924.0996
+    ],
+    [
+     "2026-12-03",
+     10926.5
+    ],
+    [
+     "2026-12-04",
+     10976.2998
+    ],
+    [
+     "2026-12-07",
+     10976.9004
+    ],
+    [
+     "2026-12-08",
+     10951.7002
+    ],
+    [
+     "2026-12-09",
+     10978.2002
+    ],
+    [
+     "2026-12-10",
+     10877.2998
+    ],
+    [
+     "2026-12-11",
+     10790.9004
+    ],
+    [
+     "2026-12-14",
+     10757.7002
+    ],
+    [
+     "2026-12-15",
+     10604.9004
+    ],
+    [
+     "2026-12-16",
+     10496.5996
+    ],
+    [
+     "2026-12-17",
+     10596.2998
+    ],
+    [
+     "2026-12-18",
+     10684.7998
+    ],
+    [
+     "2026-12-21",
+     10753.5
+    ],
+    [
+     "2026-12-22",
+     10802.2998
+    ],
+    [
+     "2026-12-23",
+     10907.4004
+    ],
+    [
+     "2026-12-24",
+     10946.3203
+    ]
+   ]
+  },
+  {
+   "key": "EURUSD",
+   "name": "EUR/USD",
+   "group": "Europe",
+   "ticker": "EURUSD=X",
+   "dec": 4,
+   "chg_type": "pct",
+   "level": 1.0702,
+   "prev": 1.0675,
+   "chg": 0.26,
+   "last_date": "2026-12-25",
+   "status": "live",
+   "history": [
+    [
+     "2026-09-28",
+     1.1378
+    ],
+    [
+     "2026-09-29",
+     1.1373
+    ],
+    [
+     "2026-09-30",
+     1.1341
+    ],
+    [
+     "2026-10-01",
+     1.1327
+    ],
+    [
+     "2026-10-02",
+     1.125
+    ],
+    [
+     "2026-10-05",
+     1.1255
+    ],
+    [
+     "2026-10-06",
+     1.1217
+    ],
+    [
+     "2026-10-07",
+     1.1254
+    ],
+    [
+     "2026-10-08",
+     1.1201
+    ],
+    [
+     "2026-10-09",
+     1.1213
+    ],
+    [
+     "2026-10-12",
+     1.1205
+    ],
+    [
+     "2026-10-13",
+     1.116
+    ],
+    [
+     "2026-10-14",
+     1.1204
+    ],
+    [
+     "2026-10-15",
+     1.1195
+    ],
+    [
+     "2026-10-16",
+     1.1213
+    ],
+    [
+     "2026-10-19",
+     1.1225
+    ],
+    [
+     "2026-10-20",
+     1.1216
+    ],
+    [
+     "2026-10-21",
+     1.1227
+    ],
+    [
+     "2026-10-22",
+     1.1235
+    ],
+    [
+     "2026-10-23",
+     1.1221
+    ],
+    [
+     "2026-10-26",
+     1.1218
+    ],
+    [
+     "2026-10-27",
+     1.1174
+    ],
+    [
+     "2026-10-28",
+     1.113
+    ],
+    [
+     "2026-10-29",
+     1.1156
+    ],
+    [
+     "2026-10-30",
+     1.1183
+    ],
+    [
+     "2026-11-02",
+     1.1157
+    ],
+    [
+     "2026-11-03",
+     1.1192
+    ],
+    [
+     "2026-11-04",
+     1.1207
+    ],
+    [
+     "2026-11-05",
+     1.1235
+    ],
+    [
+     "2026-11-06",
+     1.1228
+    ],
+    [
+     "2026-11-09",
+     1.1147
+    ],
+    [
+     "2026-11-10",
+     1.1222
+    ],
+    [
+     "2026-11-11",
+     1.1169
+    ],
+    [
+     "2026-11-12",
+     1.1095
+    ],
+    [
+     "2026-11-13",
+     1.105
+    ],
+    [
+     "2026-11-16",
+     1.1025
+    ],
+    [
+     "2026-11-17",
+     1.0998
+    ],
+    [
+     "2026-11-18",
+     1.0993
+    ],
+    [
+     "2026-11-19",
+     1.0972
+    ],
+    [
+     "2026-11-20",
+     1.097
+    ],
+    [
+     "2026-11-23",
+     1.0972
+    ],
+    [
+     "2026-11-24",
+     1.0908
+    ],
+    [
+     "2026-11-25",
+     1.0962
+    ],
+    [
+     "2026-11-26",
+     1.097
+    ],
+    [
+     "2026-11-27",
+     1.0972
+    ],
+    [
+     "2026-11-30",
+     1.0933
+    ],
+    [
+     "2026-12-01",
+     1.0883
+    ],
+    [
+     "2026-12-02",
+     1.0858
+    ],
+    [
+     "2026-12-03",
+     1.0844
+    ],
+    [
+     "2026-12-04",
+     1.0813
+    ],
+    [
+     "2026-12-07",
+     1.0822
+    ],
+    [
+     "2026-12-08",
+     1.0871
+    ],
+    [
+     "2026-12-09",
+     1.0866
+    ],
+    [
+     "2026-12-10",
+     1.0892
+    ],
+    [
+     "2026-12-11",
+     1.0762
+    ],
+    [
+     "2026-12-14",
+     1.0785
+    ],
+    [
+     "2026-12-15",
+     1.0743
+    ],
+    [
+     "2026-12-16",
+     1.076
+    ],
+    [
+     "2026-12-17",
+     1.0672
+    ],
+    [
+     "2026-12-18",
+     1.0731
+    ],
+    [
+     "2026-12-19",
+     1.0669
+    ],
+    [
+     "2026-12-21",
+     1.0681
+    ],
+    [
+     "2026-12-22",
+     1.0707
+    ],
+    [
+     "2026-12-23",
+     1.0703
+    ],
+    [
+     "2026-12-24",
+     1.0675
+    ],
+    [
+     "2026-12-25",
+     1.0702
+    ]
+   ]
+  },
+  {
+   "key": "GOLD",
+   "name": "Gold (US$/oz)",
+   "group": "Commodities",
+   "ticker": "GC=F",
+   "dec": 0,
+   "chg_type": "pct",
+   "level": 3646.7,
+   "prev": 3618.6001,
+   "chg": 0.78,
+   "last_date": "2026-12-24",
+   "status": "live",
+   "history": [
+    [
+     "2026-09-29",
+     4179.7002
+    ],
+    [
+     "2026-09-30",
+     4186.7002
+    ],
+    [
+     "2026-10-01",
+     4202.2998
+    ],
+    [
+     "2026-10-02",
+     4162.2998
+    ],
+    [
+     "2026-10-05",
+     4156.7998
+    ],
+    [
+     "2026-10-06",
+     4187.1001
+    ],
+    [
+     "2026-10-07",
+     4140.7002
+    ],
+    [
+     "2026-10-08",
+     4157.0
+    ],
+    [
+     "2026-10-09",
+     4216.2998
+    ],
+    [
+     "2026-10-12",
+     4190.6001
+    ],
+    [
+     "2026-10-13",
+     4177.2998
+    ],
+    [
+     "2026-10-14",
+     4107.8999
+    ],
+    [
+     "2026-10-15",
+     4170.1001
+    ],
+    [
+     "2026-10-16",
+     4181.1001
+    ],
+    [
+     "2026-10-19",
+     4160.1001
+    ],
+    [
+     "2026-10-20",
+     4142.6001
+    ],
+    [
+     "2026-10-21",
+     4150.0
+    ],
+    [
+     "2026-10-22",
+     4060.3999
+    ],
+    [
+     "2026-10-23",
+     4007.8999
+    ],
+    [
+     "2026-10-26",
+     4038.3999
+    ],
+    [
+     "2026-10-27",
+     4074.6001
+    ],
+    [
+     "2026-10-28",
+     4051.6001
+    ],
+    [
+     "2026-10-29",
+     4031.3999
+    ],
+    [
+     "2026-10-30",
+     3898.8999
+    ],
+    [
+     "2026-11-02",
+     3969.6001
+    ],
+    [
+     "2026-11-03",
+     3940.3999
+    ],
+    [
+     "2026-11-04",
+     4073.0
+    ],
+    [
+     "2026-11-05",
+     4113.5
+    ],
+    [
+     "2026-11-06",
+     4074.8999
+    ],
+    [
+     "2026-11-09",
+     4114.5
+    ],
+    [
+     "2026-11-10",
+     4030.2
+    ],
+    [
+     "2026-11-11",
+     4000.5
+    ],
+    [
+     "2026-11-12",
+     3885.3
+    ],
+    [
+     "2026-11-13",
+     3886.3
+    ],
+    [
+     "2026-11-16",
+     3853.0
+    ],
+    [
+     "2026-11-17",
+     3864.2
+    ],
+    [
+     "2026-11-18",
+     3741.8999
+    ],
+    [
+     "2026-11-19",
+     3685.5
+    ],
+    [
+     "2026-11-20",
+     3515.3999
+    ],
+    [
+     "2026-11-23",
+     3651.3999
+    ],
+    [
+     "2026-11-24",
+     3561.8999
+    ],
+    [
+     "2026-11-25",
+     3535.8
+    ],
+    [
+     "2026-11-27",
+     3639.6001
+    ],
+    [
+     "2026-11-29",
+     3700.7
+    ],
+    [
+     "2026-11-30",
+     3665.8
+    ],
+    [
+     "2026-12-01",
+     3627.7
+    ],
+    [
+     "2026-12-02",
+     3679.5
+    ],
+    [
+     "2026-12-03",
+     3770.8999
+    ],
+    [
+     "2026-12-04",
+     3783.3
+    ],
+    [
+     "2026-12-06",
+     3792.1001
+    ],
+    [
+     "2026-12-07",
+     3784.8
+    ],
+    [
+     "2026-12-08",
+     3797.1001
+    ],
+    [
+     "2026-12-09",
+     3801.8
+    ],
+    [
+     "2026-12-10",
+     3745.8
+    ],
+    [
+     "2026-12-11",
+     3743.7
+    ],
+    [
+     "2026-12-13",
+     3721.7
+    ],
+    [
+     "2026-12-14",
+     3689.6001
+    ],
+    [
+     "2026-12-15",
+     3738.1001
+    ],
+    [
+     "2026-12-16",
+     3638.8
+    ],
+    [
+     "2026-12-17",
+     3734.6001
+    ],
+    [
+     "2026-12-18",
+     3677.8999
+    ],
+    [
+     "2026-12-20",
+     3685.1001
+    ],
+    [
+     "2026-12-21",
+     3635.8999
+    ],
+    [
+     "2026-12-22",
+     3607.3
+    ],
+    [
+     "2026-12-23",
+     3618.6001
+    ],
+    [
+     "2026-12-24",
+     3646.7
+    ]
+   ]
+  },
+  {
+   "key": "BRENT",
+   "name": "Brent crude (US$/bbl)",
+   "group": "Commodities",
+   "ticker": "BZ=F",
+   "dec": 2,
+   "chg_type": "pct",
+   "level": 88.22,
+   "prev": 90.65,
+   "chg": -2.68,
+   "last_date": "2026-12-24",
+   "status": "live",
+   "history": [
+    [
+     "2026-09-29",
+     102.59
+    ],
+    [
+     "2026-09-30",
+     103.53
+    ],
+    [
+     "2026-10-01",
+     102.31
+    ],
+    [
+     "2026-10-02",
+     102.25
+    ],
+    [
+     "2026-10-05",
+     100.32
+    ],
+    [
+     "2026-10-06",
+     100.58
+    ],
+    [
+     "2026-10-07",
+     100.2
+    ],
+    [
+     "2026-10-08",
+     104.28
+    ],
+    [
+     "2026-10-09",
+     104.72
+    ],
+    [
+     "2026-10-12",
+     106.65
+    ],
+    [
+     "2026-10-13",
+     105.69
+    ],
+    [
+     "2026-10-14",
+     106.06
+    ],
+    [
+     "2026-10-15",
+     105.92
+    ],
+    [
+     "2026-10-16",
+     109.86
+    ],
+    [
+     "2026-10-19",
+     109.55
+    ],
+    [
+     "2026-10-20",
+     108.79
+    ],
+    [
+     "2026-10-21",
+     108.82
+    ],
+    [
+     "2026-10-22",
+     113.17
+    ],
+    [
+     "2026-10-23",
+     116.72
+    ],
+    [
+     "2026-10-26",
+     115.81
+    ],
+    [
+     "2026-10-27",
+     113.88
+    ],
+    [
+     "2026-10-28",
+     115.32
+    ],
+    [
+     "2026-10-29",
+     114.88
+    ],
+    [
+     "2026-10-30",
+     117.64
+    ],
+    [
+     "2026-11-02",
+     104.77
+    ],
+    [
+     "2026-11-03",
+     103.6
+    ],
+    [
+     "2026-11-04",
+     94.62
+    ],
+    [
+     "2026-11-05",
+     98.29
+    ],
+    [
+     "2026-11-06",
+     98.32
+    ],
+    [
+     "2026-11-09",
+     92.57
+    ],
+    [
+     "2026-11-10",
+     91.49
+    ],
+    [
+     "2026-11-11",
+     92.76
+    ],
+    [
+     "2026-11-12",
+     95.82
+    ],
+    [
+     "2026-11-13",
+     95.84
+    ],
+    [
+     "2026-11-16",
+     92.44
+    ],
+    [
+     "2026-11-17",
+     93.14
+    ],
+    [
+     "2026-11-18",
+     91.95
+    ],
+    [
+     "2026-11-19",
+     91.98
+    ],
+    [
+     "2026-11-20",
+     92.57
+    ],
+    [
+     "2026-11-23",
+     89.37
+    ],
+    [
+     "2026-11-24",
+     91.4
+    ],
+    [
+     "2026-11-25",
+     94.61
+    ],
+    [
+     "2026-11-27",
+     95.44
+    ],
+    [
+     "2026-11-29",
+     91.79
+    ],
+    [
+     "2026-11-30",
+     95.66
+    ],
+    [
+     "2026-12-01",
+     94.79
+    ],
+    [
+     "2026-12-02",
+     95.33
+    ],
+    [
+     "2026-12-03",
+     92.94
+    ],
+    [
+     "2026-12-04",
+     91.63
+    ],
+    [
+     "2026-12-06",
+     93.04
+    ],
+    [
+     "2026-12-07",
+     89.89
+    ],
+    [
+     "2026-12-08",
+     90.75
+    ],
+    [
+     "2026-12-09",
+     89.7
+    ],
+    [
+     "2026-12-10",
+     90.18
+    ],
+    [
+     "2026-12-11",
+     84.77
+    ],
+    [
+     "2026-12-13",
+     83.96
+    ],
+    [
+     "2026-12-14",
+     84.78
+    ],
+    [
+     "2026-12-15",
+     83.17
+    ],
+    [
+     "2026-12-16",
+     86.18
+    ],
+    [
+     "2026-12-17",
+     89.66
+    ],
+    [
+     "2026-12-18",
+     90.02
+    ],
+    [
+     "2026-12-20",
+     88.4
+    ],
+    [
+     "2026-12-21",
+     90.61
+    ],
+    [
+     "2026-12-22",
+     93.9
+    ],
+    [
+     "2026-12-23",
+     90.65
+    ],
+    [
+     "2026-12-24",
+     88.22
+    ]
+   ]
+  },
+  {
+   "key": "COPPER",
+   "name": "Copper (US$/lb)",
+   "group": "Commodities",
+   "ticker": "HG=F",
+   "dec": 2,
+   "chg_type": "pct",
+   "level": 5.5135,
+   "prev": 5.411,
+   "chg": 1.89,
+   "last_date": "2026-12-24",
+   "status": "live",
+   "history": [
+    [
+     "2026-09-29",
+     6.5435
+    ],
+    [
+     "2026-09-30",
+     6.559
+    ],
+    [
+     "2026-10-01",
+     6.482
+    ],
+    [
+     "2026-10-02",
+     6.492
+    ],
+    [
+     "2026-10-05",
+     6.5855
+    ],
+    [
+     "2026-10-06",
+     6.5945
+    ],
+    [
+     "2026-10-07",
+     6.5965
+    ],
+    [
+     "2026-10-08",
+     6.519
+    ],
+    [
+     "2026-10-09",
+     6.6425
+    ],
+    [
+     "2026-10-12",
+     6.6985
+    ],
+    [
+     "2026-10-13",
+     6.678
+    ],
+    [
+     "2026-10-14",
+     6.6115
+    ],
+    [
+     "2026-10-15",
+     6.5115
+    ],
+    [
+     "2026-10-16",
+     6.531
+    ],
+    [
+     "2026-10-19",
+     6.538
+    ],
+    [
+     "2026-10-20",
+     6.5665
+    ],
+    [
+     "2026-10-21",
+     6.543
+    ],
+    [
+     "2026-10-22",
+     6.3625
+    ],
+    [
+     "2026-10-23",
+     6.476
+    ],
+    [
+     "2026-10-26",
+     6.508
+    ],
+    [
+     "2026-10-27",
+     6.622
+    ],
+    [
+     "2026-10-28",
+     6.6415
+    ],
+    [
+     "2026-10-29",
+     6.581
+    ],
+    [
+     "2026-10-30",
+     6.4585
+    ],
+    [
+     "2026-11-02",
+     6.5435
+    ],
+    [
+     "2026-11-03",
+     6.3785
+    ],
+    [
+     "2026-11-04",
+     6.403
+    ],
+    [
+     "2026-11-05",
+     6.249
+    ],
+    [
+     "2026-11-06",
+     6.218
+    ],
+    [
+     "2026-11-09",
+     6.3285
+    ],
+    [
+     "2026-11-10",
+     6.2195
+    ],
+    [
+     "2026-11-11",
+     6.2745
+    ],
+    [
+     "2026-11-12",
+     6.1825
+    ],
+    [
+     "2026-11-13",
+     6.0795
+    ],
+    [
+     "2026-11-16",
+     5.9975
+    ],
+    [
+     "2026-11-17",
+     5.976
+    ],
+    [
+     "2026-11-18",
+     5.6595
+    ],
+    [
+     "2026-11-19",
+     5.625
+    ],
+    [
+     "2026-11-20",
+     5.477
+    ],
+    [
+     "2026-11-23",
+     5.627
+    ],
+    [
+     "2026-11-24",
+     5.3625
+    ],
+    [
+     "2026-11-25",
+     5.3325
+    ],
+    [
+     "2026-11-27",
+     5.517
+    ],
+    [
+     "2026-11-29",
+     5.636
+    ],
+    [
+     "2026-11-30",
+     5.462
+    ],
+    [
+     "2026-12-01",
+     5.504
+    ],
+    [
+     "2026-12-02",
+     5.589
+    ],
+    [
+     "2026-12-03",
+     5.618
+    ],
+    [
+     "2026-12-04",
+     5.578
+    ],
+    [
+     "2026-12-06",
+     5.5965
+    ],
+    [
+     "2026-12-07",
+     5.469
+    ],
+    [
+     "2026-12-08",
+     5.5025
+    ],
+    [
+     "2026-12-09",
+     5.5785
+    ],
+    [
+     "2026-12-10",
+     5.475
+    ],
+    [
+     "2026-12-11",
+     5.389
+    ],
+    [
+     "2026-12-13",
+     5.4245
+    ],
+    [
+     "2026-12-14",
+     5.235
+    ],
+    [
+     "2026-12-15",
+     5.2435
+    ],
+    [
+     "2026-12-16",
+     5.2225
+    ],
+    [
+     "2026-12-17",
+     5.4115
+    ],
+    [
+     "2026-12-18",
+     5.383
+    ],
+    [
+     "2026-12-20",
+     5.536
+    ],
+    [
+     "2026-12-21",
+     5.416
+    ],
+    [
+     "2026-12-22",
+     5.3885
+    ],
+    [
+     "2026-12-23",
+     5.411
+    ],
+    [
+     "2026-12-24",
+     5.5135
+    ]
+   ]
+  },
+  {
+   "key": "BTC",
+   "name": "Bitcoin (US$)",
+   "group": "Crypto",
+   "ticker": "BTC-USD",
+   "dec": 0,
+   "chg_type": "pct",
+   "level": 49407.7617,
+   "prev": 49181.6719,
+   "chg": 0.46,
+   "last_date": "2026-12-25",
+   "status": "live",
+   "history": [
+    [
+     "2026-10-21",
+     84011.9688
+    ],
+    [
+     "2026-10-22",
+     81311.8906
+    ],
+    [
+     "2026-10-23",
+     81074.1875
+    ],
+    [
+     "2026-10-24",
+     80790.8359
+    ],
+    [
+     "2026-10-25",
+     80024.0078
+    ],
+    [
+     "2026-10-26",
+     80006.6562
+    ],
+    [
+     "2026-10-27",
+     80805.0781
+    ],
+    [
+     "2026-10-28",
+     81267.5859
+    ],
+    [
+     "2026-10-29",
+     77775.1094
+    ],
+    [
+     "2026-10-30",
+     77198.2109
+    ],
+    [
+     "2026-10-31",
+     77434.75
+    ],
+    [
+     "2026-11-01",
+     78248.4531
+    ],
+    [
+     "2026-11-02",
+     76677.2969
+    ],
+    [
+     "2026-11-03",
+     77345.0469
+    ],
+    [
+     "2026-11-04",
+     80405.2891
+    ],
+    [
+     "2026-11-05",
+     75942.125
+    ],
+    [
+     "2026-11-06",
+     75746.9297
+    ],
+    [
+     "2026-11-07",
+     75747.5781
+    ],
+    [
+     "2026-11-08",
+     74584.6484
+    ],
+    [
+     "2026-11-09",
+     75223.1484
+    ],
+    [
+     "2026-11-10",
+     73720.1172
+    ],
+    [
+     "2026-11-11",
+     73964.4688
+    ],
+    [
+     "2026-11-12",
+     71342.9688
+    ],
+    [
+     "2026-11-13",
+     68249.2734
+    ],
+    [
+     "2026-11-14",
+     64128.0508
+    ],
+    [
+     "2026-11-15",
+     65305.0625
+    ],
+    [
+     "2026-11-16",
+     64855.8438
+    ],
+    [
+     "2026-11-17",
+     64893.9453
+    ],
+    [
+     "2026-11-18",
+     62987.2656
+    ],
+    [
+     "2026-11-19",
+     61901.8203
+    ],
+    [
+     "2026-11-20",
+     58798.9805
+    ],
+    [
+     "2026-11-21",
+     60094.0898
+    ],
+    [
+     "2026-11-22",
+     61161.9102
+    ],
+    [
+     "2026-11-23",
+     61210.9844
+    ],
+    [
+     "2026-11-24",
+     59747.7656
+    ],
+    [
+     "2026-11-25",
+     60378.1992
+    ],
+    [
+     "2026-11-26",
+     60494.7109
+    ],
+    [
+     "2026-11-27",
+     59866.3711
+    ],
+    [
+     "2026-11-28",
+     59321.4219
+    ],
+    [
+     "2026-11-29",
+     59959.4844
+    ],
+    [
+     "2026-11-30",
+     59535.6602
+    ],
+    [
+     "2026-12-01",
+     59621.582
+    ],
+    [
+     "2026-12-02",
+     58867.9922
+    ],
+    [
+     "2026-12-03",
+     52760.8906
+    ],
+    [
+     "2026-12-04",
+     45358.2891
+    ],
+    [
+     "2026-12-05",
+     43018.3359
+    ],
+    [
+     "2026-12-06",
+     46408.9492
+    ],
+    [
+     "2026-12-07",
+     47403.4336
+    ],
+    [
+     "2026-12-08",
+     47297.5195
+    ],
+    [
+     "2026-12-09",
+     50420.1289
+    ],
+    [
+     "2026-12-10",
+     46876.6289
+    ],
+    [
+     "2026-12-11",
+     46930.4453
+    ],
+    [
+     "2026-12-12",
+     47602.0625
+    ],
+    [
+     "2026-12-13",
+     47585.7734
+    ],
+    [
+     "2026-12-14",
+     45696.6406
+    ],
+    [
+     "2026-12-15",
+     44234.3945
+    ],
+    [
+     "2026-12-16",
+     43988.5391
+    ],
+    [
+     "2026-12-17",
+     44772.5352
+    ],
+    [
+     "2026-12-18",
+     45702.8281
+    ],
+    [
+     "2026-12-19",
+     47046.8398
+    ],
+    [
+     "2026-12-20",
+     46406.3281
+    ],
+    [
+     "2026-12-21",
+     44984.3203
+    ],
+    [
+     "2026-12-22",
+     47983.5195
+    ],
+    [
+     "2026-12-23",
+     46998.7852
+    ],
+    [
+     "2026-12-24",
+     49181.6719
+    ],
+    [
+     "2026-12-25",
+     49407.7617
+    ]
+   ]
+  }
+ ],
+ "breadth": {
+  "fetched_at_utc": "2026-12-25T01:23:17+00:00",
+  "source": "Yahoo Finance via yfinance; ASX 200 members from Wikipedia",
+  "errors": [],
+  "asx_date": "2026-12-24",
+  "asx_count": 192,
+  "asx_top": [
+   {
+    "code": "FMG",
+    "name": "Fortescue",
+    "sector": "Materials",
+    "level": 14.4,
+    "chg": 6.51
+   },
+   {
+    "code": "OBM",
+    "name": "Ora Banda Mining",
+    "sector": "Materials",
+    "level": 1.5,
+    "chg": 6.01
+   },
+   {
+    "code": "CYL",
+    "name": "Catalyst Metals",
+    "sector": "Materials",
+    "level": 4.98,
+    "chg": 4.18
+   },
+   {
+    "code": "MCY",
+    "name": "Mercury NZ",
+    "sector": "Utilities",
+    "level": 5.97,
+    "chg": 3.83
+   },
+   {
+    "code": "GGP",
+    "name": "Greatland Resources",
+    "sector": "Materials",
+    "level": 11.41,
+    "chg": 3.73
+   },
+   {
+    "code": "GMD",
+    "name": "Genesis Minerals",
+    "sector": "Materials",
+    "level": 7.89,
+    "chg": 3.68
+   }
+  ],
+  "asx_bottom": [
+   {
+    "code": "SNZ",
+    "name": "Summerset Group Holdings",
+    "sector": "Healthcare",
+    "level": 4.84,
+    "chg": -5.1
+   },
+   {
+    "code": "EOS",
+    "name": "Electro Optic Systems Holdings",
+    "sector": "Industrials",
+    "level": 7.52,
+    "chg": -4.45
+   },
+   {
+    "code": "BFL",
+    "name": "BSP Financial Group",
+    "sector": "Financials",
+    "level": 8.42,
+    "chg": -2.43
+   },
+   {
+    "code": "ILU",
+    "name": "Iluka Resources",
+    "sector": "Materials",
+    "level": 6.38,
+    "chg": -2.3
+   },
+   {
+    "code": "DRO",
+    "name": "Droneshield",
+    "sector": "Industrials",
+    "level": 1.535,
+    "chg": -2.23
+   },
+   {
+    "code": "BPT",
+    "name": "Beach Energy",
+    "sector": "Energy",
+    "level": 0.94,
+    "chg": -2.08
+   }
+  ],
+  "highs": [
+   {
+    "code": "WAF",
+    "name": "West African Resources",
+    "sector": "Materials",
+    "level": 4.17,
+    "chg": 1.96
+   },
+   {
+    "code": "CQR",
+    "name": "Charter Hall Retail REIT",
+    "sector": "Real Estate",
+    "level": 4.26,
+    "chg": 0.95
+   },
+   {
+    "code": "RGN",
+    "name": "Region Group",
+    "sector": "Real Estate",
+    "level": 2.49,
+    "chg": 0.4
+   },
+   {
+    "code": "BSL",
+    "name": "BlueScope",
+    "sector": "Materials",
+    "level": 35.38,
+    "chg": 0.23
+   },
+   {
+    "code": "ASX",
+    "name": "ASX",
+    "sector": "Financials",
+    "level": 73.11,
+    "chg": 0.15
+   },
+   {
+    "code": "CWY",
+    "name": "Cleanaway",
+    "sector": "Industrials",
+    "level": 3.04,
+    "chg": 0.0
+   },
+   {
+    "code": "TWE",
+    "name": "Treasury Wine Estates",
+    "sector": "Consumer Staples",
+    "level": 6.75,
+    "chg": 0.0
+   }
+  ],
+  "lows": [],
+  "advancers": 119,
+  "decliners": 59,
+  "sectors": [
+   {
+    "name": "Materials",
+    "count": 46,
+    "chg": 1.62,
+    "m1": 16.08,
+    "m3": -2.41
+   },
+   {
+    "name": "Real Estate",
+    "count": 16,
+    "chg": 0.9,
+    "m1": 4.09,
+    "m3": 11.1
+   },
+   {
+    "name": "Utilities",
+    "count": 7,
+    "chg": 0.46,
+    "m1": 1.67,
+    "m3": 5.85
+   },
+   {
+    "name": "Financials",
+    "count": 35,
+    "chg": 0.3,
+    "m1": 1.99,
+    "m3": 3.06
+   },
+   {
+    "name": "Energy",
+    "count": 11,
+    "chg": 0.25,
+    "m1": 12.91,
+    "m3": -5.48
+   },
+   {
+    "name": "Consumer Discretionary",
+    "count": 15,
+    "chg": -0.0,
+    "m1": 0.79,
+    "m3": 9.61
+   },
+   {
+    "name": "Communication Services",
+    "count": 10,
+    "chg": -0.06,
+    "m1": 6.89,
+    "m3": 13.96
+   },
+   {
+    "name": "Consumer Staples",
+    "count": 7,
+    "chg": -0.13,
+    "m1": -1.69,
+    "m3": 4.45
+   },
+   {
+    "name": "Industrials",
+    "count": 22,
+    "chg": -0.33,
+    "m1": 6.86,
+    "m3": 4.85
+   },
+   {
+    "name": "Healthcare",
+    "count": 16,
+    "chg": -0.36,
+    "m1": 4.12,
+    "m3": 5.17
+   },
+   {
+    "name": "Information Technology",
+    "count": 7,
+    "chg": -0.4,
+    "m1": 20.18,
+    "m3": 33.29
+   }
+  ],
+  "themes": [
+   {
+    "name": "Semiconductors",
+    "ticker": "SMH",
+    "level": 451.68,
+    "date": "2026-12-23",
+    "chg": 1.76,
+    "m1": -1.85,
+    "m3": -24.79
+   },
+   {
+    "name": "Software",
+    "ticker": "IGV",
+    "level": 103.58,
+    "date": "2026-12-23",
+    "chg": 0.09,
+    "m1": 8.73,
+    "m3": -3.33
+   },
+   {
+    "name": "Robotics and AI",
+    "ticker": "BOTZ",
+    "level": 31.32,
+    "date": "2026-12-23",
+    "chg": 0.03,
+    "m1": 6.49,
+    "m3": -11.07
+   },
+   {
+    "name": "Quantum computing",
+    "ticker": "QTUM",
+    "level": 127.92,
+    "date": "2026-12-23",
+    "chg": -0.34,
+    "m1": 5.43,
+    "m3": -16.1
+   },
+   {
+    "name": "Space",
+    "ticker": "UFO",
+    "level": 41.69,
+    "date": "2026-12-23",
+    "chg": 0.58,
+    "m1": 11.26,
+    "m3": -3.98
+   },
+   {
+    "name": "US aerospace and defence",
+    "ticker": "ITA",
+    "level": 75.31,
+    "date": "2026-12-23",
+    "chg": 1.32,
+    "m1": 9.97,
+    "m3": 6.19
+   },
+   {
+    "name": "Uranium",
+    "ticker": "URA",
+    "level": 30.53,
+    "date": "2026-12-23",
+    "chg": 1.67,
+    "m1": 7.61,
+    "m3": -25.28
+   },
+   {
+    "name": "Lithium and batteries",
+    "ticker": "LIT",
+    "level": 55.74,
+    "date": "2026-12-23",
+    "chg": 0.31,
+    "m1": 1.9,
+    "m3": -19.01
+   },
+   {
+    "name": "Rare earths and strategic metals",
+    "ticker": "REMX",
+    "level": 47.56,
+    "date": "2026-12-23",
+    "chg": 2.08,
+    "m1": 5.76,
+    "m3": -28.94
+   },
+   {
+    "name": "Copper miners",
+    "ticker": "COPX",
+    "level": 61.19,
+    "date": "2026-12-23",
+    "chg": 1.54,
+    "m1": 1.73,
+    "m3": -29.06
+   },
+   {
+    "name": "Gold miners",
+    "ticker": "GDX",
+    "level": 77.18,
+    "date": "2026-12-23",
+    "chg": 1.49,
+    "m1": 6.02,
+    "m3": -16.43
+   },
+   {
+    "name": "Grid infrastructure",
+    "ticker": "GRID",
+    "level": 160.48,
+    "date": "2026-12-23",
+    "chg": 1.13,
+    "m1": 3.98,
+    "m3": -9.97
+   },
+   {
+    "name": "Clean energy",
+    "ticker": "ICLN",
+    "level": 14.88,
+    "date": "2026-12-23",
+    "chg": 0.4,
+    "m1": 4.57,
+    "m3": -12.32
+   },
+   {
+    "name": "Biotech",
+    "ticker": "XBI",
+    "level": 157.14,
+    "date": "2026-12-23",
+    "chg": 1.05,
+    "m1": 6.78,
+    "m3": 0.7
+   },
+   {
+    "name": "Water",
+    "ticker": "PHO",
+    "level": 75.23,
+    "date": "2026-12-23",
+    "chg": 0.11,
+    "m1": -0.67,
+    "m3": 10.5
+   },
+   {
+    "name": "China internet",
+    "ticker": "KWEB",
+    "level": 22.42,
+    "date": "2026-12-23",
+    "chg": 0.95,
+    "m1": 4.72,
+    "m3": -9.19
+   }
+  ]
+ }
+}
