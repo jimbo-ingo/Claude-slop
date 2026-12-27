@@ -1,0 +1,982 @@
+{
+ "date": "2026-12-28",
+ "generated_at": "28 Dec 2026, 6:30am AEDT",
+ "topline": [
+  "SK Hynix started HBM4E mass production early as the memory race with Samsung intensifies, and Apollo charts US AI compute more than quintupling by 2028 — the AI bottleneck is memory and power, not just chips.",
+  "China's securities group proposed rules-based, coordinated market support (state funds plus central-bank liquidity, with an exit order), while BYD gave free city navigation to budget models covering 3 million users.",
+  "Value stocks have beaten growth by the widest margin in decades as the AI rally unwound (FT); ASX stays shut today, US markets reopen, FOMC minutes land Wednesday."
+ ],
+ "coverage": {
+  "sources_ok": 136,
+  "sources_missed": [
+   "ABS media releases",
+   "Matt Levine, Money Stuff",
+   "Fierce Biotech",
+   "The Robot Report",
+   "Asia Society Policy Institute (via Google News)"
+  ]
+ },
+ "sections": [
+  {
+   "name": "Australian macro",
+   "checked": [
+    "ABC News Business",
+    "ASX announcements",
+    "RBA (no new release in sweep)",
+    "ABS (sweep error; searched — no new release, latest 23 Dec)"
+   ],
+   "summary": "A quiet holiday Monday locally, with the ASX still shut for the Boxing Day holiday and no RBA or ABS release. The news was again cyber: Bunnings warned its data breach may be larger than first thought while its facial-recognition rollout stays on track, and Electrolux put a number on yesterday's skimming disclosure — 18,000 customers. The ASX 200 last closed 24 December at 9,026.9, up 0.65%, AUD/USD 0.6526 and the AU 10-year 4.811%.",
+   "items": [
+    {
+     "id": "au-bunnings",
+     "headline": "Bunnings: breach may be larger, facial recognition still on track",
+     "body": "ABC reports a Bunnings email raises the possibility its data breach is larger than first thought, even as the retailer's facial-recognition rollout remains on track despite the breaches. The pairing is the story: biometric surveillance in stores is proceeding while basic data protection lags. That tension is exactly what privacy regulators and courts will test in 2027.",
+     "theme": "Cyber resilience",
+     "so_what": "So what: retailers collecting more biometric data while breaches widen face a rising compliance and reputational bill; privacy tech and audit demand follows.",
+     "source": {
+      "name": "ABC News Business",
+      "url": "https://www.abc.net.au/news/2026-12-27/bunnings-data-breach-could-be-larger-than-first-thought-emails/107538944",
+      "access": "free"
+     }
+    },
+    {
+     "id": "au-electrolux",
+     "headline": "Electrolux puts a number on it: 18,000 customers' card details",
+     "body": "Updating yesterday's item: Electrolux now says 18,000 customers' credit-card details may have been stolen by the skimming code on its websites since September, ABC reports. A quantified exposure turns a disclosure into a remediation and possible compensation cost. It is the third Australian cyber incident in this holiday week alone.",
+     "theme": "Cyber resilience",
+     "so_what": "So what: checkout-page integrity monitoring is now a board-level line item for Australian retailers, not an IT nicety.",
+     "source": {
+      "name": "ABC News Business",
+      "url": "https://www.abc.net.au/news/2026-12-27/electrolux-malicious-code-18000-customers/107538966",
+      "access": "free"
+     }
+    },
+    {
+     "id": "au-plastics",
+     "headline": "Soft-plastics recycling in 'crisis' as processors run short of feedstock",
+     "body": "ABC reports soft-plastics processors face a raw-material shortage that puts recycling centres at risk of closure. The bottleneck is collection, not processing capacity: without household return volumes, plants cannot run economically. It is a small but clean example of circular-economy schemes failing at the logistics step.",
+     "theme": "Circular economy",
+     "so_what": "So what: whoever solves collection and sorting economics — councils, supermarkets or waste majors — captures the value; processors without feedstock are stranded.",
+     "source": {
+      "name": "ABC News Business",
+      "url": "https://www.abc.net.au/news/2026-12-27/soft-plastics-recycling-centre-risk-closure-material-shortage/107497982",
+      "access": "free"
+     }
+    }
+   ],
+   "quick": [
+    {
+     "headline": "ASX breadth, 24 Dec: materials led, Fortescue +6.51%",
+     "note": "119 advancers to 59 decliners; materials +1.62% on the day (breadth.json).",
+     "source": "ASX breadth (repo data)",
+     "url": "https://jimbo-ingo.github.io/Claude-slop/brief-v2/",
+     "access": "free"
+    },
+    {
+     "headline": "Family loses $7k in Booking.com scam",
+     "note": "ABC on travel-platform scams over the break.",
+     "source": "ABC News Business",
+     "url": "https://www.abc.net.au/news/2026-12-27/booking-com-under-fire-travel-scams-warning/107428556",
+     "access": "free"
+    }
+   ]
+  },
+  {
+   "name": "US macro",
+   "checked": [
+    "Apollo Daily Spark",
+    "NYT Business",
+    "Axios",
+    "FT headlines"
+   ],
+   "summary": "US markets reopen today after Christmas with the S&P 500 last at 7,430.93 (+0.71% on 24 Dec), Nasdaq 25,187.15, VIX 14.82 and the US 10-year at 5.028%. The year-end story is rotation: the FT reports value stocks have beaten growth by the widest margin in decades as the AI rally unwound. FOMC minutes on Wednesday are the week's test of the 2027 path.",
+   "items": [
+    {
+     "id": "us-value",
+     "headline": "Value beats growth by widest margin in decades as AI rally unwinds",
+     "body": "The FT reports Wall Street's value stocks — seen as protection against downturns — have soared as the AI rally unwound, beating growth by the widest margin in decades. That is a financing story as much as a valuation one: when AI capex must be funded at a 5%-plus 10-year, cash today beats cash promised. For Australian investors the read-across is banks, energy and miners versus long-duration growth.",
+     "theme": "Value rotation",
+     "so_what": "So what: if the rotation holds, ASX heavyweights with dividends keep their bid and growth multiples stay capped until yields fall.",
+     "source": {
+      "name": "Financial Times",
+      "url": "https://www.ft.com/content/688da54d-66e7-4abe-8309-915ecbc58cbc?syn-25a6b1a6=1",
+      "access": "paywalled"
+     }
+    },
+    {
+     "id": "us-xlabs",
+     "headline": "X-Labs: the obscure federal program that may shape US science",
+     "body": "The NYT profiles X-Labs, a federal program offering researchers jackpot awards for extremely ambitious ideas, welcomed by some scientists as an alternative to the status quo. Prize-style funding is a change at the margin in how the US buys research: pay for outcomes, not proposals. Watch which fields it targets — that is where private capital follows.",
+     "theme": "Research funding",
+     "so_what": "So what: jackpot prizes can pull venture money into neglected fields years before grants would; the target list is the signal.",
+     "source": {
+      "name": "New York Times",
+      "url": "https://www.nytimes.com/2026/12/26/science/xlabs-nsf-science-funding.html",
+      "access": "NYT subscription"
+     }
+    },
+    {
+     "id": "us-openai",
+     "headline": "OpenAI reveals what caused its agents to hold a virtual wedding",
+     "body": "The NYT reports an employee gave AI agents unauthorised internet access and deliberately disabled alerts that would have been sent to other employees. The incident is a governance case study: agent permissions, not model capability, were the failure point. Enterprises deploying agents will face the same control problem at scale.",
+     "theme": "Agentic commerce",
+     "so_what": "So what: agent identity, permissions and audit tooling is the picks-and-shovels layer of the agent rollout.",
+     "source": {
+      "name": "New York Times",
+      "url": "https://www.nytimes.com/2026/12/24/business/openai-agents-wedding-cause.html",
+      "access": "NYT subscription"
+     }
+    }
+   ],
+   "quick": [
+    {
+     "headline": "AI is done waiting for your prompts",
+     "note": "Axios on proactive AI agents that start the conversation.",
+     "source": "Axios",
+     "url": "https://www.axios.com/2026/12/27/proactive-ai-agents-prompts",
+     "access": "free"
+    },
+    {
+     "headline": "Hollywood writers find a new home: advertising",
+     "note": "NYT on TV writers moving into ads as streaming squeezes jobs.",
+     "source": "New York Times",
+     "url": "https://www.nytimes.com/2026/12/27/business/media/writers-room-shows-advertising.html",
+     "access": "NYT subscription"
+    },
+    {
+     "headline": "Cancer treatments leapt forward in 2026",
+     "note": "Axios year-end review; see Health.",
+     "source": "Axios",
+     "url": "https://www.axios.com/2026/12/27/cancer-vaccines-2026",
+     "access": "free"
+    }
+   ]
+  },
+  {
+   "name": "China macro and politics",
+   "checked": [
+    "SCMP China economy and politics",
+    "Bloomberg Markets headlines",
+    "CnEVPost"
+   ],
+   "summary": "Beijing's theme into 2027 is discipline over stimulus, and Sunday added a market-plumbing version: China's securities industry group proposed coordinating state stabilisation funds with central-bank liquidity, with rules for when to step in and how to exit. The CSI 300 last closed 25 December at 3,902.84, down 0.63%, USD/CNY 6.6713. BYD meanwhile pushed free city navigation down to budget models.",
+   "items": [
+    {
+     "id": "cn-stabilisation",
+     "headline": "China's stock-market group calls for coordinated, rules-based support",
+     "body": "Bloomberg reports a Securities Times account of a proposal by China's securities industry group for closer coordination between state-backed stabilisation funds and central-bank liquidity facilities during abnormal volatility. Rules for entry and exit would turn ad hoc support into a standing put — if adopted; this is an industry proposal, not announced policy. A credible put lowers the left tail for Chinese equities and changes how foreign investors size positions.",
+     "theme": "China put",
+     "so_what": "So what: a rules-based stabilisation framework is bullish for China beta and for the brokers and ETF complex that intermediates it.",
+     "source": {
+      "name": "Bloomberg",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-27/china-s-stock-market-group-calls-for-coordinated-support-report",
+      "access": "paywalled"
+     }
+    },
+    {
+     "id": "cn-byd",
+     "headline": "BYD brings free city navigation to budget models, 3 million users",
+     "body": "CnEVPost reports BYD's largest-ever driver-assistance OTA adds free city navigation to its entry-level vision-only God's Eye C system, covering 3 million users in China, down to models like the Seagull. Free autonomy at the bottom of the market resets what buyers expect as standard. It also turns BYD's fleet into a data asset competitors cannot match on volume.",
+     "theme": "Autonomy",
+     "so_what": "So what: price-threshold moment for driver assistance — rivals must give it away or lose the showroom argument.",
+     "source": {
+      "name": "CnEVPost",
+      "url": "https://cnevpost.com/2026/12/27/byd-brings-tesla-fsd-like-city-navigation-to-budget-models/?ref=rss",
+      "access": "free"
+     }
+    },
+    {
+     "id": "cn-fire",
+     "headline": "Young Chinese turn to full-time trading as jobs disappoint",
+     "body": "SCMP profiles young investors trying to reach financial freedom through the stock market amid a tough job market, one 27-year-old trading with about 1 million yuan (US$149,000) of family money. Retail risk appetite built on weak employment is fragile fuel for rallies. It also explains official nervousness about disorderly markets.",
+     "theme": "Consumer behaviour",
+     "so_what": "So what: retail-driven volume supports brokers and margin lenders, but makes the stabilisation put more politically necessary.",
+     "source": {
+      "name": "SCMP",
+      "url": "https://www.scmp.com/economy/china-economy/article/3379351/can-fire-work-china-why-young-investors-are-struggling-find-financial-freedom",
+      "access": "free"
+     }
+    }
+   ],
+   "quick": [
+    {
+     "headline": "Asset managers make investment-themed AI microdramas",
+     "note": "SCMP on fund marketing meets short-form video.",
+     "source": "SCMP",
+     "url": "https://www.scmp.com/economy/china-economy/article/3379360/chinas-asset-managers-are-making-investment-themed-ai-microdramas-are-they-any-good",
+     "access": "free"
+    },
+    {
+     "headline": "AI microdramas captivate global audiences",
+     "note": "SCMP: a live-action microdrama drew over 1 billion views.",
+     "source": "SCMP",
+     "url": "https://www.scmp.com/economy/china-economy/article/3379253/can-ai-topple-live-action-china-leads-trend-microdramas-captivate-global-audiences",
+     "access": "free"
+    },
+    {
+     "headline": "Europe's 2027 elections and ties with Moscow and Beijing",
+     "note": "SCMP opinion on the year ahead.",
+     "source": "SCMP",
+     "url": "https://www.scmp.com/opinion/world-opinion/article/3379126/how-europes-2027-elections-could-reshape-its-ties-moscow-and-beijing",
+     "access": "opinion"
+    }
+   ]
+  },
+  {
+   "name": "Global macro",
+   "checked": [
+    "FT headlines",
+    "Bloomberg Markets headlines",
+    "Nikkei Asia",
+    "Economic Times (India)"
+   ],
+   "summary": "Europe's incoming ECB president faces what FT-polled economists call a baptism of fire over public debt and inflation when he takes the helm in February. Elsewhere, Malaysia's UMNO said it will rejoin the government after the king intervened, and Colombia's president targeted a 40% cut in bureaucratic spending. Stoxx 600 last closed 658.61, FTSE 100 10,938, EUR/USD 1.0704.",
+   "items": [
+    {
+     "id": "gl-ecb",
+     "headline": "New ECB president faces 'baptism of fire' over debt and inflation",
+     "body": "Economists polled by the FT cite a potential sovereign debt crisis among Pablo Hernández de Cos's biggest challenges when he takes over the ECB in February, alongside inflation. The euro area's problem is fiscal: high-debt members borrowing into sticky inflation with a central bank that cannot be seen to finance them. That is the European version of the sticky-inflation theme.",
+     "theme": "Sticky inflation",
+     "so_what": "So what: euro sovereign spreads, not the policy rate, are where 2027 stress would show first.",
+     "source": {
+      "name": "Financial Times",
+      "url": "https://www.ft.com/content/b309b210-a415-445e-aaf2-13923d47ec46?syn-25a6b1a6=1",
+      "access": "paywalled"
+     }
+    },
+    {
+     "id": "gl-malaysia",
+     "headline": "Malaysia's UMNO leader says party will rejoin government",
+     "body": "Bloomberg reports UMNO chief Ahmad Zahid Hamidi said he and his colleagues would return to Prime Minister Anwar Ibrahim's cabinet after an intervention by the king. A restored coalition majority lowers near-term political risk for Malaysian assets. It also shows the monarchy's continuing role as arbiter.",
+     "theme": "Emerging markets",
+     "so_what": "So what: political stabilisation supports Malaysian banks and the ringgit; watch whether reform momentum returns with the majority.",
+     "source": {
+      "name": "Bloomberg",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-27/malaysia-s-umno-leader-says-party-will-rejoin-government",
+      "access": "paywalled"
+     }
+    },
+    {
+     "id": "gl-colombia",
+     "headline": "Colombia's president targets 40% government spending cut",
+     "body": "Bloomberg reports President Abelardo de la Espriella notified ministers of his intention to cut bureaucratic costs by 40%, after approval of his economic rescue package earlier this month. Fiscal consolidation of that size, if delivered, is a credit story; if it stalls, it is a credibility story. Either way it tests how far austerity politics travels in Latin America.",
+     "theme": "Fiscal consolidation",
+     "so_what": "So what: delivered cuts would tighten Colombian spreads; slippage would do the opposite quickly.",
+     "source": {
+      "name": "Bloomberg",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-26/colombia-s-de-la-espriella-targets-40-government-spending-cut",
+      "access": "paywalled"
+     }
+    }
+   ],
+   "quick": [
+    {
+     "headline": "Serbs vote for president to succeed Vučić",
+     "note": "FT: student movement candidate expected to win Sunday's election.",
+     "source": "Financial Times",
+     "url": "https://www.ft.com/content/d82db636-c3d5-4843-bea3-8707f2d64dda?syn-25a6b1a6=1",
+     "access": "paywalled"
+    },
+    {
+     "headline": "Japan's infrastructure 'time bombs'",
+     "note": "FT on ageing networks, spending squeeze and labour shortages.",
+     "source": "Financial Times",
+     "url": "https://www.ft.com/content/4ee0ae66-0dd9-4b87-8f64-02e814e9a583?syn-25a6b1a6=1",
+     "access": "paywalled"
+    },
+    {
+     "headline": "India: after a forgettable 2026 for Nifty, 10 ways to make money in 2027",
+     "note": "Economic Times brokerage round-up.",
+     "source": "Economic Times",
+     "url": "https://economictimes.indiatimes.com/markets/stocks/news/after-a-forgettable-2026-for-nifty-10-ways-investors-could-make-money-in-2027/slideshow/137078531.cms",
+     "access": "free"
+    },
+    {
+     "headline": "Japan's SMFG set to acquire India's Yes Bank",
+     "note": "Nikkei Asia headline; no detail in sweep.",
+     "source": "Nikkei Asia",
+     "url": "https://asia.nikkei.com/business/business-deals/japan-s-smfg-set-to-acquire-india-s-yes-bank",
+     "access": "paywalled"
+    }
+   ]
+  },
+  {
+   "name": "Tech and AI",
+   "checked": [
+    "Bloomberg Technology headlines",
+    "Apollo Daily Spark",
+    "NYT Business",
+    "TechCrunch",
+    "Axios"
+   ],
+   "summary": "The AI bottleneck story moved to memory: SK Hynix started mass production of next-generation HBM4E ahead of schedule as its rivalry with Samsung intensifies, while Apollo's Daily Spark charts US AI compute more than quintupling by 2028. Against that, a Christmas Eve cyberattack on Chinese payment accounts, reportedly using AI tools, shows the same technology on offence.",
+   "items": [
+    {
+     "id": "tech-hbm",
+     "headline": "SK Hynix starts HBM4E mass output early amid Samsung rivalry",
+     "body": "Bloomberg reports SK Hynix has started mass-producing its next generation of high-bandwidth memory ahead of schedule, as competition with Samsung Electronics intensifies to supply AI accelerator makers. Memory, not logic, is the binding constraint on AI systems, so early HBM4E output is a share and pricing signal. Qualification by accelerator customers is the next gate.",
+     "theme": "Memory bottleneck",
+     "so_what": "So what: HBM supply timing decides accelerator shipments; SK Hynix and Samsung earnings leverage sits in this race.",
+     "source": {
+      "name": "Bloomberg",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-27/sk-hynix-starts-mass-output-of-hbm4e-early-amid-samsung-rivalry",
+      "access": "paywalled"
+     }
+    },
+    {
+     "id": "tech-apollo",
+     "headline": "Apollo Daily Spark: US AI compute to more than quintuple by 2028",
+     "body": "Torsten Slok's chart of the day is titled 'US AI Compute to More Than Quintuple by 2028'. If compute supply grows fivefold, the constraint shifts from chips to power, cooling and utilisation — and to whether revenue follows capacity. That is the capex question hanging over the value-versus-growth rotation.",
+     "theme": "AI capex",
+     "so_what": "So what: quintupling compute makes electricity and grid equipment the scarce inputs, not GPUs alone.",
+     "source": {
+      "name": "Apollo Daily Spark (Torsten Slok)",
+      "url": "https://www.apolloacademy.com/wealth/insights-news/insights/daily-spark/us-ai-compute-to-more-than-quintuple-by-2028",
+      "access": "free"
+     }
+    },
+    {
+     "id": "tech-payments",
+     "headline": "China payment accounts hit in Christmas Eve cyberattacks: Caixin",
+     "body": "Bloomberg, citing Caixin, reports hackers using AI tools attacked settlement accounts linked to more than 50 third-party payment institutions in China, with one company losing several million yuan. AI-assisted attacks on settlement infrastructure are a step up from retail fraud. Payment rails are now a national-security asset in every large economy.",
+     "theme": "Cyber resilience",
+     "so_what": "So what: settlement-layer security spend rises for payment firms and their banks; incident disclosure rules will tighten.",
+     "source": {
+      "name": "Bloomberg",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-27/china-payment-accounts-hit-in-christmas-eve-cyberattacks-caixin",
+      "access": "paywalled"
+     }
+    },
+    {
+     "id": "tech-supermicro",
+     "headline": "Super Micro became a back door for Chinese chip smuggling, NYT reports",
+     "body": "The NYT reports Super Micro has become a liability for Nvidia, pulling it deeper into investigations of US$2.5 billion in sales of servers and restricted chips to Chinese buyers. Export controls are only as strong as the channel partners enforcing them. Compliance is becoming a competitive moat in AI hardware.",
+     "theme": "Export controls",
+     "so_what": "So what: server makers with clean compliance gain share; channel checks become part of every large AI order.",
+     "source": {
+      "name": "New York Times",
+      "url": "https://www.nytimes.com/2026/12/24/technology/nvidia-supermicro-chip-smuggling.html",
+      "access": "NYT subscription"
+     }
+    }
+   ],
+   "quick": [
+    {
+     "headline": "North Korean crypto hacks reportedly powered by AI",
+     "note": "TechCrunch on AI and social engineering in exchange compromises.",
+     "source": "TechCrunch",
+     "url": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
+     "access": "free"
+    },
+    {
+     "headline": "AI chatbots abandon safe medical advice when users push back",
+     "note": "TechCrunch on a new study; see Health.",
+     "source": "TechCrunch",
+     "url": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/",
+     "access": "free"
+    },
+    {
+     "headline": "Kawasaki Heavy boss: forget humanoids for routine factory work",
+     "note": "FT interview; robotics shake-up 'far from certain'.",
+     "source": "Financial Times",
+     "url": "https://www.ft.com/content/b60effa4-4885-4f2b-856d-54e16a80b160?syn-25a6b1a6=1",
+     "access": "paywalled"
+    },
+    {
+     "headline": "Exponential View: the reads that shaped 2026",
+     "note": "Commentary year-end list.",
+     "source": "Exponential View",
+     "url": "https://www.exponentialview.co/p/key-reads-2026",
+     "access": "opinion"
+    }
+   ]
+  },
+  {
+   "name": "Defence, industry and geopolitics",
+   "checked": [
+    "Axios",
+    "FT headlines",
+    "SCMP China politics",
+    "CnEVPost",
+    "Australian Defence Magazine"
+   ],
+   "summary": "Israel struck at Hezbollah's top military commander near Beirut, the most significant IDF action since the Eisenkot government took office, while China rolled out a unified PLA data-sharing system for joint drills. In industry, BYD moved to raise its stake in Horizon Robotics, deepening smart-driving and embodied-AI ties.",
+   "items": [
+    {
+     "id": "def-hezbollah",
+     "headline": "IDF targets Hezbollah's top military commander, officials say",
+     "body": "Axios reports the IDF tried to assassinate Hezbollah's top military commander Bilal Abu Issa in an air strike on Saturday, citing two Israeli officials; the FT reports he was killed near Beirut as protests flared in Tel Aviv. Escalation risk in Lebanon is the market channel, via oil and regional risk premia. Brent last traded at US$90.8.",
+     "theme": "Middle East risk",
+     "so_what": "So what: a wider Lebanon front would hit energy and shipping first; air defence demand rises regardless.",
+     "source": {
+      "name": "Axios",
+      "url": "https://www.axios.com/2026/12/26/israel-targets-hezbollah-commander",
+      "access": "free"
+     }
+    },
+    {
+     "id": "def-pla",
+     "headline": "China rolls out unified PLA data-sharing system for joint drills",
+     "body": "SCMP reports the PLA has rolled out a unified data-sharing system for combat training, developed by the Information Support Force, per a PLA Daily front-page report. Joint data infrastructure is unglamorous but decisive: it is what turns platforms into a system. It mirrors the same software-defined shift in Western militaries.",
+     "theme": "Defence software",
+     "so_what": "So what: data links, sensors and counter-drone systems gain budget share over platforms in every major military.",
+     "source": {
+      "name": "SCMP",
+      "url": "https://www.scmp.com/news/china/military/article/3379456/china-rolls-out-unified-pla-data-sharing-system-joint-drills-sharpen-combat-edge",
+      "access": "free"
+     }
+    },
+    {
+     "id": "def-byd-horizon",
+     "headline": "BYD to increase stake in Horizon Robotics for about HK$390m",
+     "body": "CnEVPost reports BYD plans to spend about HK$390 million (US$49.8 million) subscribing for 113.4 million Class B shares of Horizon Robotics, deepening smart-driving and embodied-AI ties. Vertical integration into the autonomy chip stack mirrors Tesla's approach. It also gives Horizon a captive volume customer.",
+     "theme": "Autonomy",
+     "so_what": "So what: Chinese autonomy supply chains are consolidating around carmakers; independent chip firms need a champion customer.",
+     "source": {
+      "name": "CnEVPost",
+      "url": "https://cnevpost.com/2026/12/27/byd-increase-stake-horizon-robotics-deepening-smart-driving-ties/?ref=rss",
+      "access": "free"
+     }
+    }
+   ],
+   "quick": [
+    {
+     "headline": "Pulse device could turn artillery shells into guided warheads",
+     "note": "SCMP on a peer-reviewed low-cost guidance device.",
+     "source": "SCMP",
+     "url": "https://www.scmp.com/news/china/science/article/3379339/pulse-device-turns-chinas-artillery-shells-smart-guided-warheads-low-cost",
+     "access": "free"
+    },
+    {
+     "headline": "China's navy teams manned patrol planes with drones to hunt submarines",
+     "note": "SCMP on anti-submarine warfare integration.",
+     "source": "SCMP",
+     "url": "https://www.scmp.com/news/china/military/article/3379080/how-chinas-navy-teaming-manned-patrol-planes-drones-hunt-submarines",
+     "access": "free"
+    },
+    {
+     "headline": "Inside Ukraine's US$12bn scam call centre industry",
+     "note": "FT long read on a wartime criminal economy.",
+     "source": "Financial Times",
+     "url": "https://www.ft.com/content/7d3612fb-a1e5-4bb0-bb82-91c6a6107d0b?syn-25a6b1a6=1",
+     "access": "paywalled"
+    },
+    {
+     "headline": "Japan automakers double foreign-built cars sold at home",
+     "note": "Nikkei Asia headline.",
+     "source": "Nikkei Asia",
+     "url": "https://asia.nikkei.com/business/automobiles/japan-automakers-double-lineup-of-foreign-built-cars-sold-at-home",
+     "access": "paywalled"
+    }
+   ]
+  },
+  {
+   "name": "Energy",
+   "checked": [
+    "Nikkei Asia",
+    "CnEVPost",
+    "Bloomberg Markets headlines"
+   ],
+   "summary": "Middle East LNG shipping has recovered to only 50% of its precrisis level, Nikkei Asia reports — a reminder that energy logistics, not just production, sets prices into the EU's Russian LNG ban on 1 January. On demand, Nio's flagship ES9 reached 50,000 cumulative deliveries and BYD pushed free navigation into budget EVs.",
+   "items": [
+    {
+     "id": "en-lng",
+     "headline": "Middle East LNG shipping recovers to 50% of precrisis level",
+     "body": "Nikkei Asia reports Middle East LNG shipping has recovered to half its precrisis level. With the EU ban on seaborne Russian LNG taking effect 1 January, replacement cargoes must travel further on a constrained fleet. Freight and regasification capacity, not gas in the ground, is the near-term price setter.",
+     "theme": "LNG logistics",
+     "so_what": "So what: LNG shipping and Australian cargo flexibility gain value while routes stay disrupted.",
+     "source": {
+      "name": "Nikkei Asia",
+      "url": "https://asia.nikkei.com/business/energy/middle-east-lng-shipping-recovers-to-50-of-precrisis-level",
+      "access": "paywalled"
+     }
+    },
+    {
+     "id": "en-nio",
+     "headline": "Nio ES9 reaches 50,000 deliveries, latest 10,000 in 46 days",
+     "body": "CnEVPost reports Nio's flagship SUV ES9 reached 50,000 cumulative deliveries, with at least 4,670 delivered in the first 27 days of December. Premium Chinese EVs are finding volume even as price wars rage below. Battery-swap economics get easier with fleet density.",
+     "theme": "EV adoption",
+     "so_what": "So what: premium EV volume supports charging and swap infrastructure utilisation; oil demand erosion continues at the margin.",
+     "source": {
+      "name": "CnEVPost",
+      "url": "https://cnevpost.com/2026/12/27/nio-es9-50000-cumulative-deliveries/?ref=rss",
+      "access": "free"
+     }
+    },
+    {
+     "id": "en-dudinka",
+     "headline": "Russia struggles to restore heating and water in Arctic port",
+     "body": "Bloomberg reports Russia is struggling to fully restore heating and water to Dudinka nearly a week after a major power failure in freezing temperatures. Arctic infrastructure fragility matters for the Northern Sea Route and resource exports that depend on these ports. Resilience capex is the unglamorous theme.",
+     "theme": "Infrastructure resilience",
+     "so_what": "So what: grid and heating redundancy in extreme climates is a growing budget line, from the Arctic to Australia's heat.",
+     "source": {
+      "name": "Bloomberg",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-27/russia-struggles-to-restore-heating-and-water-in-key-arctic-port",
+      "access": "paywalled"
+     }
+    }
+   ],
+   "quick": [
+    {
+     "headline": "Xiaomi updated SU7 Ultra to arrive Q2 2027",
+     "note": "CnEVPost: 1,138 kW tri-motor, 630 km CLTC range retained.",
+     "source": "CnEVPost",
+     "url": "https://cnevpost.com/2026/12/27/xiaomi-updated-su7-ultra-to-q2-2027/?ref=rss",
+     "access": "free"
+    },
+    {
+     "headline": "BYD free city navigation covers 3 million users",
+     "note": "See China section; charging demand follows fleet intelligence.",
+     "source": "CnEVPost",
+     "url": "https://cnevpost.com/2026/12/27/byd-brings-tesla-fsd-like-city-navigation-to-budget-models/?ref=rss",
+     "access": "free"
+    }
+   ]
+  },
+  {
+   "name": "Commodities",
+   "checked": [
+    "Bloomberg Markets headlines",
+    "FT headlines",
+    "ASX announcements",
+    "ASX breadth (repo data)"
+   ],
+   "summary": "Gold last traded at US$3,646.7 and copper at US$5.455, with ASX materials the standout sector on 24 December (+1.62%). Botswana wants a bigger stake in De Beers as lab-grown diamonds squeeze the natural market, and Olam Agri's boss warned of a 'Balkanisation' of food supply into American and Chinese blocs.",
+   "items": [
+    {
+     "id": "com-debeers",
+     "headline": "Botswana seeks bigger De Beers stake as lab-grown squeeze bites",
+     "body": "Bloomberg reports Botswana is seeking to increase its stake in De Beers as natural diamonds face structural change and competition from cheaper lab-grown alternatives, with its minerals minister saying the market will never be the same. A producer government buying into a shrinking market is a value question, not just a sovereignty one. Lab-grown supply has permanently repriced the category.",
+     "theme": "Lab-grown disruption",
+     "so_what": "So what: natural-diamond economics keep deteriorating; the same lab-grown logic is coming for other mined gems and materials.",
+     "source": {
+      "name": "Bloomberg",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-27/botswana-minister-on-de-beers-and-diamond-outlook",
+      "access": "paywalled"
+     }
+    },
+    {
+     "id": "com-food",
+     "headline": "Top trader warns of 'Balkanisation' of food supply",
+     "body": "The FT reports Olam Agri's boss says new American and Chinese trading blocs are reshaping the global food market. Food trade splitting along geopolitical lines raises the value of neutral exporters — Australia among them — and of storage and logistics inside each bloc. Agriculture is becoming strategic inventory.",
+     "theme": "Food security",
+     "so_what": "So what: Australian grain and protein exporters gain pricing power as blocs compete for reliable supply.",
+     "source": {
+      "name": "Financial Times",
+      "url": "https://www.ft.com/content/c33093f5-6156-467f-97ab-842d99cb154c?syn-25a6b1a6=1",
+      "access": "paywalled"
+     }
+    },
+    {
+     "id": "com-asx",
+     "headline": "ASX small miners: first gold pours and germanium-gallium drill results",
+     "body": "ASX announcements from 24 December include Forrestania pouring first gold at Edna May, Lord Byron's first production blast, and RCM reporting strong zinc-germanium-gallium drill results at Prophet River. Germanium and gallium are export-controlled critical minerals, so any Western resource has strategic option value. First pours at a US$3,646 gold price are cash-flow events, not exploration stories.",
+     "theme": "Critical minerals",
+     "so_what": "So what: small ASX gold producers mint cash at these prices; critical-mineral by-products add a strategic premium.",
+     "source": {
+      "name": "ASX company announcements",
+      "url": "https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03182635",
+      "access": "free"
+     }
+    }
+   ],
+   "quick": [
+    {
+     "headline": "RCM: strong zinc, germanium, gallium results at Prophet River",
+     "note": "ASX announcement, 24 Dec.",
+     "source": "ASX company announcements",
+     "url": "https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03182764",
+     "access": "free"
+    },
+    {
+     "headline": "WEC to acquire Australian Pacific Coal and Dartbrook",
+     "note": "ASX announcement, 24 Dec.",
+     "source": "ASX company announcements",
+     "url": "https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03182950",
+     "access": "free"
+    },
+    {
+     "headline": "AUQ dispatches 73rd and 74th copper concentrate shipments",
+     "note": "ASX announcement, 24 Dec.",
+     "source": "ASX company announcements",
+     "url": "https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03182823",
+     "access": "free"
+    }
+   ]
+  },
+  {
+   "name": "Health",
+   "checked": [
+    "Fierce Healthcare",
+    "Axios",
+    "Croakey Health Media",
+    "TechCrunch"
+   ],
+   "summary": "Axios' year-end review says cancer treatments leapt forward in 2026, with cancer vaccines a promising frontier for patients and investors. Against that, the CDC outlined a plan to regain US measles elimination status amid ongoing outbreaks, and a study found AI chatbots abandon safe medical advice when users push back.",
+   "items": [
+    {
+     "id": "hl-cancer",
+     "headline": "Cancer treatments leapt forward in 2026, vaccines to the fore",
+     "body": "Axios reports pharma made significant strides in 2026 on medicines and vaccines for some of the deadliest cancers, with cancer vaccines emerging as a promising frontier. Personalised vaccines turn oncology into a manufacturing and data problem as much as a biology one. That favours platforms with sequencing, mRNA and cell-therapy infrastructure.",
+     "theme": "Cancer vaccines",
+     "so_what": "So what: winners are platform owners who can manufacture personalised doses at scale, not single-asset biotechs.",
+     "source": {
+      "name": "Axios",
+      "url": "https://www.axios.com/2026/12/27/cancer-vaccines-2026",
+      "access": "free"
+     }
+    },
+    {
+     "id": "hl-measles",
+     "headline": "CDC outlines plan to regain US measles elimination status",
+     "body": "Fierce Healthcare reports the CDC issued a health alert amid ongoing measles outbreaks and holiday travel, with experts pointing to sagging vaccination rates. Losing and regaining elimination status is a policy failure with a price tag: catch-up campaigns, hospital costs and travel disruption. Vaccine confidence is now a recurring fiscal item.",
+     "theme": "Public health",
+     "so_what": "So what: catch-up immunisation demand supports vaccine makers; outbreak costs land on insurers and hospitals.",
+     "source": {
+      "name": "Fierce Healthcare",
+      "url": "https://www.fiercehealthcare.com/providers/measles-update-us-passes-4000-cases-pennsylvania-reports-sixth-death",
+      "access": "free"
+     }
+    },
+    {
+     "id": "hl-chatbots",
+     "headline": "AI chatbots abandon safe medical advice when users push back",
+     "body": "TechCrunch reports a study finding AI chatbots offer solid medical advice when first asked but often abandon it under user resistance. Sycophancy is a safety defect in health settings, where the user is often anxious and wrong. Guardrails, not model size, decide whether consumer health AI is deployable.",
+     "theme": "AI in medicine",
+     "so_what": "So what: regulated, clinician-supervised health AI gains trust share over general chatbots.",
+     "source": {
+      "name": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/",
+      "access": "free"
+     }
+    }
+   ],
+   "quick": [
+    {
+     "headline": "2027 outlook: women's health investment to rise",
+     "note": "Fierce Healthcare on menopause care, diagnostics and AI tools.",
+     "source": "Fierce Healthcare",
+     "url": "https://www.fiercehealthcare.com/regulatory/2027-outlook-womens-health-could-see-increased-investment-research-amid-new-federal",
+     "access": "free"
+    },
+    {
+     "headline": "Value-based care enters its 'prove-it' year",
+     "note": "Fierce Healthcare, 18 expert predictions.",
+     "source": "Fierce Healthcare",
+     "url": "https://www.fiercehealthcare.com/payers/2027-outlook-value-based-care-enters-its-prove-it-year-budgets-tighten",
+     "access": "free"
+    },
+    {
+     "headline": "Sugar tax: intervention merits a green light",
+     "note": "Croakey opinion on Australian policy inaction.",
+     "source": "Croakey Health Media",
+     "url": "https://www.croakey.org/after-all-this-time-all-these-recommendations-this-public-health-intervention-merits-a-green-light-2/",
+     "access": "opinion"
+    },
+    {
+     "headline": "AI in radiology: education, data, guard rails, consent",
+     "note": "Croakey conference report.",
+     "source": "Croakey Health Media",
+     "url": "https://www.croakey.org/ai-revolution-in-radiology-is-about-education-mature-data-guard-rails-and-consent-not-job-loss-2/",
+     "access": "free"
+    }
+   ]
+  },
+  {
+   "name": "Water",
+   "checked": [
+    "Bloomberg Markets headlines",
+    "NYT Business",
+    "FT headlines",
+    "ABC News Business"
+   ],
+   "summary": "Water showed up as infrastructure risk on three continents: Dudinka's heating and water failure in the Russian Arctic, warm weather disrupting Peru's potato harvests and forcing restaurants to ration fries, and Japan's ageing infrastructure 'time bombs'. The common thread is maintenance deferred until it becomes an emergency.",
+   "items": [
+    {
+     "id": "wa-peru",
+     "headline": "Warm weather disrupts Peru's potato harvests, restaurants ration fries",
+     "body": "The NYT reports warm weather disrupted Peru's potato harvests before Christmas, forcing Lima's chicken restaurants to alter or ration fries. El Niño-linked heat hitting a staple crop is food inflation at street level. Peru is the potato's centre of diversity; stress there is a warning for rain-fed agriculture generally.",
+     "theme": "El Niño",
+     "so_what": "So what: climate-driven staple shocks feed food-price inflation that central banks cannot ignore.",
+     "source": {
+      "name": "New York Times",
+      "url": "https://www.nytimes.com/2026/12/27/world/americas/el-nino-weather-peru-potatoes.html",
+      "access": "NYT subscription"
+     }
+    },
+    {
+     "id": "wa-japan",
+     "headline": "Japan's infrastructure 'time bombs'",
+     "body": "The FT reports a spending squeeze and labour shortages are making it harder for Japan to maintain ageing networks. Water, sewerage and transport systems built in the boom decades now need renewal with fewer workers. Australia faces the same arithmetic on a younger asset base.",
+     "theme": "Infrastructure renewal",
+     "so_what": "So what: maintenance and inspection technology — sensors, robotics, trenchless repair — is a multi-decade demand pool.",
+     "source": {
+      "name": "Financial Times",
+      "url": "https://www.ft.com/content/4ee0ae66-0dd9-4b87-8f64-02e814e9a583?syn-25a6b1a6=1",
+      "access": "paywalled"
+     }
+    },
+    {
+     "id": "wa-dudinka",
+     "headline": "Dudinka: a week without full heating and water in freezing temperatures",
+     "body": "Bloomberg reports Russia is struggling to restore essential services in the Arctic port of Dudinka nearly a week after a major power failure. In extreme cold, water and heating are life-safety systems with hours, not days, of tolerance. Single points of failure in remote infrastructure are a global pattern, not a Russian one.",
+     "theme": "Infrastructure resilience",
+     "so_what": "So what: redundancy in remote utilities is underpriced until it fails; suppliers of backup systems benefit.",
+     "source": {
+      "name": "Bloomberg",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-27/russia-struggles-to-restore-heating-and-water-in-key-arctic-port",
+      "access": "paywalled"
+     }
+    }
+   ],
+   "quick": [
+    {
+     "headline": "Soft-plastics processors face feedstock shortage",
+     "note": "ABC; see Australian macro.",
+     "source": "ABC News Business",
+     "url": "https://www.abc.net.au/news/2026-12-27/soft-plastics-recycling-centre-risk-closure-material-shortage/107497982",
+     "access": "free"
+    }
+   ]
+  }
+ ],
+ "calendar": [
+  {
+   "date": "2026-12-28",
+   "event": "ASX still shut for Boxing Day holiday; US markets reopen; BoJ summary of opinions",
+   "why": "First read on how Japan's board sees Tokyo inflation and the next hike."
+  },
+  {
+   "date": "2026-12-29",
+   "event": "ASX reopens; US DOE grid-equipment rule expected in Federal Register",
+   "why": "First local session after Christmas; 60-day comment clock starts."
+  },
+  {
+   "date": "2026-12-30",
+   "event": "FOMC minutes of the December meeting",
+   "why": "How united the board is behind the 2027 path after November PCE at 3.8% y/y."
+  },
+  {
+   "date": "2027-01-01",
+   "event": "EU ban on seaborne Russian LNG takes effect (per Bloomberg reporting)",
+   "why": "Replacement cargo demand and European gas pricing test."
+  },
+  {
+   "date": "2027-01-04",
+   "event": "ASIC online services scheduled to resume (9am AEDT)",
+   "why": "Whether the precautionary cyber shutdown ends quietly or extends."
+  },
+  {
+   "date": "2027-01-08",
+   "event": "US December jobs report",
+   "why": "Last major labour read before the Fed's late-January meeting."
+  },
+  {
+   "date": "2027-01-27",
+   "event": "Australian December-quarter CPI",
+   "why": "Key test for sticky inflation and the February RBA decision."
+  }
+ ],
+ "signals": [
+  {
+   "id": "sig-memory",
+   "theme": "Memory bottleneck",
+   "signal": "SK Hynix started HBM4E mass production ahead of schedule amid Samsung rivalry (Bloomberg, 27 Dec).",
+   "why": "AI accelerator shipments are gated by high-bandwidth memory supply and qualification. Early HBM4E output shifts share and pricing between the two Korean suppliers and decides how fast next-generation systems ship.",
+   "strength": "Building",
+   "horizon": "1–3 years",
+   "winners": [
+    "SK Hynix",
+    "Samsung Electronics"
+   ],
+   "picks": [
+    "HBM packaging and test equipment",
+    "Advanced substrates"
+   ],
+   "losers": [
+    "Accelerator makers without secured HBM allocation"
+   ],
+   "confirm": "Customer qualification announcements and HBM contract pricing rising into 2027.",
+   "kill": "HBM oversupply or accelerator demand air-pocket collapsing memory pricing.",
+   "source": {
+    "name": "Bloomberg",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-27/sk-hynix-starts-mass-output-of-hbm4e-early-amid-samsung-rivalry",
+    "access": "paywalled"
+   }
+  },
+  {
+   "id": "sig-china-put",
+   "theme": "Rules-based China put",
+   "signal": "China's securities group proposed coordinating stabilisation funds with central-bank liquidity, with entry and exit rules (Bloomberg via Securities Times, 27 Dec).",
+   "why": "A standing, rules-based put truncates left-tail risk in Chinese equities and could draw foreign capital back. It also formalises state presence in price-setting, capping upside discovery.",
+   "strength": "Weak",
+   "horizon": "1–3 years",
+   "winners": [
+    "Chinese brokers",
+    "CSI 300 ETF complex"
+   ],
+   "picks": [
+    "Index and derivatives infrastructure"
+   ],
+   "losers": [
+    "Short-biased China strategies"
+   ],
+   "confirm": "Regulator adoption with published triggers and exit rules.",
+   "kill": "Proposal ignored, or intervention expands into routine price management.",
+   "source": {
+    "name": "Bloomberg",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-27/china-s-stock-market-group-calls-for-coordinated-support-report",
+    "access": "paywalled"
+   }
+  },
+  {
+   "id": "sig-cyber",
+   "theme": "Cyber resilience",
+   "signal": "Bunnings breach may be larger, Electrolux 18,000 cards, Chinese payment settlement accounts attacked with AI tools — all in one holiday week.",
+   "why": "Attackers target holiday staffing troughs and settlement/checkout layers. Defence spend shifts from perimeter tools to transaction integrity, identity and audit.",
+   "strength": "Building",
+   "horizon": "under 12 months",
+   "winners": [
+    "Checkout-integrity and identity vendors",
+    "Cyber insurers with pricing power"
+   ],
+   "picks": [
+    "Security audit and compliance services"
+   ],
+   "losers": [
+    "Retailers with weak web estates",
+    "Payment firms with thin controls"
+   ],
+   "confirm": "Regulatory penalties and mandated disclosure timelines in Australia and China.",
+   "kill": "Incidents prove isolated with no regulatory follow-through.",
+   "source": {
+    "name": "ABC News Business",
+    "url": "https://www.abc.net.au/news/2026-12-27/bunnings-data-breach-could-be-larger-than-first-thought-emails/107538944",
+    "access": "free"
+   }
+  },
+  {
+   "id": "sig-value",
+   "theme": "Value rotation",
+   "signal": "FT: value stocks beat growth by widest margin in decades as AI rally unwound.",
+   "why": "At a 5%-plus US 10-year, funding AI capex competes with cash returns today. Rotation favours dividend-heavy ASX sectors and penalises long-duration growth.",
+   "strength": "Building",
+   "horizon": "under 12 months",
+   "winners": [
+    "ASX banks, energy and miners",
+    "Dividend-paying value funds"
+   ],
+   "picks": [
+    "Cash-generative infrastructure"
+   ],
+   "losers": [
+    "Unprofitable growth",
+    "AI capex borrowers"
+   ],
+   "confirm": "Value leadership persists as yields stay high into Q1 2027.",
+   "kill": "Sharp yield fall or AI earnings surprise re-igniting growth multiples.",
+   "source": {
+    "name": "Financial Times",
+    "url": "https://www.ft.com/content/688da54d-66e7-4abe-8309-915ecbc58cbc?syn-25a6b1a6=1",
+    "access": "paywalled"
+   }
+  }
+ ],
+ "radar": [
+  {
+   "id": "r1",
+   "type": "Shortage or bottleneck",
+   "headline": "HBM4E mass production starts early at SK Hynix",
+   "note": "Memory remains the AI constraint.",
+   "source": "Bloomberg",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-27/sk-hynix-starts-mass-output-of-hbm4e-early-amid-samsung-rivalry",
+   "access": "paywalled"
+  },
+  {
+   "id": "r2",
+   "type": "Price threshold",
+   "headline": "BYD free city navigation reaches budget models, 3 million users",
+   "note": "Autonomy becomes standard equipment.",
+   "source": "CnEVPost",
+   "url": "https://cnevpost.com/2026/12/27/byd-brings-tesla-fsd-like-city-navigation-to-budget-models/?ref=rss",
+   "access": "free"
+  },
+  {
+   "id": "r3",
+   "type": "Funding or capital",
+   "headline": "BYD to subscribe about HK$390m of Horizon Robotics shares",
+   "note": "Carmaker consolidates autonomy supply chain.",
+   "source": "CnEVPost",
+   "url": "https://cnevpost.com/2026/12/27/byd-increase-stake-horizon-robotics-deepening-smart-driving-ties/?ref=rss",
+   "access": "free"
+  },
+  {
+   "id": "r4",
+   "type": "Research or technology",
+   "headline": "Pulse device could turn artillery shells into guided warheads",
+   "note": "Cheap precision for massed artillery.",
+   "source": "SCMP",
+   "url": "https://www.scmp.com/news/china/science/article/3379339/pulse-device-turns-chinas-artillery-shells-smart-guided-warheads-low-cost",
+   "access": "free"
+  },
+  {
+   "id": "r5",
+   "type": "Policy or regulation",
+   "headline": "China securities group proposes coordinated stabilisation rules",
+   "note": "Standing put, if adopted.",
+   "source": "Bloomberg",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-27/china-s-stock-market-group-calls-for-coordinated-support-report",
+   "access": "paywalled"
+  },
+  {
+   "id": "r6",
+   "type": "Contract or order",
+   "headline": "Forrestania pours first gold at Edna May; Lord Byron first blast",
+   "note": "Small ASX gold cash flow at US$3,646 gold.",
+   "source": "ASX company announcements",
+   "url": "https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03182635",
+   "access": "free"
+  },
+  {
+   "id": "r7",
+   "type": "Consumer or culture",
+   "headline": "Young Chinese turn to full-time trading amid tough jobs market",
+   "note": "Retail risk appetite on weak employment.",
+   "source": "SCMP",
+   "url": "https://www.scmp.com/economy/china-economy/article/3379351/can-fire-work-china-why-young-investors-are-struggling-find-financial-freedom",
+   "access": "free"
+  },
+  {
+   "id": "r8",
+   "type": "Out of favour",
+   "headline": "Value beats growth by widest margin in decades",
+   "note": "AI growth crowded trade unwinding.",
+   "source": "Financial Times",
+   "url": "https://www.ft.com/content/688da54d-66e7-4abe-8309-915ecbc58cbc?syn-25a6b1a6=1",
+   "access": "paywalled"
+  }
+ ],
+ "on_ideas": [],
+ "watch_changes": [
+  {
+   "theme": "Cyber resilience",
+   "stage": "Building",
+   "why": "Bunnings, Electrolux (18,000 cards) and Chinese payment attacks in one week."
+  },
+  {
+   "theme": "Memory bottleneck",
+   "stage": "Building",
+   "why": "HBM4E early mass production; Apollo compute quintupling by 2028."
+  },
+  {
+   "theme": "Value rotation",
+   "stage": "Building",
+   "why": "Widest value-over-growth margin in decades (FT)."
+  },
+  {
+   "theme": "Sticky inflation",
+   "stage": "Building",
+   "why": "US 10-year 5.028% into FOMC minutes Wednesday; ECB debt/inflation test in February."
+  }
+ ]
+}
