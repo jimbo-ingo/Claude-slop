@@ -1,0 +1,982 @@
+{
+ "date": "2026-12-29",
+ "generated_at": "29 Dec 2026, 6:30am AEDT",
+ "topline": [
+  "The US struck Cuba overnight Monday (Sydney time) — F-35s hit a Havana military facility and naval shipyard Trump says housed attack drones; Cuba severed diplomatic relations, the dollar firmed and US futures fell in thin holiday trade.",
+  "Singapore charged Megaspeed over 576 Nvidia-chip servers worth US$161.84m, the first criminal case in the chip-smuggling chain, even as Trump refuses to sign — but won't veto — Congress's China chip export bill.",
+  "China's infrastructure investment fell 6% in the first 11 months of 2026, on course for its first annual decline in the series, leaving growth leaning on a near-US$1.2tn goods trade surplus; the ASX reopens today after the Christmas break."
+ ],
+ "coverage": {
+  "sources_ok": 137,
+  "sources_missed": [
+   "ABS media releases",
+   "Matt Levine, Money Stuff",
+   "Fierce Biotech",
+   "The Robot Report"
+  ]
+ },
+ "sections": [
+  {
+   "name": "Australian macro",
+   "summary": "The ASX reopens today after the Christmas and Boxing Day shutdown, last closing Christmas Eve at 9,026.9, and must absorb Monday's Cuba strike and chip-export headlines in one session. Domestically the news was structural rather than cyclical: the Darwin port arbitration moved to Washington with a two-year horizon, and nine David Jones stores traded for the last time. No RBA or ABS release landed; the ABS feed was again unreachable in the sweep.",
+   "checked": [
+    "ABC News Business",
+    "ASX announcements",
+    "RBA (no new release in sweep)",
+    "ABS (sweep error; no new release found)"
+   ],
+   "items": [
+    {
+     "id": "au-darwin",
+     "headline": "Darwin port fight heads to Washington, could run to late 2028",
+     "body": "ABC reports Landbridge's investor-state challenge over the Port of Darwin will be heard at the World Bank's ICSID headquarters in Washington DC, with the tribunal confirming availability over the next 24 months. Each side has paid US$200,000 (about A$307,000) in initial advances, and Landbridge is seeking to block compulsory acquisition while the case runs — which could push any return to Australian hands past the 2028 federal election. Prime Minister Albanese says the commitment to take the port back is constant.",
+     "theme": "Critical infrastructure sovereignty",
+     "so_what": "So what: investor-state arbitration is now the binding constraint on a flagship sovereignty pledge; watch whether provisional measures freeze acquisition, and what that precedent means for other foreign-held strategic assets.",
+     "source": {
+      "name": "ABC News Business",
+      "url": "https://www.abc.net.au/news/2026-12-28/darwin-port-landbridge-legal-fight-washington-dc-albanese/107540248",
+      "access": "free"
+     }
+    },
+    {
+     "id": "au-david-jones",
+     "headline": "Nine David Jones stores trade for the last time",
+     "body": "Nine stores — including Warringah Mall, Highpoint, Sunshine Plaza and Hay Street Mall — opened for the last time on Monday as the 188-year-old chain, in administration since November, works through a plan to close 23 of its stores. AAP puts expected job losses at more than 2,000, up from an initial 1,700. Administrators are still seeking a buyer to keep the brand alive.",
+     "theme": "Department-store decline",
+     "so_what": "So what: anchor-tenant shrinkage is a landlord story as much as a retail one — shopping-centre owners must backfill large boxes in a weak discretionary market.",
+     "source": {
+      "name": "ABC News Business",
+      "url": "https://www.abc.net.au/news/2026-12-28/david-jones-closes-stores-for-the-last-time/107540098",
+      "access": "free"
+     }
+    },
+    {
+     "id": "au-asx-reopen",
+     "headline": "ASX reopens today; Christmas Eve close was 9,026.9",
+     "body": "Normal trading resumes today after the Christmas and Boxing Day holidays, with an early close on Thursday 31 December. The market data file in the repo was fetched Monday lunchtime Sydney time, before the US Monday session, so it still shows the ASX 200 at 9,026.9, AUD/USD 0.6515 and the AU 10-year at 4.809%. Monday's overseas moves — a firmer dollar, softer US futures after the Cuba strike — land on local prices at today's open.",
+     "theme": "Sticky inflation",
+     "so_what": "So what: thin year-end liquidity plus two sessions of offshore news is a recipe for exaggerated opening moves; the December-quarter CPI on 27 January remains the real local catalyst.",
+     "source": {
+      "name": "ABC News Business",
+      "url": "https://www.abc.net.au/news/2026-12-28/finance-report-281226/107541308",
+      "access": "free"
+     }
+    }
+   ],
+   "quick": [
+    {
+     "headline": "Airnorth cancels multiple flights as engineers take protected action",
+     "note": "Northern Territory connectivity is the pressure point.",
+     "source": "ABC News Business",
+     "url": "https://www.abc.net.au/news/2026-12-28/airnorth-cancels-nt-flights-amid-engineers-industrial-action/107540870",
+     "access": "free"
+    },
+    {
+     "headline": "Protesters rally against Tasmanian salmon farms using antibiotics",
+     "note": "Florfenicol use is the flashpoint for the aquaculture sector.",
+     "source": "ABC News Business",
+     "url": "https://www.abc.net.au/news/2026-12-28/tasmanians-protest-florfenicol-use-in-state-waters/107540170",
+     "access": "free"
+    }
+   ]
+  },
+  {
+   "name": "US macro",
+   "summary": "Geopolitics, not data, set the tone: the Cuba strike lifted the dollar, knocked US equity futures and pushed gold down about 1% in thin trade, while markets price an 85% chance of a January Fed hike ahead of Wednesday's FOMC minutes. The US 10-year sits at 5.028% in the repo data. Trump also escalated trade-policy uncertainty by refusing to sign the China chip bill while letting it become law.",
+   "checked": [
+    "Bloomberg Markets headlines",
+    "FT headlines",
+    "Axios",
+    "NYT Business",
+    "Economic Times (India) markets"
+   ],
+   "items": [
+    {
+     "id": "us-cuba-markets",
+     "headline": "Dollar gains, futures fall as US hits Cuba",
+     "body": "Bloomberg's markets wrap reports US equity futures declined and the dollar gained after the precision strike on Cuba, ratcheting up geopolitical tension at the start of the last trading week of the year. Gold fell in line with equities under a stronger dollar, and the yen slid toward 163 per dollar — its weakest since July, when authorities intervened. Thin holiday liquidity is amplifying every move.",
+     "theme": "Geopolitical risk premium",
+     "so_what": "So what: the haven bid went to the dollar, not gold — a sign the market reads this as US-strength escalation rather than systemic crisis; a Cuban or proxy response would change that read fast.",
+     "source": {
+      "name": "Bloomberg Markets headlines",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-27/asian-stocks-set-for-cautious-start-bitcoin-gains-markets-wrap",
+      "access": "paywalled"
+     }
+    },
+    {
+     "id": "us-fed-hike",
+     "headline": "Markets price 85% chance of January Fed hike; gold slides",
+     "body": "Gold fell in Asian trade on Monday as inflation-fuelled expectations of further Fed tightening built ahead of Wednesday's FOMC minutes, with markets assigning an 85% probability to a January increase. Bullion has fallen for three weeks and is down more than 16% this year, approaching its worst annual loss in over a decade. The dollar index held near 106.13, heading for the euro's worst year since 2015.",
+     "theme": "Sticky inflation",
+     "so_what": "So what: a hiking Fed with the 10-year above 5% is the central macro fact for 2027 positioning — duration and gold both stay under pressure until the minutes or jobs data break the narrative.",
+     "source": {
+      "name": "Economic Times (India) markets",
+      "url": "https://economictimes.indiatimes.com/markets/commodities/news/gold-slips-as-fed-rate-hike-bets-dampen-appeal/articleshow/137094790.cms",
+      "access": "free"
+     }
+    },
+    {
+     "id": "us-chip-bill",
+     "headline": "Trump won't sign China chip bill, but will let it become law",
+     "body": "President Trump said on Sunday he will not sign Congress's China chip export-control legislation — calling it misguided and dangerous — but will not veto it either, so it still becomes law. A White House message to Republican members warned the restrictions could make a Chinese attack on Taiwan inevitable and risk a wider war. The reversal, days after he pledged to sign, leaves export-control policy formally tightening while the executive signals it wants room to deal.",
+     "theme": "Chip export controls",
+     "so_what": "So what: law and enforcement are diverging — chipmakers face statutory curbs with uncertain implementation, which is worse for planning than either clear regime.",
+     "source": {
+      "name": "Axios",
+      "url": "https://www.axios.com/2026/12/27/trump-chip-exports-china-bill",
+      "access": "free"
+     }
+    }
+   ],
+   "quick": [
+    {
+     "headline": "Trump wants to stop Americans sending money to Somalia",
+     "note": "Remittance channels are the next pressure point.",
+     "source": "Axios",
+     "url": "https://www.axios.com/2026/12/27/trump-somalia-remittances-ban-terrorism",
+     "access": "free"
+    },
+    {
+     "headline": "Vance and Bessent told Iran direct talks needed to avoid escalation",
+     "note": "Axios obtained the written message sent earlier this month.",
+     "source": "Axios",
+     "url": "https://www.axios.com/2026/12/27/vance-bessent-iran-direct-talks",
+     "access": "free"
+    },
+    {
+     "headline": "America the unexceptional",
+     "note": "FT argues the things that made the US unique are slowly changing.",
+     "source": "FT headlines",
+     "url": "https://www.ft.com/content/6015468c-ddd6-43ee-bc3d-a8e295a094fa?syn-25a6b1a6=1",
+     "access": "paywalled"
+    }
+   ]
+  },
+  {
+   "name": "China macro and politics",
+   "summary": "Two stories define the China read: investment keeps shrinking while exports carry growth, and the state is tightening control over both AI and bond-market behaviour. Infrastructure investment is on course for its first annual fall in the current series, the central bank warned against irrational bond trading as yields hit record lows, and the legislature takes up a draft AI law this week. Chip self-sufficiency got a fresh push as DeepSeek and Moonshot adopt Huawei silicon.",
+   "checked": [
+    "FT headlines",
+    "SCMP China economy",
+    "SCMP China politics",
+    "The Information",
+    "Nikkei Asia",
+    "CnEVPost"
+   ],
+   "items": [
+    {
+     "id": "cn-infra",
+     "headline": "China puts brakes on infrastructure splurge as exports carry growth",
+     "body": "Infrastructure investment fell 6% year on year in the first 11 months of 2026, the FT reports from National Bureau of Statistics data, putting it on course for its first annual decline in the current series after rising 0.6% in 2025. Overall fixed-asset investment is down 8.9% over the same period, while the goods trade surplus has soared to nearly US$1.2tn. Macquarie's Larry Hu notes strong exports give Beijing room to discipline local-government projects — and that infrastructure could reaccelerate in 2027 if exports slow. No verified archived copy of the FT piece was found; the original is linked.",
+     "theme": "China export dependence",
+     "so_what": "So what: less Chinese concrete means less structural demand for Australian bulk commodities, while the export surplus exports deflation and protectionism in equal measure.",
+     "source": {
+      "name": "FT headlines",
+      "url": "https://www.ft.com/content/992fce09-dec7-4c4d-83ca-2202b2c031af?syn-25a6b1a6=1",
+      "access": "paywalled"
+     }
+    },
+    {
+     "id": "cn-pboc-bonds",
+     "headline": "PBoC warns over irrational bond trading as yields hit record low",
+     "body": "The People's Bank of China sharpened its warning against irrational trading in the bond market at its latest policy meeting after government yields hit a record low, SCMP reports. The central bank says it will assess bond conditions from a macroprudential perspective. A record-low yield alongside shrinking investment is the market pricing weak domestic demand more aggressively than policymakers want.",
+     "theme": "China deflation risk",
+     "so_what": "So what: Beijing is fighting the bond market's deflation signal — if yields stay pinned, the yuan and bank margins absorb the pressure instead.",
+     "source": {
+      "name": "SCMP China economy",
+      "url": "https://www.scmp.com/economy/china-economy/article/3379521/chinas-central-bank-warns-investors-over-irrational-bond-trading-yields-hit-new-low",
+      "access": "free"
+     }
+    },
+    {
+     "id": "cn-ai-law",
+     "headline": "China's legislature reviews draft AI law",
+     "body": "China's National People's Congress will review a draft artificial intelligence law this week, Xinhua reported via The Information. The bill introduces a tiered governance system with special provisions for critical AI technologies. Beijing is codifying AI control at the same moment Washington tightens chip access — regulation and self-sufficiency advancing together.",
+     "theme": "AI regulation",
+     "so_what": "So what: a tiered AI law creates compliance moats for large Chinese platforms and a template other states may copy; foreign model access gets harder, not easier.",
+     "source": {
+      "name": "The Information",
+      "url": "https://www.theinformation.com/briefings/chinas-legislature-reviews-draft-ai-law",
+      "access": "paywalled"
+     }
+    }
+   ],
+   "quick": [
+    {
+     "headline": "China's DeepSeek and Moonshot AI adopt Huawei chips to cut Nvidia reliance",
+     "note": "Domestic silicon substitution is moving from fallback to default.",
+     "source": "Nikkei Asia",
+     "url": "https://asia.nikkei.com/business/technology/artificial-intelligence/china-s-deepseek-moonshot-ai-adopt-huawei-chips-to-cut-nvidia-reliance",
+     "access": "paywalled"
+    },
+    {
+     "headline": "China tightens year-end tax scrutiny over outdated incentives and online revenue",
+     "note": "Retrospective tax collection is reaching liquidated investment firms.",
+     "source": "SCMP China economy",
+     "url": "https://www.scmp.com/economy/china-economy/article/3378287/china-tightens-year-end-tax-scrutiny-over-outdated-incentives-and-online-revenue",
+     "access": "free"
+    },
+    {
+     "headline": "China's local SOE bond yields near two-year high",
+     "note": "Local-government credit stress contrasts with record-low sovereign yields.",
+     "source": "Nikkei Asia",
+     "url": "https://asia.nikkei.com/business/markets/china-debt-crunch/china-s-local-soe-bond-yields-near-two-year-high",
+     "access": "paywalled"
+    },
+    {
+     "headline": "SCMP Plus year in review: four Trump–Xi meetings anchored 2026",
+     "note": "A fragile Busan trade truce held; hard issues were deferred.",
+     "source": "SCMP China politics",
+     "url": "https://www.scmp.com/plus/news/china/diplomacy/article/3379535/scmp-plus-year-review-2026-us-china-relations",
+     "access": "free"
+    }
+   ]
+  },
+  {
+   "name": "Global macro",
+   "summary": "The yen is the global pressure gauge, sliding toward 163 per dollar in thin trade with intervention watch back on, while the euro heads for its worst year since 2015. India's record IPO year and fading equity winning streak show how uneven the AI-era rotation has been across Asia. Japan's politics added noise, with the education minister resigning in a fresh blow to the Takaichi cabinet.",
+   "checked": [
+    "Bloomberg Markets headlines",
+    "Economic Times (India) markets",
+    "Bank of Japan what's new",
+    "Nikkei Asia",
+    "FT headlines"
+   ],
+   "items": [
+    {
+     "id": "gl-yen",
+     "headline": "Yen slides toward 163, weakest since July intervention",
+     "body": "The yen slid to its weakest level since July — when Japanese and US authorities stepped in to support it — as thin year-end liquidity exacerbated moves and investors stayed on alert for official intervention, Bloomberg reports. The Bank of Japan published its summary of opinions from the 17–18 December meeting on Monday. With the Fed priced to hike in January, the rate gap keeps pulling the yen weaker.",
+     "theme": "Yen intervention risk",
+     "so_what": "So what: intervention risk is now a live tail for carry trades; a disorderly yen move is the fastest route from holiday quiet to January volatility.",
+     "source": {
+      "name": "Bloomberg Markets headlines",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-28/japanese-yen-slides-to-weakest-since-july-thin-holiday-trading",
+      "access": "paywalled"
+     }
+    },
+    {
+     "id": "gl-india-ipo",
+     "headline": "India IPO mobilisation hits record Rs 1.97 lakh crore in 2026",
+     "body": "India's primary market raised a record Rs 1.97 lakh crore through 138 IPOs in 2026, with a further Rs 3.56 lakh crore pipeline for 2027, the Economic Times reports. Jio Platforms and the NSE accounted for Rs 52,782 crore of the total. The record issuance sits awkwardly against a secondary market whose decade-long winning streak is at risk as the AI hedge fades.",
+     "theme": "India capital formation",
+     "so_what": "So what: record supply meeting fading foreign demand is a classic late-cycle tell — 2027's pipeline will test domestic absorption capacity.",
+     "source": {
+      "name": "Economic Times (India) markets",
+      "url": "https://economictimes.indiatimes.com/markets/ipos/fpos/ipo-mobilisation-hits-record-rs-1-97-lakh-cr-in-2026-rs-3-56-lakh-cr-in-pipeline-for-2027/articleshow/137098601.cms",
+      "access": "free"
+     }
+    },
+    {
+     "id": "gl-india-stocks",
+     "headline": "India's decade-long winning run at risk as AI hedge fades",
+     "body": "Indian equities fell in December, putting a decade-long annual winning streak at risk, as concerns over software exporters, dollar strength and the semiconductor cycle weighed, Bloomberg reports. Foreign investors have been sellers into year-end. India was the AI-scarcity hedge; with AI supply chains repricing, that premium is leaking.",
+     "theme": "Value rotation",
+     "so_what": "So what: if India's streak breaks, EM allocation rotates toward cheaper North Asia — relevant for ASX-listed Asia exposures and the AUD cross.",
+     "source": {
+      "name": "Bloomberg Markets headlines",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-28/india-s-decade-long-stock-winning-run-at-risk-as-ai-hedge-fades",
+      "access": "paywalled"
+     }
+    }
+   ],
+   "quick": [
+    {
+     "headline": "Euro set for worst year since 2015; yen on intervention watch",
+     "note": "Dollar index at 106.13 with Fed hikes priced.",
+     "source": "Economic Times (India) markets",
+     "url": "https://economictimes.indiatimes.com/markets/forex/euro-set-for-worst-year-since-2015-yen-on-intervention-watch/articleshow/137094842.cms",
+     "access": "free"
+    },
+    {
+     "headline": "Japan education minister resigns, second to quit Takaichi cabinet",
+     "note": "Fundraising scandal keeps delaying the legislative agenda.",
+     "source": "Nikkei Asia",
+     "url": "https://asia.nikkei.com/politics/japan-education-minister-resigns-second-to-quit-takaichi-cabinet",
+     "access": "paywalled"
+    },
+    {
+     "headline": "Bangladesh's Sheikh Hasina blocked after attempting return from India",
+     "note": "Former PM vows to try again next month despite a death sentence.",
+     "source": "FT headlines",
+     "url": "https://www.ft.com/content/ce88ac63-65c9-454a-8104-867a8dd953ef?syn-25a6b1a6=1",
+     "access": "paywalled"
+    },
+    {
+     "headline": "MTN to pay US$540m for additional spectrum in Nigeria",
+     "note": "Africa's biggest carrier expands capacity in its largest market.",
+     "source": "Bloomberg Markets headlines",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-28/mtn-to-pay-540-million-for-additional-spectrum-in-nigeria",
+     "access": "paywalled"
+    }
+   ]
+  },
+  {
+   "name": "Tech and AI",
+   "summary": "Enforcement caught up with chip smuggling: Singapore brought the first criminal charges in the Megaspeed case, covering 576 Nvidia-chip servers worth US$161.84m. At the same time Google is guardrailing Gemini against cryptography-breaking, Hong Kong's IPO rush is crowded with AI supply-chain names, and the public backlash against data centres became a defining 2026 story. The bottleneck is shifting from chips to permission — legal, political and electrical.",
+   "checked": [
+    "NYT Business",
+    "The Information",
+    "TechCrunch",
+    "Bloomberg Technology headlines",
+    "Canary Media",
+    "DatacenterDynamics"
+   ],
+   "items": [
+    {
+     "id": "tech-megaspeed",
+     "headline": "Singapore charges Megaspeed in Nvidia chip diversion case",
+     "body": "Singapore has charged Megaspeed with conspiring to transfer 576 servers containing Nvidia chips worth US$161.84m, the NYT reports — the first criminal action against a cloud group suspected of aiding smuggling to China. The city-state is under pressure to show it is not a conduit for advanced American technology. Megaspeed has until February before the next hearing after an eight-week extension.",
+     "theme": "Chip export controls",
+     "so_what": "So what: criminal liability, not just entity lists, now prices the grey channel — expect compliance costs and rerouting through harder-to-police jurisdictions.",
+     "source": {
+      "name": "NYT Business",
+      "url": "https://www.nytimes.com/2026/12/28/business/singapore-megaspeed-charges.html",
+      "access": "NYT subscription"
+     }
+    },
+    {
+     "id": "tech-gemini-crypto",
+     "headline": "Google guardrails Gemini against breaking encryption",
+     "body": "Google DeepMind is rolling out safeguards on its latest Gemini models, Carbon and Neon, to stop users employing them to break widely used encryption, and will update its prohibited-use policy to say so explicitly, TechCrunch and The Information report. The move follows December warnings from US agencies that frontier AI discoveries affect current cryptographic systems. Capability restriction is becoming a product feature.",
+     "theme": "Post-quantum security",
+     "so_what": "So what: if frontier models must be fenced from cryptanalysis, the post-quantum upgrade cycle stops being theoretical — see Thales in Defence.",
+     "source": {
+      "name": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
+      "access": "free"
+     }
+    },
+    {
+     "id": "tech-datacentre-backlash",
+     "headline": "In 2026, Americans soured on data centres",
+     "body": "Canary Media's year-in-review argues data centres lost the 2026 popularity contest badly, with public backlash over energy demand set to influence the scale and siting of the AI buildout. Google DeepMind separately launched two machine-learning models to relieve grid congestion for operators, though they are not yet deployed in live operations. Compute growth now negotiates with communities and grids, not just chip supply.",
+     "theme": "Grid bottleneck",
+     "so_what": "So what: permitting and power, not GPUs, set the marginal pace of AI capex — grid software and flexible load become the picks and shovels.",
+     "source": {
+      "name": "Canary Media",
+      "url": "https://www.canarymedia.com/articles/data-centers/americans-soured-on-data-centers",
+      "access": "free"
+     }
+    }
+   ],
+   "quick": [
+    {
+     "headline": "AI supply-chain firms crowd Hong Kong's year-end IPO rush",
+     "note": "Alkaidsemi and XTX lead a blowout year for Hong Kong listings.",
+     "source": "Bloomberg Technology headlines",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-28/ai-supply-chain-firms-crowd-hong-kong-s-year-end-ipo-rush",
+     "access": "paywalled"
+    },
+    {
+     "headline": "France's Mistral AI says it was hit by a November cyberattack",
+     "note": "Sandboxes were affected, the company said.",
+     "source": "Bloomberg Technology headlines",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-27/france-s-mistral-ai-suffered-cyberattack-in-november-afp-says",
+     "access": "paywalled"
+    },
+    {
+     "headline": "ByteDance bets on microdramas for its next global hit",
+     "note": "Serialised minute-long cliffhanger shows move from China to the world.",
+     "source": "The Information",
+     "url": "https://www.theinformation.com/articles/bytedance-bets-microdramas-next-global-hit",
+     "access": "paywalled"
+    },
+    {
+     "headline": "Google DeepMind launches ML models to relieve grid congestion",
+     "note": "Not yet deployed in live grid operations.",
+     "source": "DatacenterDynamics",
+     "url": "https://www.datacenterdynamics.com/en/news/google-deepmind-launches-two-ml-models-to-relieve-power-congestion-for-grid-operators/",
+     "access": "free"
+    }
+   ]
+  },
+  {
+   "name": "Defence, industry and geopolitics",
+   "summary": "The Cuba strike is the story: the first direct US attack on Cuba since the Bay of Pigs, justified as destroying an offensive drone and missile programme, answered by Havana severing diplomatic relations. Around it, the industrial signals kept building — humanoid robots racing for a battlefield edge, Thales pricing a multi-year quantum-safe encryption refresh, and Korea sweetening shipbuilding finance. Drones are now both the weapon and the casus belli.",
+   "checked": [
+    "NPR via WCMU",
+    "FT headlines",
+    "SCMP China politics",
+    "Bloomberg Technology headlines",
+    "Splash247 (shipping)",
+    "War on the Rocks"
+   ],
+   "items": [
+    {
+     "id": "def-cuba",
+     "headline": "US launches precision strikes on Cuba; Havana severs relations",
+     "body": "President Trump said the US military struck Cuba's attack-drone and missile programme, destroying a military facility and naval shipyard in the Port of Havana, with F-35s carrying out the attacks, NPR reports. Cuban President Díaz-Canel condemned the strike, said one person was injured, and denied Cuba has offensive weapons aimed at US territory; Havana ordered American diplomats to leave and severed diplomatic relations. Trump warned a much more powerful attack would follow any Cuban offensive move, while telling the WSJ further strikes were not expected.",
+     "theme": "Drone warfare",
+     "so_what": "So what: drone programmes are now sufficient pretext for strikes on sovereign territory — counter-drone, air defence and hardened infrastructure demand follows everywhere, including Australia's north.",
+     "source": {
+      "name": "NPR via WCMU",
+      "url": "https://www.wcmu.org/national-world-news/2026-12-28/u-s-launches-precision-strikes-on-cuba-and-says-more-action-is-possible",
+      "access": "free"
+     }
+    },
+    {
+     "id": "def-thales",
+     "headline": "Thales: quantum threat means years of encryption hardware demand",
+     "body": "Thales expects a multibillion-dollar wave of spending as companies upgrade encryption against quantum-computing threats, executive Philippe Vallée told Bloomberg; PYMNTS reports banks will lead, with utilities, telecoms and critical infrastructure following over a three-to-four-year refresh cycle. Hardware security modules are 20–25% of Thales's €1.4bn annual cybersecurity product revenue, and its Luna 8 quantum-safe module, launched in August, should ramp in 2027. Barclays estimates post-quantum transition spending could reach US$167bn through 2035.",
+     "theme": "Post-quantum security",
+     "so_what": "So what: this is a dated, budgeted replacement cycle with named buyers — one of the cleaner 1–3 year security baskets, with IBM and Marvell the other large HSM players.",
+     "source": {
+      "name": "PYMNTS (reporting Bloomberg)",
+      "url": "https://www.pymnts.com/cybersecurity/2026/thales-executive-says-banks-will-lead-spending-on-quantum-safe-encryption/",
+      "access": "free"
+     }
+    },
+    {
+     "id": "def-humanoids",
+     "headline": "Humanoid robot arms race: China and US hustle for battlefield edge",
+     "body": "The US military is stepping up development and testing of humanoid robots as China races to harness its commercial robotics industry for defence, SCMP reports. Widespread adoption could reshape operations and cut reliance on troops in exposed roles. The contest mirrors drones a decade ago: commercial scale on one side, military integration on the other.",
+     "theme": "Robotics and autonomy",
+     "so_what": "So what: dual-use humanoids pull defence budgets into commercial robotics supply chains — actuators, sensors and batteries gain a second, price-insensitive buyer.",
+     "source": {
+      "name": "SCMP China politics",
+      "url": "https://www.scmp.com/news/china/military/article/3379495/humanoid-robot-arms-race-china-and-us-hustle-battlefield-edge",
+      "access": "free"
+     }
+    }
+   ],
+   "quick": [
+    {
+     "headline": "US to relax rules on weapons exports to Japan and South Korea",
+     "note": "Allied rearmament gets an export-control tailwind.",
+     "source": "Nikkei Asia",
+     "url": "https://asia.nikkei.com/politics/defense/us-to-relax-rules-on-weapons-exports-to-japan-south-korea",
+     "access": "paywalled"
+    },
+    {
+     "headline": "South Korea sweetens newbuild financing for smaller shipowners",
+     "note": "Preferential borrowing plus expanded state shipbuilding guarantees.",
+     "source": "Splash247 (shipping)",
+     "url": "https://splash247.com/south-korea-sweetens-newbuild-financing-for-smaller-shipowners/",
+     "access": "free"
+    },
+    {
+     "headline": "Ukraine's medics innovate while US military medicine lags",
+     "note": "Four years of drone-and-AI lethality as a test bed.",
+     "source": "War on the Rocks",
+     "url": "https://warontherocks.com/ukraines-medics-are-innovating-on-the-battlefield-while-u-s-military-medicine-is-missing-in-action/",
+     "access": "free"
+    },
+    {
+     "headline": "Taiwan crisis could force rare-earth rationing in Japan: Nikkei panel",
+     "note": "Panel war-games cascading economic shocks.",
+     "source": "Nikkei Asia",
+     "url": "https://asia.nikkei.com/politics/international-relations/taiwan-tensions/taiwan-crisis-could-force-rare-earth-rationing-in-japan-nikkei-panel",
+     "access": "paywalled"
+    }
+   ]
+  },
+  {
+   "name": "Energy",
+   "summary": "Oil stayed elevated above US$90 in Asian trade on Monday amid tanker attacks and the Cuba strike, while Asian refiners sought stronger protections in 2027 term-supply deals after the US–Iran war roiled the market. European gas rose on colder weather, with the EU ban on seaborne Russian LNG due to take effect on 1 January. Shipping money followed the molecules: ADNOC L&S paid US$525m for four very large gas carriers.",
+   "checked": [
+    "Bloomberg Markets headlines",
+    "Economic Times (India) markets",
+    "Splash247 (shipping)",
+    "Canary Media"
+   ],
+   "items": [
+    {
+     "id": "en-refiners",
+     "headline": "Asia refiners seek stronger oil-supply protections for 2027",
+     "body": "Some Asian refiners are seeking better protections in term-supply deals with Middle Eastern producers for 2027 after the US–Iran war roiled the market, Bloomberg reports, with talks continuing in the final days before year-end. Brent traded above US$90 in Monday's Asian session. Contract structure — flexibility, force majeure, pricing — is being repriced for a world of chokepoint risk.",
+     "theme": "Energy security premium",
+     "so_what": "So what: refiners paying for optionality is a structural bid under crude and for non-Gulf supply, including Australian LNG and condensate.",
+     "source": {
+      "name": "Bloomberg Markets headlines",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-28/asia-refiners-oil-supply-deals-2027-wti-brent-crude",
+      "access": "paywalled"
+     }
+    },
+    {
+     "id": "en-eu-gas",
+     "headline": "European gas prices rise as weather turns colder",
+     "body": "European natural gas prices gained as weather in parts of the region is set to turn colder in coming days, Bloomberg reports. The move lands days before the EU ban on seaborne Russian LNG takes effect on 1 January, per earlier Bloomberg reporting. Replacement cargo demand will test how much slack is really in global LNG.",
+     "theme": "LNG replacement demand",
+     "so_what": "So what: Europe bidding for flexible cargoes tightens the Pacific balance Australian exporters sell into — watch JKM–TTF spreads into January.",
+     "source": {
+      "name": "Bloomberg Markets headlines",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-28/european-natural-gas-prices-rise-as-weather-set-to-turn-colder",
+      "access": "paywalled"
+     }
+    },
+    {
+     "id": "en-adnoc",
+     "headline": "ADNOC L&S splashes US$525m on VLGC quartet",
+     "body": "Abu Dhabi-listed ADNOC Logistics & Services returned to the secondhand market with a US$525m deal for four very large gas carriers, Splash247 reports, extending one of the biggest fleet-expansion drives in energy shipping. Wilson separately ordered four 9,000 dwt methanol-ready ships in India, its largest yet. Capital keeps flowing to gas and alternative-fuel tonnage.",
+     "theme": "Shipping capex cycle",
+     "so_what": "So what: secondhand VLGC prices at these levels signal owners expect LPG and ammonia-adjacent trades to stay tight — shipyard and engine makers share the order book.",
+     "source": {
+      "name": "Splash247 (shipping)",
+      "url": "https://splash247.com/adnoc-ls-splashes-525m-on-vlgc-quartet/",
+      "access": "free"
+     }
+    }
+   ],
+   "quick": [
+    {
+     "headline": "Balcony solar took off in the US in 2026; 30-plus states considered legalising it",
+     "note": "Plug-in solar moves from Utah outlier to national policy question.",
+     "source": "Canary Media",
+     "url": "https://www.canarymedia.com/articles/balcony-solar/balcony-plug-in-solar-panels-us-states",
+     "access": "free"
+    },
+    {
+     "headline": "Wilson goes bigger with Indian newbuild quartet",
+     "note": "Four methanol-ready ships from Swan Defence, its largest yet.",
+     "source": "Splash247 (shipping)",
+     "url": "https://splash247.com/wilson-goes-bigger-with-indian-newbuild-quartet/",
+     "access": "free"
+    },
+    {
+     "headline": "India bonds range-bound as oil above US$90 curbs moves",
+     "note": "2036 yield at 7.2616% amid a Rs 3.3 lakh crore liquidity deficit.",
+     "source": "Economic Times (India) markets",
+     "url": "https://economictimes.indiatimes.com/markets/bonds/year-end-lull-oil-risks-curb-india-bond-moves/articleshow/137098667.cms",
+     "access": "free"
+    }
+   ]
+  },
+  {
+   "name": "Commodities",
+   "summary": "Gold is the contradiction: down about 1% on Monday and more than 16% for the year under a hiking Fed, even as central banks keep accumulating and China confirms a 27.4-tonne Xinjiang discovery. Copper and energy held firmer on supply risk. China's shrinking infrastructure pipeline is the slow-moving demand story underneath bulk markets.",
+   "checked": [
+    "SCMP China economy",
+    "Economic Times (India) markets",
+    "Bloomberg Markets headlines"
+   ],
+   "items": [
+    {
+     "id": "com-gold-china",
+     "headline": "China confirms 27.4-tonne gold discovery in Xinjiang",
+     "body": "China has confirmed a large-scale 27.4-tonne gold discovery in Xinjiang amid a national exploration push, SCMP reports, as central banks worldwide continue accumulating gold and nations prioritise strategic mineral security. Domestic discovery is being framed as security policy, not just mining. The find lands while spot gold trades near US$3,600 after Monday's slide.",
+     "theme": "Strategic minerals",
+     "so_what": "So what: state-directed exploration for monetary metals is a new demand signal for drilling, geoscience and mine-services names — and a reminder Beijing treats gold as reserves infrastructure.",
+     "source": {
+      "name": "SCMP China economy",
+      "url": "https://www.scmp.com/economy/china-economy/article/3379520/china-confirms-large-scale-274-tonne-gold-discovery-xinjiang-amid-exploration-push",
+      "access": "free"
+     }
+    },
+    {
+     "id": "com-gold-slide",
+     "headline": "Gold declines with equities after Cuba strike; down 16% this year",
+     "body": "Gold fell under pressure from a stronger dollar and sliding stocks after the Cuba strike, Bloomberg reports, extending a three-week decline. The Economic Times puts the annual fall at more than 16%, approaching the worst year in over a decade, as January Fed-hike odds reached 85%. The haven bid bypassed bullion entirely on Monday.",
+     "theme": "Sticky inflation",
+     "so_what": "So what: gold needs either a dovish Fed turn or a true crisis bid; until one arrives, ASX gold miners' Christmas Eve strength is fighting the macro tape.",
+     "source": {
+      "name": "Bloomberg Markets headlines",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-28/gold-edges-lower-as-investors-assess-rising-mideast-tensions",
+      "access": "paywalled"
+     }
+    },
+    {
+     "id": "com-china-demand",
+     "headline": "China infrastructure decline removes a bulk-demand pillar",
+     "body": "With infrastructure investment down 6% in the first 11 months and property investment down far more, China's traditional steel-and-cement demand engine keeps shrinking even as exports surge (FT, via National Bureau of Statistics data). Roads and public-facilities spending fell hardest, while information-transmission investment rose sharply — the mix is rotating from concrete to compute. For Australia, that is a volume headwind for bulk exports and a tailwind for critical-minerals and energy-transition inputs.",
+     "theme": "China export dependence",
+     "so_what": "So what: the commodity basket that wins in China 2027 is electrification inputs, not construction bulk — positioning should follow the mix shift, not the headline GDP target.",
+     "source": {
+      "name": "FT headlines",
+      "url": "https://www.ft.com/content/992fce09-dec7-4c4d-83ca-2202b2c031af?syn-25a6b1a6=1",
+      "access": "paywalled"
+     }
+    }
+   ],
+   "quick": [
+    {
+     "headline": "South Korean shares slip 1.02% on chip export curbs",
+     "note": "Samsung and SK Hynix fell on export uncertainty.",
+     "source": "Economic Times (India) markets",
+     "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/south-korea-shares-slip-on-chip-export-curbs/articleshow/137096454.cms",
+     "access": "free"
+    }
+   ]
+  },
+  {
+   "name": "Health",
+   "summary": "A quiet holiday Monday for health, but the structural items were real: telehealth platforms began rolling out Novo's newly approved weight-loss drug after the FDA's 17 December approval, an FTC settlement forced US Anesthesia Partners to scale back in Texas, and Australian research warned tokenistic co-design is undermining Indigenous health evaluations. GLP-1 distribution, not just discovery, is now the contested ground.",
+   "checked": [
+    "Fierce Healthcare",
+    "Croakey Health Media",
+    "TechCrunch"
+   ],
+   "items": [
+    {
+     "id": "health-glp1",
+     "headline": "Telehealth platforms roll out Novo's newly approved weight-loss drug",
+     "body": "Hims & Hers, Ro and other consumer telehealth platforms announced plans to offer Novo's Glemway to eligible members following the FDA's 17 December approval, Fierce Healthcare reports. Direct-to-consumer channels are becoming a primary launch route for weight-loss drugs, compressing the time between approval and mass distribution. Payers and traditional pharmacy channels face a faster-moving competitor.",
+     "theme": "GLP-1 distribution",
+     "so_what": "So what: whoever owns the patient relationship captures GLP-1 margin — telehealth platforms and compounders-turned-distributors are the second-order winners to track.",
+     "source": {
+      "name": "Fierce Healthcare",
+      "url": "https://www.fiercehealthcare.com/telehealth/consumer-telehealth-platforms-including-hims-hers-and-ro-roll-out-novos-newly-approved",
+      "access": "free"
+     }
+    },
+    {
+     "id": "health-ftc-usap",
+     "headline": "FTC forces US Anesthesia Partners to scale back in Texas",
+     "body": "An FTC order forces US Anesthesia Partners to scale back its Texas business and settles antitrust litigation over an alleged roll-up strategy by private-equity firm Welsh Carson, Fierce Healthcare reports, subject to federal court approval. The case is a template for scrutiny of PE roll-ups across physician services. Consolidation economics in US healthcare just got a regulatory price tag.",
+     "theme": "Healthcare consolidation",
+     "so_what": "So what: roll-up exits now carry antitrust unwind risk — Australian private-health and diagnostics consolidators should read the remedy, not just the headline.",
+     "source": {
+      "name": "Fierce Healthcare",
+      "url": "https://www.fiercehealthcare.com/regulatory/ftc-secures-11th-hour-settlement-pe-firm-welsh-carson-over-alleged-roll-scheme",
+      "access": "free"
+     }
+    },
+    {
+     "id": "health-codesign",
+     "headline": "Tokenistic co-design undermines Indigenous health evaluations",
+     "body": "New research reported by Croakey finds governments and agencies failing to implement true co-design in evaluations is undermining research integrity and program delivery for Aboriginal and Torres Strait Islander people. Participation without power produces evaluations that cannot detect failure. For health-policy spending, evaluation quality is a fiscal issue, not a courtesy.",
+     "theme": "Health systems",
+     "so_what": "So what: Closing the Gap money will keep underperforming until evaluation governance changes — a slow policy signal with real budget consequences.",
+     "source": {
+      "name": "Croakey Health Media",
+      "url": "https://www.croakey.org/tokenistic-co-design-participation-without-power-in-indigenous-health-evaluations-2/",
+      "access": "free"
+     }
+    }
+   ],
+   "quick": [
+    {
+     "headline": "Alignment Health taps Weight Watchers for cobranded Medicare Advantage plans",
+     "note": "Weight management becomes a plan-design feature.",
+     "source": "Fierce Healthcare",
+     "url": "https://www.fiercehealthcare.com/payers/alignment-health-taps-weight-watchers-new-cobranded-ma-plans",
+     "access": "free"
+    },
+    {
+     "headline": "Humana study: mail-order prescriptions may drive better outcomes",
+     "note": "Adherence gains from fulfilment channel, not molecule.",
+     "source": "Fierce Healthcare",
+     "url": "https://www.fiercehealthcare.com/payers/humana-study-suggests-mail-order-prescription-fulfillment-may-drive-better-outcomes",
+     "access": "free"
+    },
+    {
+     "headline": "The silent epidemic unleashed by heat",
+     "note": "FT: 2027 set to be hottest year on record; toll on the body emerging.",
+     "source": "FT headlines",
+     "url": "https://www.ft.com/content/5266486a-b26c-4ea6-8478-fa89359d4866?syn-25a6b1a6=1",
+     "access": "paywalled"
+    }
+   ]
+  },
+  {
+   "name": "Water",
+   "summary": "Water news ran through climate and infrastructure rather than markets: the FT flagged heat as a silent epidemic with 2027 set to be the hottest year on record, China's infrastructure cuts fell hardest on water and public facilities, and Tasmanian salmon-farm antibiotic use drew protests. The investable thread is adaptation spending arriving unevenly — cut where budgets tighten, demanded where heat bites.",
+   "checked": [
+    "FT headlines",
+    "ABC News Business",
+    "Croakey Health Media"
+   ],
+   "items": [
+    {
+     "id": "water-heat",
+     "headline": "The silent epidemic unleashed by heat",
+     "body": "With 2027 set to be the hottest year on record, scientists are beginning to grasp the toll heat takes on the body, the FT reports. Heat illness is undercounted relative to its mortality, and outdoor workforces carry the exposure. No verified archived copy was found; the original is linked. For Australia, heat is a labour-productivity and health-system cost that compounds every summer.",
+     "theme": "Climate adaptation",
+     "so_what": "So what: cooling, shade, water infrastructure and heat-safe work design move from amenity to compliance — a multi-year capex theme for councils, builders and insurers.",
+     "source": {
+      "name": "FT headlines",
+      "url": "https://www.ft.com/content/5266486a-b26c-4ea6-8478-fa89359d4866?syn-25a6b1a6=1",
+      "access": "paywalled"
+     }
+    },
+    {
+     "id": "water-china-cuts",
+     "headline": "China's water and public-facilities investment among hardest hit",
+     "body": "Within China's 6% infrastructure decline, water, environment and public-facilities investment fell among the most, while information-transmission spending surged — the cut is concentrated in traditional local-government building, not strategic sectors (FT analysis of NBS data). Municipal water systems are where fiscal discipline shows up first. Deferred maintenance is a future liability being stored, not avoided.",
+     "theme": "Infrastructure maintenance gap",
+     "so_what": "So what: water-utility capex deferred in China today becomes emergency spending later; equipment suppliers with service revenue outlast project-only vendors.",
+     "source": {
+      "name": "FT headlines",
+      "url": "https://www.ft.com/content/992fce09-dec7-4c4d-83ca-2202b2c031af?syn-25a6b1a6=1",
+      "access": "paywalled"
+     }
+    },
+    {
+     "id": "water-salmon",
+     "headline": "Tasmanian salmon antibiotic use draws protests",
+     "body": "Protesters rallied against Tasmanian salmon farms using the antibiotic florfenicol in state waters, ABC reports. Aquaculture's social licence in Tasmania remains contested, with water quality and wildlife exposure the core grievances. Regulatory settings for in-water antibiotic use are the swing factor for listed salmon producers.",
+     "theme": "Aquaculture licence",
+     "so_what": "So what: antibiotic rules are a binary regulatory risk for Tasmanian salmon economics — land-based and closed-containment systems gain relative value each time this flares.",
+     "source": {
+      "name": "ABC News Business",
+      "url": "https://www.abc.net.au/news/2026-12-28/tasmanians-protest-florfenicol-use-in-state-waters/107540170",
+      "access": "free"
+     }
+    }
+   ],
+   "quick": [
+    {
+     "headline": "Anti-migrant rhetoric is a health hazard, experts warn",
+     "note": "Health workforce impacts cited by Croakey.",
+     "source": "Croakey Health Media",
+     "url": "https://www.croakey.org/anti-migrant-rhetoric-is-a-health-hazard-experts-warn-2/",
+     "access": "free"
+    }
+   ]
+  }
+ ],
+ "calendar": [
+  {
+   "date": "2026-12-29",
+   "event": "ASX reopens after Christmas break",
+   "why": "First local session to price the Cuba strike and chip-export headlines."
+  },
+  {
+   "date": "2026-12-30",
+   "event": "FOMC minutes of the December meeting",
+   "why": "How united the board is behind the 2027 path with January hike odds at 85%."
+  },
+  {
+   "date": "2026-12-31",
+   "event": "ASX early close, 2:10pm Sydney",
+   "why": "Last session of 2026; thin liquidity into year-end."
+  },
+  {
+   "date": "2027-01-01",
+   "event": "EU ban on seaborne Russian LNG takes effect (per Bloomberg reporting)",
+   "why": "Replacement cargo demand and European gas pricing test."
+  },
+  {
+   "date": "2027-01-04",
+   "event": "ASIC online services scheduled to resume (9am AEDT)",
+   "why": "Whether the precautionary cyber shutdown ends quietly or extends."
+  },
+  {
+   "date": "2027-01-08",
+   "event": "US December jobs report",
+   "why": "Last major labour read before the Fed's late-January meeting."
+  },
+  {
+   "date": "2027-01-27",
+   "event": "Australian December-quarter CPI",
+   "why": "Key test for sticky inflation and the February RBA decision."
+  }
+ ],
+ "signals": [
+  {
+   "id": "sig-pqc",
+   "theme": "Post-quantum security refresh",
+   "signal": "Thales says banks will lead a three-to-four-year encryption-hardware refresh; Barclays estimates US$167bn of post-quantum transition spending through 2035 (Bloomberg via PYMNTS, 28 Dec). Google simultaneously guardrailed Gemini against breaking encryption.",
+   "why": "December agency warnings plus frontier-model cryptanalysis risk turned a deferred upgrade into a dated replacement cycle. Hardware security modules are concentrated supply — Thales, IBM, Marvell — selling to price-insensitive regulated buyers.",
+   "strength": "Building",
+   "horizon": "1–3 years",
+   "winners": [
+    "Thales (HO.PA)",
+    "IBM (IBM)",
+    "Marvell (MRVL)"
+   ],
+   "picks": [
+    "HSM components and secure elements",
+    "PQC migration services and inventory tooling"
+   ],
+   "losers": [
+    "Legacy encryption vendors without quantum-safe roadmaps",
+    "Banks and utilities deferring migration into a compliance crunch"
+   ],
+   "confirm": "Luna 8 order ramp in 2027 and bank capex lines naming PQC migration.",
+   "kill": "Regulators extend deadlines materially, or software-only migration proves sufficient at scale.",
+   "source": {
+    "name": "PYMNTS (reporting Bloomberg)",
+    "url": "https://www.pymnts.com/cybersecurity/2026/thales-executive-says-banks-will-lead-spending-on-quantum-safe-encryption/",
+    "access": "free"
+   }
+  },
+  {
+   "id": "sig-chip-enforcement",
+   "theme": "Chip controls get criminal teeth",
+   "signal": "Singapore charged Megaspeed over 576 Nvidia-chip servers worth US$161.84m — first criminal case in the smuggling chain (NYT, 28 Dec) — while Trump lets Congress's China chip bill become law without signing it.",
+   "why": "Enforcement is moving from entity lists to criminal liability at transshipment hubs, raising the cost and risk of the grey channel. Simultaneously, DeepSeek and Moonshot adopting Huawei chips shows substitution accelerating under pressure.",
+   "strength": "Building",
+   "horizon": "1–3 years",
+   "winners": [
+    "Huawei silicon ecosystem",
+    "Compliance and supply-chain verification providers"
+   ],
+   "picks": [
+    "Advanced packaging outside China",
+    "Export-control legal and audit services"
+   ],
+   "losers": [
+    "Transshipment cloud intermediaries",
+    "Chipmakers dependent on grey-channel China demand"
+   ],
+   "confirm": "Further charges in other hubs and measurable rerouting of server flows.",
+   "kill": "Charges collapse in court or enforcement is quietly traded away in a US–China deal.",
+   "source": {
+    "name": "NYT Business",
+    "url": "https://www.nytimes.com/2026/12/28/business/singapore-megaspeed-charges.html",
+    "access": "NYT subscription"
+   }
+  },
+  {
+   "id": "sig-drone-pretext",
+   "theme": "Drone programmes as strike pretext",
+   "signal": "The US struck Havana's military facility and naval shipyard, citing Cuba's offensive drone and missile programme; Cuba severed diplomatic relations (NPR, 28 Dec).",
+   "why": "A drone programme alone now justifies cross-border strikes, which reprices air defence, counter-drone and hardened infrastructure for every state within range of a rival. Australia's northern bases and Darwin port politics sit inside the same logic.",
+   "strength": "Weak",
+   "horizon": "1–3 years",
+   "winners": [
+    "Counter-drone and short-range air-defence makers",
+    "Hardened infrastructure and base-resilience contractors"
+   ],
+   "picks": [
+    "Drone detection sensors",
+    "Dispersed logistics and repair capacity"
+   ],
+   "losers": [
+    "Concentrated, unhardened military infrastructure",
+    "Tourism and remittance-dependent Caribbean economies"
+   ],
+   "confirm": "Follow-on strikes, retaliation, or allied counter-drone procurement announcements.",
+   "kill": "Rapid diplomatic settlement and no further action, marking Cuba as a one-off.",
+   "source": {
+    "name": "NPR via WCMU",
+    "url": "https://www.wcmu.org/national-world-news/2026-12-28/u-s-launches-precision-strikes-on-cuba-and-says-more-action-is-possible",
+    "access": "free"
+   }
+  },
+  {
+   "id": "sig-china-mix",
+   "theme": "China investment mix rotates to compute",
+   "signal": "Infrastructure investment fell 6% in the first 11 months of 2026, on course for its first annual decline in the series, while the goods surplus neared US$1.2tn (FT, 28 Dec).",
+   "why": "Beijing is disciplining local-government concrete while funding strategic sectors — information transmission, energy networks, chips. Commodity demand rotates from construction bulk toward electrification and compute inputs, with direct read-across to Australian exports.",
+   "strength": "Building",
+   "horizon": "1–3 years",
+   "winners": [
+    "Copper and grid-equipment suppliers",
+    "Chinese export champions with pricing power"
+   ],
+   "picks": [
+    "Critical-minerals processing",
+    "Data-centre power equipment"
+   ],
+   "losers": [
+    "Bulk-commodity volume growth stories",
+    "Local-government financing vehicles and their creditors"
+   ],
+   "confirm": "2027 investment data showing infrastructure stabilising only in strategic categories.",
+   "kill": "Export slump forcing a broad old-style infrastructure stimulus.",
+   "source": {
+    "name": "FT headlines",
+    "url": "https://www.ft.com/content/992fce09-dec7-4c4d-83ca-2202b2c031af?syn-25a6b1a6=1",
+    "access": "paywalled"
+   }
+  }
+ ],
+ "radar": [
+  {
+   "id": "r1",
+   "type": "Policy or regulation",
+   "headline": "Singapore brings first criminal charges in Nvidia chip smuggling chain",
+   "note": "576 servers, US$161.84m; hearing in February.",
+   "source": "NYT Business",
+   "url": "https://www.nytimes.com/2026/12/28/business/singapore-megaspeed-charges.html",
+   "access": "NYT subscription"
+  },
+  {
+   "id": "r2",
+   "type": "Contract or order",
+   "headline": "ADNOC L&S pays US$525m for four very large gas carriers",
+   "note": "Secondhand gas tonnage still commands expansion prices.",
+   "source": "Splash247 (shipping)",
+   "url": "https://splash247.com/adnoc-ls-splashes-525m-on-vlgc-quartet/",
+   "access": "free"
+  },
+  {
+   "id": "r3",
+   "type": "Funding or capital",
+   "headline": "India IPO raising hits record Rs 1.97 lakh crore; Rs 3.56 lakh crore pipeline for 2027",
+   "note": "Supply test for domestic absorption.",
+   "source": "Economic Times (India) markets",
+   "url": "https://economictimes.indiatimes.com/markets/ipos/fpos/ipo-mobilisation-hits-record-rs-1-97-lakh-cr-in-2026-rs-3-56-lakh-cr-in-pipeline-for-2027/articleshow/137098601.cms",
+   "access": "free"
+  },
+  {
+   "id": "r4",
+   "type": "Price threshold",
+   "headline": "Leapmotor passes 1 million annual sales, targets 1.4 million in 2027",
+   "note": "First Chinese EV startup past 1m; 70%-plus priced above 100,000 yuan.",
+   "source": "CnEVPost",
+   "url": "https://cnevpost.com/2026/12/28/leapmotor-hits-1-million-annual-sales-target-eyes-1-4-million-2027/?ref=rss",
+   "access": "free"
+  },
+  {
+   "id": "r5",
+   "type": "Shortage or bottleneck",
+   "headline": "Yen toward 163 per dollar, weakest since July intervention",
+   "note": "Intervention watch in thin holiday trade.",
+   "source": "Bloomberg Markets headlines",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-28/japanese-yen-slides-to-weakest-since-july-thin-holiday-trading",
+   "access": "paywalled"
+  },
+  {
+   "id": "r6",
+   "type": "Research or technology",
+   "headline": "Google DeepMind ML models target grid congestion relief",
+   "note": "Not yet in live grid operations.",
+   "source": "DatacenterDynamics",
+   "url": "https://www.datacenterdynamics.com/en/news/google-deepmind-launches-two-ml-models-to-relieve-power-congestion-for-grid-operators/",
+   "access": "free"
+  },
+  {
+   "id": "r7",
+   "type": "Consumer or culture",
+   "headline": "Americans soured on data centres in 2026",
+   "note": "Backlash to shape AI buildout scale and siting.",
+   "source": "Canary Media",
+   "url": "https://www.canarymedia.com/articles/data-centers/americans-soured-on-data-centers",
+   "access": "free"
+  },
+  {
+   "id": "r8",
+   "type": "Out of favour",
+   "headline": "Gold down more than 16% in 2026, worst year in over a decade",
+   "note": "Hiking-Fed pricing beats haven demand.",
+   "source": "Economic Times (India) markets",
+   "url": "https://economictimes.indiatimes.com/markets/commodities/news/gold-slips-as-fed-rate-hike-bets-dampen-appeal/articleshow/137094790.cms",
+   "access": "free"
+  },
+  {
+   "id": "r9",
+   "type": "Policy or regulation",
+   "headline": "China legislature reviews draft AI law this week",
+   "note": "Tiered governance, special rules for critical AI.",
+   "source": "The Information",
+   "url": "https://www.theinformation.com/briefings/chinas-legislature-reviews-draft-ai-law",
+   "access": "paywalled"
+  }
+ ],
+ "on_ideas": [],
+ "watch_changes": [
+  {
+   "theme": "Post-quantum security refresh",
+   "stage": "Building",
+   "why": "Thales refresh cycle plus Google Gemini crypto guardrails in the same week."
+  },
+  {
+   "theme": "Chip export controls",
+   "stage": "Building",
+   "why": "First criminal smuggling charges in Singapore; US bill becomes law unsigned."
+  },
+  {
+   "theme": "Sticky inflation",
+   "stage": "Building",
+   "why": "85% January Fed-hike odds, US 10-year at 5.028%, FOMC minutes Wednesday."
+  },
+  {
+   "theme": "Cyber resilience",
+   "stage": "Building",
+   "why": "Mistral, Maybank Singapore and India bank attacks extend the holiday cyber run."
+  }
+ ]
+}
