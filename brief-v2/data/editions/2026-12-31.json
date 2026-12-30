@@ -1,0 +1,1054 @@
+{
+ "date": "2026-12-31",
+ "generated_at": "31 Dec 2026, 6:00am AEDT",
+ "topline": [
+  "China's support is getting narrower, not bigger: Beijing rolled trade-in subsidies into a fourth year for 2027 with a narrower scope as analysts cite fiscal caution, while NEV retail sales fell 6% year on year on 1–27 December and overall passenger-vehicle retail dropped 17%. Separately, Japan appears to have received about ten times more yttrium than China's customs data say was exported — export controls are leaking.",
+  "The AI moat is being contested on financing and IP, not just models: Oracle has arranged to borrow nearly US$16 billion to buy OpenAI's custom Jalapeño chips, SpaceX engineers covertly used Anthropic models to train Grok until access was cut, and Google says Gemini model code was stolen in a potential world-first breach.",
+  "Ackland hit back at NEXTDC, saying it is not seeking effective control and suggesting the board may be entrenched — the data-centre control fight is now a public governance dispute. Note on data: the repo markets file is from 12:53pm Sydney on 30 December (ASX intraday, US 29 December close), and FOMC minutes were due around 6am Sydney today, after the 5:47am source sweep, so neither is in this edition."
+ ],
+ "coverage": {
+  "sources_ok": 138,
+  "sources_missed": [
+   "ABS media releases",
+   "Matt Levine, Money Stuff",
+   "Fierce Biotech"
+  ]
+ },
+ "sections": [
+  {
+   "name": "Australian macro",
+   "summary": "A thin year-end session in the data available: the repo markets file, fetched 12:53pm Sydney on Wednesday, shows the ASX 200 intraday at 9,045.9, down 0.35%, with breadth of 60 advancers to 121 decliners, 12 new 52-week highs and one low. Real estate was the clear laggard, down 2.21% equal-weighted, while consumer staples and utilities rose; NEXTDC fell 4.58% and Iluka rose 3.13%. The AUD/USD was 0.6505 and the Australian 10-year 4.864%. No new RBA or ABS release was in the sweep — the ABS feed errored again — and the ASX has an early close at 2:10pm today.",
+   "checked": [
+    "ABC News Business",
+    "ASX company announcements",
+    "RBA (no new release in sweep)",
+    "ABS (sweep error; no new release found)"
+   ],
+   "items": [
+    {
+     "id": "au-ackland",
+     "headline": "Ackland responds: not seeking control, NEXTDC board may be entrenched",
+     "body": "Ackland Investments — the Goodman Group and Digital Realty vehicle with a reported 19.9% relevant interest — said in a price-sensitive ASX release via Goodman on Wednesday morning that it was disappointed by NEXTDC's rejection, is not seeking effective control via its board-seats and assets-for-shares proposals, and that the response suggests the board and management may be entrenched. It says it remains willing to engage and that the proposals would keep NEXTDC independently listed while accelerating growth. NEXTDC had unanimously rejected the plan on Tuesday as control without a premium.",
+     "theme": "Data-centre capacity as strategic infrastructure",
+     "so_what": "So what: this is now a test of whether a 19.9% holder can get governance influence without a bid — watch for a revised proposal with actual asset valuations, or a move to a shareholder vote.",
+     "source": {
+      "name": "ASX company announcements (Goodman Group)",
+      "url": "https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03183418",
+      "access": "free"
+     }
+    },
+    {
+     "id": "au-asx-session",
+     "headline": "ASX slips in thin trade; real estate down 2.21%, NEXTDC down 4.58%",
+     "body": "Wednesday intraday breadth shows Iluka Resources up 3.13%, Mercury NZ up 2.72% and Lynas Rare Earths up 1.68%, against 4DMedical down 4.87%, Champion Iron down 4.75% and NEXTDC down 4.58%. Sectors were led by consumer staples (+0.53%) and utilities (+0.48%); real estate fell 2.21%, materials 0.93% and information technology 0.91%. Twelve stocks made 52-week highs, including Coles and QBE, against one low, Nickel Industries. Figures are the repo breadth file as at Wednesday lunchtime Sydney, not the close.",
+     "theme": "Year-end rotation",
+     "so_what": "So what: defensives and rare earths holding up while property and data-centre names fall is positioning into year-end, not a macro signal — but the NEXTDC fall shows the control fight has a price.",
+     "source": {
+      "name": "ABC News Business",
+      "url": "https://www.abc.net.au/news/2026-12-30/finance-report-301226/107546182",
+      "access": "free"
+     }
+    },
+    {
+     "id": "au-forrest",
+     "headline": "Andrew Forrest-backed $400m Perth shopping centre refurb continues to lag",
+     "body": "ABC reports the $400 million refurbishment of a Perth CBD shopping centre backed by Andrew Forrest continues to lag, with the David Jones site central to the Perth CBD revival story. The sweep carries the headline only, so no completion date or cost overrun figure is stated here.",
+     "theme": "CBD retail capex execution",
+     "so_what": "So what: CBD retail landlords are spending heavily to defend relevance against online and suburban centres — execution slippage is the second-order risk for retail property valuations.",
+     "source": {
+      "name": "ABC News Business",
+      "url": "https://www.abc.net.au/news/2026-12-30/bruce-reynolds-optimistic-about-perth-cbd-future-david-jones/107545646",
+      "access": "free"
+     }
+    }
+   ],
+   "quick": [
+    {
+     "headline": "Mint's profit from coin making rebounds as demand for coinage spikes",
+     "note": "ABC, headline in sweep.",
+     "source": "ABC News Business",
+     "url": "https://www.abc.net.au/news/2026-12-31/mint-profit-from-making-coins-jumps-to-ten-year-high/107529296",
+     "access": "free"
+    },
+    {
+     "headline": "Timber town ponders future as logging ban looms",
+     "note": "Eden, NSW, faces the end of native forest logging.",
+     "source": "ABC News Business",
+     "url": "https://www.abc.net.au/news/2026-12-30/eden-ponders-future-without-native-forest-logging/107505194",
+     "access": "free"
+    },
+    {
+     "headline": "Older people sharper than their parents, with ageing postponed by a decade",
+     "note": "Demographics read-across for retirement and health spending; also in Health.",
+     "source": "ABC News Business",
+     "url": "https://www.abc.net.au/news/health/2026-12-31/aging-retirement-memory-brain-better-than-previous-generations/107501056",
+     "access": "free"
+    },
+    {
+     "headline": "Ampol gives notice of intention to redeem subordinated notes",
+     "note": "Price-sensitive ASX announcement, Wednesday morning.",
+     "source": "ASX company announcements",
+     "url": "https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03183352",
+     "access": "free"
+    }
+   ]
+  },
+  {
+   "name": "US macro",
+   "summary": "US markets in the repo file are Tuesday's close: S&P 500 down 0.34% to 7,393.4, Nasdaq Composite down 0.61%, US 10-year up 2.8bp to 5.064%, dollar index up 0.39% and VIX at 15.55. Wednesday US trade was still under way at the 5:47am Sydney sweep and FOMC minutes were due around 6am Sydney, so neither is captured here — that is a timing limit, not an omission. The day's substance is capital-markets concentration and AI: a top-heavy IPO year, and model access being policed as an asset.",
+   "checked": [
+    "NYT Business",
+    "Axios",
+    "Apollo Daily Spark (Torsten Slok)",
+    "Federal Reserve press releases"
+   ],
+   "items": [
+    {
+     "id": "us-anthropic",
+     "headline": "SpaceX covertly used Anthropic models to train Grok, until Anthropic cut access",
+     "body": "Engineers at SpaceX covertly used Anthropic's AI models to train its Grok chatbot; Anthropic caught on and access was cut off, the NYT reports. It is a concrete case of distillation — training on a rival's outputs — being treated as theft of the moat rather than normal competition.",
+     "theme": "AI moats and model access",
+     "so_what": "So what: if frontier labs can detect and cut off distillation, model access becomes a licensable, enforceable asset — which supports pricing power for Anthropic and OpenAI and raises costs for fast followers.",
+     "source": {
+      "name": "NYT Business",
+      "url": "https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html",
+      "access": "NYT subscription"
+     }
+    },
+    {
+     "id": "us-ipo",
+     "headline": "The 2026 IPO market was top-heavy: records on Anthropic and SpaceX alone",
+     "body": "The US IPO market shattered records in 2026 almost entirely thanks to mega-offerings from Anthropic and SpaceX, Axios reports using Renaissance Capital data excluding SPACs. Breadth underneath the headline total was thin.",
+     "theme": "Capital-markets concentration",
+     "so_what": "So what: index and private-market marks increasingly rest on two AI names — the same concentration risk as the mega-cap equity market, one step earlier in the pipeline.",
+     "source": {
+      "name": "Axios",
+      "url": "https://www.axios.com/2026/12/30/ipo-market-spacex-anthropic-openai",
+      "access": "free"
+     }
+    },
+    {
+     "id": "us-cuba-shipping",
+     "headline": "Cuba strike threatens a key US oil and gas shipping route",
+     "body": "Rising tensions in the waterways around Cuba, which carry a large share of US energy shipments, could increase insurance and freight costs, analysts told the NYT. This is the second-order angle on the strikes, distinct from yesterday's rates story: chokepoint risk moving into shipping economics.",
+     "theme": "Chokepoints and freight insurance",
+     "so_what": "So what: watch marine insurance pricing and Gulf Coast energy logistics — a freight-cost shock would feed straight back into the inflation story markets priced on Tuesday.",
+     "source": {
+      "name": "NYT Business",
+      "url": "https://www.nytimes.com/2026/12/29/business/trump-cuba-strikes-us-oil-gas-shipping.html",
+      "access": "NYT subscription"
+     }
+    }
+   ],
+   "quick": [
+    {
+     "headline": "Trump and Putin discuss final steps of fragile holiday truce",
+     "note": "Prisoner exchange and New Year ceasefire, Axios reports.",
+     "source": "Axios",
+     "url": "https://www.axios.com/2026/12/30/trump-putin-prisoner-exchange-ceasefire",
+     "access": "free"
+    },
+    {
+     "headline": "Social Security: 86 cents back per dollar for the 1990s cohort",
+     "note": "Apollo Daily Spark chart; headline only in sweep.",
+     "source": "Apollo Daily Spark (Torsten Slok)",
+     "url": "https://www.apolloacademy.com/wealth/insights-news/insights/daily-spark/social-security-86-cents-back-per-dollar-for-the-1990s-cohort",
+     "access": "free"
+    },
+    {
+     "headline": "Amodei, Altman, Musk and Zuckerberg to testify to Congress on 9 February on AI",
+     "note": "Axios; a dated policy catalyst.",
+     "source": "Axios",
+     "url": "https://www.axios.com/2026/12/29/ai-anthropic-amodei-altman-musk-meta-hearing",
+     "access": "free"
+    },
+    {
+     "headline": "The Fed, AI and other big questions for 2027",
+     "note": "NYT DealBook framing: how high rates go, AI and jobs/security.",
+     "source": "NYT Business",
+     "url": "https://www.nytimes.com/2026/12/30/business/dealbook/fed-ai-big-questions-2027.html",
+     "access": "NYT subscription"
+    }
+   ]
+  },
+  {
+   "name": "China macro and politics",
+   "summary": "Beijing is supporting consumption with a narrower tool while demand softens: trade-in subsidies enter a fourth year with reduced scope, NEV sales fell in December even as penetration reached 69.5%, and regulators are inspecting whether EV makers pay suppliers on time. On the external side, rare-earth export controls look porous — Japan's yttrium imports are about ten times China's reported exports — and state media is framing US chip controls as a spur to domestic breakthrough. The CSI 300 was up 0.31% intraday Wednesday in the repo file and USD/CNY fell 0.61% to 6.6643.",
+   "checked": [
+    "SCMP China economy",
+    "SCMP China politics",
+    "CnEVPost",
+    "Nikkei Asia"
+   ],
+   "items": [
+    {
+     "id": "cn-tradein",
+     "headline": "China pivots to targeted 2027 trade-in subsidies as consumption boosts fade",
+     "body": "Trade-in subsidies were rolled out for 2027, the scheme's fourth consecutive year, with a narrowing scope; analysts say the shift signals Beijing's caution over fiscal costs and waning returns, SCMP reports. This is broader than yesterday's NEV-subsidy item: the whole consumer-goods programme is being tightened, not expanded.",
+     "theme": "Fiscal caution and consumption",
+     "so_what": "So what: a narrower subsidy into soft car demand is fiscal restraint at the margin — read-across is weaker Chinese consumer demand for Australian exports than a stimulus headline would suggest.",
+     "source": {
+      "name": "SCMP China economy",
+      "url": "https://www.scmp.com/economy/policy/article/3379790/china-pivots-targeted-2027-trade-subsidies-short-term-consumption-boosts-fade",
+      "access": "free"
+     }
+    },
+    {
+     "id": "cn-yttrium",
+     "headline": "Japan got ten times more yttrium than China says it exported",
+     "body": "In the first 11 months of 2026, China Customs showed exports of only 26.2 tonnes of yttrium oxide, a rare-earth compound essential in aerospace coatings and subject to Beijing's controls — yet Japan's imports were about ten times that, SCMP reports. Either transhipment or misclassification is defeating the control.",
+     "theme": "Critical-minerals export controls",
+     "so_what": "So what: if controls leak, the scarcity premium for non-Chinese rare earths is smaller near term but Beijing's incentive to tighten enforcement rises — both matter for Lynas and Iluka.",
+     "source": {
+      "name": "SCMP China economy",
+      "url": "https://www.scmp.com/economy/global-economy/article/3379683/how-japan-got-10-times-more-key-rare-earth-beijing-says-it-exported",
+      "access": "free"
+     }
+    },
+    {
+     "id": "cn-nev-sales",
+     "headline": "China NEV retail sales fall 6% in December 1–27; penetration 69.5%",
+     "body": "NEV retail sales fell 6% year on year during 1–27 December with penetration at 69.5%, while overall passenger-vehicle retail dropped 17%, CnEVPost reports. NEVs are gaining share inside a shrinking market, ahead of the 2027 subsidy change.",
+     "theme": "EV demand and battery pull-through",
+     "so_what": "So what: share gain with falling volumes means battery orders depend on replacement and exports, not domestic growth — a softer lithium demand signal than penetration alone implies.",
+     "source": {
+      "name": "CnEVPost",
+      "url": "https://cnevpost.com/2026/12/30/china-nev-retail-dec-1-27-2026/?ref=rss",
+      "access": "free"
+     }
+    }
+   ],
+   "quick": [
+    {
+     "headline": "MIIT inspects supplier payment practices at BYD, Seres, SAIC, Sunwoda and CALB",
+     "note": "Regulators urge automakers and battery giants to pay suppliers on time.",
+     "source": "CnEVPost",
+     "url": "https://cnevpost.com/2026/12/30/china-miit-inspects-supplier-payment-byd-seres-saic-sunwoda-calb/?ref=rss",
+     "access": "free"
+    },
+    {
+     "headline": "No panic over US chip ban, state media says; it may spur China's breakthrough",
+     "note": "Official commentary framing, labelled as such.",
+     "source": "SCMP China economy",
+     "url": "https://www.scmp.com/economy/china-economy/article/3379781/no-panic-over-us-chip-ban-it-may-spur-chinas-breakthrough-state-media",
+     "access": "free"
+    },
+    {
+     "headline": "Geely chairman: era of rapid volume exports is over",
+     "note": "Shift to deepening global footprint and localised operations.",
+     "source": "CnEVPost",
+     "url": "https://cnevpost.com/2026/12/30/geely-chairman-deepening-global-footprint-new-year-address/?ref=rss",
+     "access": "free"
+    },
+    {
+     "headline": "China's GDP growth to decelerate to 4.4% in 2027, economists say",
+     "note": "Nikkei Asia, paywalled; headline only in sweep, no survey detail stated.",
+     "source": "Nikkei Asia",
+     "url": "https://asia.nikkei.com/economy/china-s-gdp-growth-to-decelerate-to-4.4-in-2027-economists-say",
+     "access": "paywalled"
+    }
+   ]
+  },
+  {
+   "name": "Global macro",
+   "summary": "The global question into 2027 is whether AI spending shows up in productivity: The Economist searched and found limited impact even in promising places, while Eastern European bourses led 2026 stock-market returns. In Asia, Korea blocked an US$11 billion crypto-platform takeover and Japan's SMBC moved to control India's Yes Bank; Indian bonds rallied as oil and US yields eased, reversing yesterday's slide. Europe in the repo file was flat on Tuesday: Stoxx 600 up 0.06%, FTSE 100 up 0.07%, EUR/USD down 0.44% to 1.0629.",
+   "checked": [
+    "The Economist finance and economics",
+    "Economic Times (India) markets",
+    "Nikkei Asia"
+   ],
+   "items": [
+    {
+     "id": "gl-productivity",
+     "headline": "AI doesn't seem to have lifted productivity, The Economist finds",
+     "body": "The Economist searched high and low for AI's productivity impact and found it limited even in the most promising places. No verified archived copy was found in a headline search, so the original is linked and marked paywalled. Paired with the Oracle financing and top-heavy IPO market, this is the return-on-capex question in one line.",
+     "theme": "AI capex versus measured output",
+     "so_what": "So what: if productivity does not arrive, AI capex must be justified by revenue share shifts alone — that is the kill criterion for the data-centre capacity theme, including in Australia.",
+     "source": {
+      "name": "The Economist",
+      "url": "https://www.economist.com/finance-and-economics/2026/12/30/ai-doesnt-seem-to-have-lifted-productivity",
+      "access": "paywalled"
+     }
+    },
+    {
+     "id": "gl-korea-crypto",
+     "headline": "South Korea blocks Naver's US$11 billion takeover of crypto exchange operator",
+     "body": "South Korea's Fair Trade Commission blocked Naver Financial's planned acquisition of Dunamu, operator of Upbit, citing competition risks; the deal was announced in late 2025 at 15.1 trillion won (US$11.34 billion), Economic Times reports.",
+     "theme": "Platform and crypto consolidation",
+     "so_what": "So what: Asia's regulators are treating crypto exchanges as systemically important platforms — consolidation will need a competition case, not just a price.",
+     "source": {
+      "name": "Economic Times (India) markets",
+      "url": "https://economictimes.indiatimes.com/markets/cryptocurrency/crypto-news/south-korea-blocks-navers-11-billion-takeover-of-crypto-exchange-operator/articleshow/137164391.cms",
+      "access": "free"
+     }
+    },
+    {
+     "id": "gl-india-bonds",
+     "headline": "India's 10-year bond posts best day in a week as oil retreats",
+     "body": "Indian government bonds advanced on Wednesday as softer oil prices and lower US Treasury yields lifted sentiment; the benchmark 2036 yield dropped 3bp to 7.2707%, its lowest in a week, Economic Times reports. That reverses yesterday's slide, when US debt selling compounded supply pain.",
+     "theme": "Emerging-market rates transmission",
+     "so_what": "So what: EM duration is trading off oil and US yields day to day — the Cuba fiscal angst channel cuts both ways as it fades.",
+     "source": {
+      "name": "Economic Times (India) markets",
+      "url": "https://economictimes.indiatimes.com/markets/bonds/indias-10-year-bond-posts-best-day-in-a-week-as-oil-retreats/articleshow/137170774.cms",
+      "access": "free"
+     }
+    }
+   ],
+   "quick": [
+    {
+     "headline": "Which stock markets did best in 2026? Eastern European bourses led",
+     "note": "The Economist, paywalled; no returns in sweep.",
+     "source": "The Economist",
+     "url": "https://www.economist.com/finance-and-economics/2026/12/30/which-stock-markets-did-best-in-2026",
+     "access": "paywalled"
+    },
+    {
+     "headline": "SMBC set to take control of Yes Bank in Rs 69,928 crore deal",
+     "note": "Stake to rise to 62%; Japan capital into Indian banking.",
+     "source": "Economic Times (India) markets",
+     "url": "https://economictimes.indiatimes.com/markets/stocks/news/smbc-set-to-take-the-drivers-seat-at-yes-bank-what-you-need-to-know-about-the-rs-69928-crore-deal/slideshow/137170740.cms",
+     "access": "free"
+    },
+    {
+     "headline": "Will the stock market crash at last in 2027? Profit growth looks unsustainably hot",
+     "note": "The Economist outlook, paywalled.",
+     "source": "The Economist",
+     "url": "https://www.economist.com/finance-and-economics/2026/12/29/will-the-stock-market-crash-at-last-in-2027",
+     "access": "paywalled"
+    },
+    {
+     "headline": "Rupee near one-month low as dollar climbs",
+     "note": "93.65 per US dollar in early Wednesday trade.",
+     "source": "Economic Times (India) markets",
+     "url": "https://economictimes.indiatimes.com/markets/forex/forex-news/india-rupee-rupee-lingers-near-one-month-low-as-dollar-climbs-oil-firms-step-up-bids/articleshow/137167014.cms",
+     "access": "free"
+    }
+   ]
+  },
+  {
+   "name": "Tech and AI",
+   "summary": "Three different moats were tested in one day: financing (Oracle borrowing to buy OpenAI's own chips), access (Anthropic cutting off SpaceX), and security (Gemini code stolen). On supply, Huawei says 2026 sales will exceed 1 trillion yuan with AI chip demand massive and supply the binding constraint, while SK hynix committed about US$7 billion to ASML DUV tools. Against that, Italy dropped a planned EU AI data-centre bid over demand concerns — the counter-signal to keep in view.",
+   "checked": [
+    "Bloomberg Technology headlines",
+    "The Information",
+    "Axios",
+    "ABC News Business",
+    "TrendForce press centre"
+   ],
+   "items": [
+    {
+     "id": "tech-oracle",
+     "headline": "Oracle borrowing up to US$16 billion to buy OpenAI's Jalapeño chips",
+     "body": "Oracle has arranged to borrow nearly US$16 billion for the purchase of OpenAI's custom-designed data-centre chips, in the first such financing arrangement for the AI developer, The Information reports citing two people familiar with the deal. A headline search found no free top-tier version and no verified archived copy, so the original is linked, marked paywalled, and the figure should be read as reported, not confirmed by the companies.",
+     "theme": "AI vendor financing",
+     "so_what": "So what: debt tied to a customer's own silicon moves AI capex risk onto cloud balance sheets — watch credit spreads and lease-back structures, not just chip shipments.",
+     "source": {
+      "name": "The Information",
+      "url": "https://www.theinformation.com/articles/oracle-borrowing-16-billion-buy-openais-jalapeno-chips",
+      "access": "paywalled"
+     }
+    },
+    {
+     "id": "tech-huawei",
+     "headline": "Huawei touts record sales above 1 trillion yuan and massive AI chip demand",
+     "body": "Huawei reached 1 trillion yuan (about US$150 billion) in 2026 sales and committed to investing to overcome AI-era supply bottlenecks, Bloomberg reports from rotating chairman Eric Xu's New Year address. No free top-tier version or verified archived copy was found in a headline search; the original is linked, marked paywalled.",
+     "theme": "China domestic AI compute",
+     "so_what": "So what: demand is not Huawei's constraint, supply of advanced processes, equipment and materials is — that is where export controls still bite, and where Chinese suppliers gain pricing power.",
+     "source": {
+      "name": "Bloomberg Technology headlines",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-30/huawei-touts-sales-record-and-massive-ai-chip-demand",
+      "access": "paywalled"
+     }
+    },
+    {
+     "id": "tech-gemini",
+     "headline": "Google says Gemini AI code stolen by hackers in potential world-first",
+     "body": "Google said a hacker breached a cloud-testing environment hosting Gemini models and stole copies of their code, in one of the first known successful attacks of its kind; ABC reports it as a potential world-first. Model weights and code are now a direct theft target, not just customer data.",
+     "theme": "AI security and IP",
+     "so_what": "So what: model-security spending, insurance and disclosure rules are the second-order market — and a stolen model compresses the frontier lead that capex is meant to buy.",
+     "source": {
+      "name": "ABC News Business",
+      "url": "https://www.abc.net.au/news/2026-12-30/google-gemini-hack-stolen-code/107544416",
+      "access": "free"
+     }
+    }
+   ],
+   "quick": [
+    {
+     "headline": "SK hynix plans to spend US$7 billion on ASML chipmaking gear",
+     "note": "DUV lithography to expand memory output against Samsung; Bloomberg, paywalled.",
+     "source": "Bloomberg Technology headlines",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-30/sk-hynix-plans-to-spend-7-billion-on-asml-chipmaking-gear",
+     "access": "paywalled"
+    },
+    {
+     "headline": "Italy drops planned EU AI data centre bid due to demand concerns",
+     "note": "Bloomberg, paywalled, citing people familiar — the counter-signal.",
+     "source": "Bloomberg Technology headlines",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-29/italy-drops-planned-eu-ai-data-center-bid-due-to-demand-concerns",
+     "access": "paywalled"
+    },
+    {
+     "headline": "Snap joins Meta in historic social media settlement over child safety",
+     "note": "39 state and local attorneys general; Axios free version.",
+     "source": "Axios",
+     "url": "https://www.axios.com/2026/12/30/snap-meta-social-media-settlement",
+     "access": "free"
+    },
+    {
+     "headline": "MLCC contract pricing diverges in 1Q27 as consumer spot prices fall",
+     "note": "TrendForce headline only in sweep; verify figures before use.",
+     "source": "TrendForce press centre",
+     "url": "https://www.trendforce.com/presscenter/news/20261230-13378.html",
+     "access": "free"
+    }
+   ]
+  },
+  {
+   "name": "Defence, industry and geopolitics",
+   "summary": "The Pentagon says China is poised to overtake Russia in arms exports as Moscow bleeds customers, Turkey says Russian S-400s have left the country — removing the obstacle to F-35s — and Houthis demanded evacuation of seven Saudi Red Sea ports. In Cuba, satellite imagery shows the shipyard damage from 32 Small Diameter Bombs, testing the White House drone claim against observable evidence. Each is a structural shift in who sells weapons, who can buy them, and which chokepoints are contested.",
+   "checked": [
+    "Breaking Defense",
+    "Splash247 (shipping)",
+    "The War Zone",
+    "Defense One",
+    "SCMP China politics"
+   ],
+   "items": [
+    {
+     "id": "def-arms",
+     "headline": "China poised to overtake Russia in arms exports, Pentagon says",
+     "body": "A new US Defense Department report says China is poised to overtake Russia in arms exports as Moscow bleeds customers abroad, and that Chinese exercises have focused on joint warfighting and pressure on Taiwan, Breaking Defense reports.",
+     "theme": "Defence-industrial realignment",
+     "so_what": "So what: export customers switching to Chinese kit changes interoperability and sustainment across the Indo-Pacific — and raises the value of allied supply chains Australia sits in.",
+     "source": {
+      "name": "Breaking Defense",
+      "url": "https://breakingdefense.com/2026/12/china-poised-to-overtake-russia-in-arms-exports-as-moscow-bleeds-customers-abroad-pentagon/",
+      "access": "free"
+     }
+    },
+    {
+     "id": "def-turkey",
+     "headline": "Turkey says Russian S-400s have left, paving the way for F-35?",
+     "body": "Turkey says the Russian S-400 air-defence systems have left the country, Breaking Defense reports, after President Trump said Ankara had agreed to do what was necessary regarding the S-400 to obtain the F-35. Physical removal, if confirmed, ends a decade-long alliance dispute.",
+     "theme": "Alliance airpower",
+     "so_what": "So what: a Turkish F-35 return expands the sustainment and munitions base Australia shares, and further damages Russian export credibility.",
+     "source": {
+      "name": "Breaking Defense",
+      "url": "https://breakingdefense.com/2026/12/turkey-says-russian-s-400s-have-left-the-country-paving-the-way-for-f-35/",
+      "access": "free"
+     }
+    },
+    {
+     "id": "def-houthi",
+     "headline": "Houthis demand evacuation of seven Saudi Red Sea ports",
+     "body": "Houthis demanded immediate evacuation of seven Saudi Arabian Red Sea ports and warned shipowners to cancel voyages to the kingdom's western seaboard or risk vessels being targeted, Splash247 reports. The threat has expanded from transiting ships to port operations themselves.",
+     "theme": "Chokepoints and shipping",
+     "so_what": "So what: port-level threats hit freight, insurance and energy logistics together — Australian import costs feel Red Sea risk even with no Australian cargo involved.",
+     "source": {
+      "name": "Splash247 (shipping)",
+      "url": "https://splash247.com/houthis-demand-evacuation-of-saudi-red-sea-ports/",
+      "access": "free"
+     }
+    }
+   ],
+   "quick": [
+    {
+     "headline": "Cuban shipyard before and after 32 Small Diameter Bombs hit it",
+     "note": "Satellite evidence versus the White House drone claim.",
+     "source": "The War Zone",
+     "url": "https://www.twz.com/news-features/cuban-shipyard-before-and-after-32-small-diameter-bombs-hit-it",
+     "access": "free"
+    },
+    {
+     "headline": "Anduril's Fury fighter drone spotted with unidentified weapon under its wing",
+     "note": "Previously seen only with AIM-120s; identity unconfirmed.",
+     "source": "The War Zone",
+     "url": "https://www.twz.com/air/andurils-fury-fighter-drone-spotted-flying-with-unidentified-weapon-under-its-wing",
+     "access": "free"
+    },
+    {
+     "headline": "Launch and funding uncertainty loom over White House space security strategy",
+     "note": "Strategy ahead of funded capacity, Defense One reports.",
+     "source": "Defense One",
+     "url": "https://www.defenseone.com/policy/2026/12/launch-and-funding-uncertainty-loom-over-new-white-house-space-security-strategy/418020/",
+     "access": "free"
+    },
+    {
+     "headline": "US and China clash at UN Security Council over strikes on Cuba",
+     "note": "Washington cited Chinese military and intelligence sites in Cuba.",
+     "source": "SCMP China politics",
+     "url": "https://www.scmp.com/news/world/united-states-canada/article/3379725/world-powers-urge-us-halt-cuba-strikes-emergency-un-security-council-session",
+     "access": "free"
+    }
+   ]
+  },
+  {
+   "name": "Energy",
+   "summary": "Brent fell 3.84% to US$86.69 a barrel in the repo file (Tuesday, live) as oil retreated, which is what lifted Indian bonds. The structural items matter more: the EIA detailed pipelines bypassing Hormuz as critical outlets, US gas pipeline exports to Mexico hit a record 7.6 billion cubic feet a day in the third quarter, and Leapmotor signed a 100 GWh battery deal with Gotion. Indonesia also gave a positive preliminary assessment to a floating nuclear design, per Rosatom's characterisation.",
+   "checked": [
+    "US EIA Today in Energy",
+    "CnEVPost",
+    "World Nuclear News"
+   ],
+   "items": [
+    {
+     "id": "en-hormuz",
+     "headline": "Pipelines bypassing Hormuz provide critical outlets for Middle East crude",
+     "body": "Pipelines moving Saudi, UAE and Iraqi crude while avoiding the Strait of Hormuz have served as vital outlets for Middle East crude exports, the EIA reports. After yesterday's Hormuz risk item, the question is spare bypass capacity, not headline exposure. Exact capacity figures are in the EIA piece and are not restated here from a truncated sweep summary.",
+     "theme": "Energy chokepoint bypass capacity",
+     "so_what": "So what: bypass capacity is the real insurance policy for Asian crude supply — and for Australian fuel security, which depends on Asian refineries.",
+     "source": {
+      "name": "US EIA Today in Energy",
+      "url": "https://www.eia.gov/todayinenergy/detail.php?id=68684",
+      "access": "free"
+     }
+    },
+    {
+     "id": "en-leapmotor",
+     "headline": "Leapmotor signs three-year, 100 GWh battery deal with Gotion",
+     "body": "The three-year, 100 GWh agreement equates to batteries for 1.6 million to 2 million vehicles, double the 50 GWh delivered over the previous six years, CnEVPost reports. That is contracted volume, not a forecast.",
+     "theme": "Battery capacity allocation",
+     "so_what": "So what: cell makers are locking in multi-year volume even as domestic NEV sales fall — lithium demand is being underwritten by contracts, which cuts both ways if volumes disappoint.",
+     "source": {
+      "name": "CnEVPost",
+      "url": "https://cnevpost.com/2026/12/30/leapmotor-signs-100-gwh-battery-deal-gotion/?ref=rss",
+      "access": "free"
+     }
+    },
+    {
+     "id": "en-gas-mexico",
+     "headline": "US natural gas pipeline exports to Mexico hit record in third quarter",
+     "body": "Exports averaged a record 7.6 billion cubic feet per day in the third quarter of 2026, the fourth consecutive year summer exports set a record, the EIA reports. Mexican power demand is structurally pulling US gas south.",
+     "theme": "North American gas balances",
+     "so_what": "So what: pipeline exports compete with LNG feedgas — tighter US balances support global LNG prices, which is the Australian read-across.",
+     "source": {
+      "name": "US EIA Today in Energy",
+      "url": "https://www.eia.gov/todayinenergy/detail.php?id=68664",
+      "access": "free"
+     }
+    }
+   ],
+   "quick": [
+    {
+     "headline": "Indonesia gives positive preliminary assessment of floating nuclear design",
+     "note": "Two RITM-200M SMRs; safety characterisation is Rosatom's.",
+     "source": "World Nuclear News",
+     "url": "https://www.world-nuclear-news.org/articles/indonesia-positive-preliminary-assessment-of-floating-power-plant-design",
+     "access": "free"
+    },
+    {
+     "headline": "China NEV retail sales fall 6%; penetration 69.5%",
+     "note": "Demand side of the battery story; see China section.",
+     "source": "CnEVPost",
+     "url": "https://cnevpost.com/2026/12/30/china-nev-retail-dec-1-27-2026/?ref=rss",
+     "access": "free"
+    },
+    {
+     "headline": "MIIT inspects EV supplier payment practices",
+     "note": "Working-capital stress in the battery chain.",
+     "source": "CnEVPost",
+     "url": "https://cnevpost.com/2026/12/30/china-miit-inspects-supplier-payment-byd-seres-saic-sunwoda-calb/?ref=rss",
+     "access": "free"
+    }
+   ]
+  },
+  {
+   "name": "Commodities",
+   "summary": "Gold fell 1.18% to US$3,561 an ounce and copper rose 1.09% to US$5.45 a pound in the repo file on Tuesday. The news was about licence to operate and state competition: Anglo American committed US$100 million after Los Bronces spills affected Chilean water supply, a year-in-review put critical-minerals deals at US$40 billion, and BMI forecasts gold averaging US$4,200 in 2027 before easing. Aluminium slumped to an 18-month low as the market flipped from shortage to surplus, Bloomberg reports.",
+   "checked": [
+    "Mining.com",
+    "Splash247 (shipping)",
+    "Bloomberg Markets headlines"
+   ],
+   "items": [
+    {
+     "id": "com-anglo",
+     "headline": "Anglo American commits US$100 million to urgent Chile relief after Los Bronces spills",
+     "body": "Anglo American committed US$100 million as spills from its Los Bronces copper mine affected water supply in Chile, Mining.com reports. Water, not ore grade, is the binding constraint on a major copper asset.",
+     "theme": "Copper social licence and water",
+     "so_what": "So what: remediation and community opposition are now line items in copper supply — Australian copper names with clean water records carry a relative premium.",
+     "source": {
+      "name": "Mining.com",
+      "url": "https://www.mining.com/anglo-american-commits-100-million-to-urgent-chile-relief/",
+      "access": "free"
+     }
+    },
+    {
+     "id": "com-critical",
+     "headline": "From dusty lists to US$40 billion in deals: critical minerals in 2026",
+     "body": "Washington went shopping, Beijing tightened its grip and Japan dug six kilometres under the sea, in Mining.com's review of the year's rare-earth and critical-minerals stories, with deals put at US$40 billion. It is a synthesis, not a new transaction, and is used here for scale.",
+     "theme": "Critical-minerals state competition",
+     "so_what": "So what: US$40 billion of state-backed deal-making is the demand backdrop for Australian rare earths and processing — policy, not spot price, is setting the floor.",
+     "source": {
+      "name": "Mining.com",
+      "url": "https://www.mining.com/rare-earth-critical-minerals-most-popular-stories-2026/",
+      "access": "free"
+     }
+    },
+    {
+     "id": "com-gold",
+     "headline": "Gold to average US$4,200 in 2027, ease by 2030: BMI report",
+     "body": "BMI forecasts gold will average US$4,200 an ounce in 2027 and begin a downward trajectory as the global economy recovers by decade-end, Mining.com reports. That is a forecast, labelled as such, against spot at US$3,561 in Tuesday's repo file.",
+     "theme": "Gold price path",
+     "so_what": "So what: a higher-for-longer average supports ASX gold margins and project sanctioning, but a forecast peak is also when hedging discipline matters most.",
+     "source": {
+      "name": "Mining.com",
+      "url": "https://www.mining.com/gold-prices-to-average-4200-in-2027-easing-by-2030-report/",
+      "access": "free"
+     }
+    }
+   ],
+   "quick": [
+    {
+     "headline": "Aluminium slumps to 18-month low as market moves from shortage to surplus",
+     "note": "Bloomberg, paywalled; rising supply ends the LME squeeze.",
+     "source": "Bloomberg Markets headlines",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-30/aluminum-slumps-to-18-month-low-on-glut-forecast-and-ai-jitters",
+     "access": "paywalled"
+    },
+    {
+     "headline": "Aclara delays rare-earth production in Chile and US pending funding",
+     "note": "Financing and offtake, not geology, stall non-China supply; Bloomberg, paywalled.",
+     "source": "Bloomberg Markets headlines",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-30/aclara-delays-rare-earth-production-in-chile-us-pending-funding",
+     "access": "paywalled"
+    },
+    {
+     "headline": "Seatrium breaks into FLNG newbuild market with US$2.3 billion Mexican deal",
+     "note": "First FLNG newbuild win; two processing barges for Amigo LNG.",
+     "source": "Splash247 (shipping)",
+     "url": "https://splash247.com/seatrium-breaks-into-flng-newbuild-market-with-2-3bn-mexican-deal/",
+     "access": "free"
+    },
+    {
+     "headline": "Anfield Energy bets on US uranium revival; Utah restart targeted 2027",
+     "note": "Domestic premium claim is the CEO's, labelled as opinion.",
+     "source": "Mining.com",
+     "url": "https://www.mining.com/anfield-energy-bets-on-us-uranium-revival-as-global-competition-for-nuclear-fuel-intensifies/",
+     "access": "free"
+    }
+   ]
+  },
+  {
+   "name": "Health",
+   "summary": "Policy and capacity, not trial data, drove the day: a US healthcare package with PBM reforms and Medicare payment fixes was signed into law, GLP-1 factories are driving a US drug-manufacturing boom while generics still come from overseas, and Moderna won its mRNA patent appeal against Roivant and Arbutus. A 340B rebate pilot starts on 1 January after an appeals court denied an emergency block. Fierce Biotech was unreachable in the sweep, so biotech coverage is thinner than usual and is labelled as such.",
+   "checked": [
+    "NYT Business",
+    "Endpoints News",
+    "Fierce Healthcare",
+    "Croakey Health Media",
+    "ABC News Business"
+   ],
+   "items": [
+    {
+     "id": "hl-glp1",
+     "headline": "America is making drugs again, thanks to GLP-1s — generics still come from overseas",
+     "body": "Blockbuster GLP-1 medications are driving a factory boom in states such as North Carolina, even as widely used generics still come from overseas, the NYT reports. Reshoring follows patented margin, not supply vulnerability.",
+     "theme": "Pharma reshoring and GLP-1 capacity",
+     "so_what": "So what: the second-order winner is US construction and fill-finish capacity; the loser is generic supply security, which no one is paying to fix.",
+     "source": {
+      "name": "NYT Business",
+      "url": "https://www.nytimes.com/2026/12/30/business/economy/america-drug-factories-glp1.html",
+      "access": "NYT subscription"
+     }
+    },
+    {
+     "id": "hl-moderna",
+     "headline": "Moderna wins appeal in patent case against Roivant and Arbutus",
+     "body": "Moderna may be done paying settlement money to Roivant and Arbutus Biopharma after an appeals court sided with Moderna in a closely watched mRNA patent case, Endpoints News reports. The sweep gives no settlement amount, so none is stated here.",
+     "theme": "mRNA platform IP",
+     "so_what": "So what: removing a royalty overhang changes mRNA platform economics and licensing leverage well beyond one vaccine.",
+     "source": {
+      "name": "Endpoints News",
+      "url": "https://endpoints.news/moderna-wins-appeal-in-patent-case-against-roivant-arbutus/",
+      "access": "free"
+     }
+    },
+    {
+     "id": "hl-340b",
+     "headline": "Appeals court denies emergency block; 340B rebate pilot starts 1 January",
+     "body": "The American Hospital Association and others' last-minute push did not persuade the First Circuit, and the 340B rebate pilot is set to begin on 1 January, Fierce Healthcare reports. Hospitals move from upfront discounts toward rebate mechanics, with cash-flow consequences.",
+     "theme": "US hospital drug pricing",
+     "so_what": "So what: a dated, enacted change to hospital cash conversion — watch provider commentary in January results for the size of the hit.",
+     "source": {
+      "name": "Fierce Healthcare",
+      "url": "https://www.fiercehealthcare.com/providers/hospital-industry-files-lawsuit-block-hhs-340b-rebate-pilot-again",
+      "access": "free"
+     }
+    }
+   ],
+   "quick": [
+    {
+     "headline": "Trump signs healthcare package with PBM reforms and Medicare payment fixes",
+     "note": "Fierce Healthcare; enacted law, not a proposal.",
+     "source": "Fierce Healthcare",
+     "url": "https://www.fiercehealthcare.com/payers/lawmakers-are-now-turning-their-focus-health-reform-here-are-3-key-elements",
+     "access": "free"
+    },
+    {
+     "headline": "Patient consent and AI in healthcare: concerns from a medical conference",
+     "note": "Australian governance angle; Croakey.",
+     "source": "Croakey Health Media",
+     "url": "https://www.croakey.org/concerns-questions-challenges-and-complexities-around-patient-consent-and-ai-in-healthcare-2/",
+     "access": "free"
+    },
+    {
+     "headline": "Older people sharper than their parents, ageing postponed by a decade",
+     "note": "ABC; headline only in sweep.",
+     "source": "ABC News Business",
+     "url": "https://www.abc.net.au/news/health/2026-12-31/aging-retirement-memory-brain-better-than-previous-generations/107501056",
+     "access": "free"
+    }
+   ]
+  },
+  {
+   "name": "Water",
+   "summary": "A quiet water day in the sweep, and it is reported as one: the Bureau of Meteorology items arrived only as Google News links, which are not used, so no Australian rainfall or flood item is included rather than guessed. What there is: permitting fights over dedicated power for compute, urban mining of end-of-life AI hardware, a coal-and-bitcoin site converted to AI, and Australian research on sharks colonising offshore rigs complicating removal. Russia hitting Ukraine's power and water supply is in quick hits, paywalled at the FT.",
+   "checked": [
+    "DatacenterDynamics",
+    "ABC News Business",
+    "FT headlines"
+   ],
+   "items": [
+    {
+     "id": "wa-texas",
+     "headline": "Texas congressman challenges permitting of SpaceX-linked gas plant",
+     "body": "Environmental groups have raised concern over the portable status of turbines at a SpaceX-linked gas plant, and a Texas congressman is challenging the permitting process, DatacenterDynamics reports. The sweep does not state water use, so no water claim is made — the point is permitting classification as the gating item for dedicated generation.",
+     "theme": "Data-centre permitting and consent",
+     "so_what": "So what: 'portable' versus permanent is the kind of classification fight that decides how fast AI power can be built — the same consent bottleneck as water and grid connection.",
+     "source": {
+      "name": "DatacenterDynamics",
+      "url": "https://www.datacenterdynamics.com/en/news/texas-congressman-challenges-permitting-process-of-spacex-linked-gas-plant/",
+      "access": "free"
+     }
+    },
+    {
+     "id": "wa-urban-mining",
+     "headline": "The AI boom is creating a new opportunity in urban mining",
+     "body": "A product's useful life is not necessarily the end of its value, DatacenterDynamics argues in an opinion piece on recovering materials from end-of-life AI hardware. Labelled opinion; the sweep carries no figures.",
+     "theme": "Circular supply of critical materials",
+     "so_what": "So what: secondary supply from retired servers is a hedge against primary mining delays — and a business for recyclers if collection economics work.",
+     "source": {
+      "name": "DatacenterDynamics",
+      "url": "https://www.datacenterdynamics.com/en/opinions/the-ai-boom-is-creating-a-new-opportunity-in-urban-mining/",
+      "access": "opinion"
+     }
+    },
+    {
+     "id": "wa-sharks",
+     "headline": "Sharks make oil rigs home, complicating infrastructure removal plans",
+     "body": "Australian research on fish ecology around offshore oil infrastructure complicates removal plans, ABC reports. The sweep carries the headline only, so no findings or cost figures are stated here.",
+     "theme": "Offshore decommissioning liability",
+     "so_what": "So what: decommissioning liabilities for Australian offshore producers now include ecology — removal-versus-reef decisions affect provisions on balance sheets.",
+     "source": {
+      "name": "ABC News Business",
+      "url": "https://www.abc.net.au/news/2026-12-30/offshore-oil-infrastructure-fish-ecology-findings/107372066",
+      "access": "free"
+     }
+    }
+   ],
+   "quick": [
+    {
+     "headline": "Russia hits Ukraine's power and water supply hours before two-day ceasefire",
+     "note": "FT, paywalled; miners trapped underground.",
+     "source": "FT headlines",
+     "url": "https://www.ft.com/content/dbae4c55-6e23-4605-9f81-a8155e555f5e",
+     "access": "paywalled"
+    },
+    {
+     "headline": "From coal and bitcoins to sandwiches and AI: TeraWulf's Lake Mariner campus",
+     "note": "Site conversion colour, no capacity figures in sweep.",
+     "source": "DatacenterDynamics",
+     "url": "https://www.datacenterdynamics.com/en/analysis/from-coal-and-bitcoins-to-sandwiches-and-ai/",
+     "access": "free"
+    },
+    {
+     "headline": "Data centres are the Mundaneums of the modern age",
+     "note": "FT essay on community consent, paywalled, opinion.",
+     "source": "FT headlines",
+     "url": "https://www.ft.com/content/a0bc9bc9-ec34-49d8-b9fa-d1bcb8903b89",
+     "access": "paywalled"
+    }
+   ]
+  }
+ ],
+ "calendar": [
+  {
+   "date": "2026-12-31",
+   "event": "ASX early close, 2:10pm Sydney",
+   "why": "Last session of 2026; thin liquidity into year-end."
+  },
+  {
+   "date": "2027-01-01",
+   "event": "EU ban on seaborne Russian LNG takes effect (per Bloomberg reporting); US 340B rebate pilot begins",
+   "why": "Replacement cargo demand and European gas pricing; hospital drug-discount cash flow changes."
+  },
+  {
+   "date": "2027-01-04",
+   "event": "ASIC online services scheduled to resume (9am AEDT)",
+   "why": "Whether the precautionary cyber shutdown ends quietly or extends."
+  },
+  {
+   "date": "2027-01-08",
+   "event": "US December jobs report",
+   "why": "Last major labour read before the Fed's late-January meeting."
+  },
+  {
+   "date": "2027-01-27",
+   "event": "Australian December-quarter CPI",
+   "why": "Key test for sticky inflation and the February RBA decision."
+  },
+  {
+   "date": "2027-02-09",
+   "event": "Amodei, Altman, Musk and Zuckerberg testify to Congress on AI (per Axios)",
+   "why": "First joint frontier-lab testimony; distillation, security and jobs on the agenda."
+  }
+ ],
+ "signals": [
+  {
+   "id": "sig-ai-financing",
+   "theme": "AI vendor financing",
+   "signal": "Oracle arranged to borrow nearly US$16 billion to buy OpenAI's custom Jalapeño chips, the first such arrangement for OpenAI, The Information reports.",
+   "why": "AI capex is migrating from equity and operating cash flow to structured debt tied to a single customer's silicon. The second-order risk sits in cloud credit and lease-back structures, and in Australian data-centre valuations that assume hyperscaler demand is unlevered.",
+   "strength": "Building",
+   "horizon": "1–3 years",
+   "winners": [
+    "Broadcom (custom silicon)",
+    "Powered data-centre owners with contracted tenants"
+   ],
+   "picks": [
+    "Data-centre construction and electrical equipment",
+    "Chip packaging and memory suppliers"
+   ],
+   "losers": [
+    "Cloud providers carrying customer-specific chip debt",
+    "Uncontracted speculative capacity"
+   ],
+   "confirm": "More chip-purchase loans disclosed in filings; credit spreads on AI capex debt stay contained.",
+   "kill": "Productivity evidence stays absent (see Global macro) and lenders reprice AI capex debt sharply.",
+   "source": {
+    "name": "The Information",
+    "url": "https://www.theinformation.com/articles/oracle-borrowing-16-billion-buy-openais-jalapeno-chips",
+    "access": "paywalled"
+   }
+  },
+  {
+   "id": "sig-rare-earth-leak",
+   "theme": "Rare-earth controls leaking",
+   "signal": "Japan imported about ten times more yttrium than China Customs say China exported in January–November 2026 (26.2 tonnes).",
+   "why": "Export controls that leak reduce near-term scarcity but raise the probability of tighter enforcement and broader controls. Australian producers sit between those two forces: less spot premium now, more strategic value if Beijing closes the leaks.",
+   "strength": "Building",
+   "horizon": "1–3 years",
+   "winners": [
+    "Lynas Rare Earths",
+    "Iluka Resources"
+   ],
+   "picks": [
+    "Rare-earth separation and magnet capacity outside China",
+    "Aerospace coating suppliers with non-Chinese feed"
+   ],
+   "losers": [
+    "Buyers relying on transhipped Chinese supply if enforcement tightens"
+   ],
+   "confirm": "Beijing announces enforcement actions or Japan's import data converge with China's export data.",
+   "kill": "Leakage persists at scale and prices stay soft despite controls.",
+   "source": {
+    "name": "SCMP China economy",
+    "url": "https://www.scmp.com/economy/global-economy/article/3379683/how-japan-got-10-times-more-key-rare-earth-beijing-says-it-exported",
+    "access": "free"
+   }
+  },
+  {
+   "id": "sig-ev-payments",
+   "theme": "China EV anti-involution",
+   "signal": "MIIT inspected supplier payment practices at BYD, Seres, SAIC, Sunwoda and CALB and urged on-time payment, while NEV retail fell 6% and Leapmotor contracted 100 GWh from Gotion.",
+   "why": "Beijing is pushing working-capital stress back from suppliers to OEMs at the same time as volumes soften and battery contracts lock in. Who funds the price war is changing, which affects smaller suppliers and materials producers first.",
+   "strength": "Building",
+   "horizon": "under 12 months",
+   "winners": [
+    "Battery makers with contracted volume (Gotion)",
+    "Suppliers with pricing power"
+   ],
+   "picks": [
+    "Lithium and graphite producers with Chinese offtake"
+   ],
+   "losers": [
+    "Small EV suppliers on stretched terms",
+    "OEMs funding growth through payables"
+   ],
+   "confirm": "Payment-term rules formalised; supplier receivables days fall in results.",
+   "kill": "Inspections produce no enforcement and terms keep stretching.",
+   "source": {
+    "name": "CnEVPost",
+    "url": "https://cnevpost.com/2026/12/30/china-miit-inspects-supplier-payment-byd-seres-saic-sunwoda-calb/?ref=rss",
+    "access": "free"
+   }
+  },
+  {
+   "id": "sig-glp1-reshoring",
+   "theme": "GLP-1 reshoring, generic dependence",
+   "signal": "GLP-1 blockbusters are driving a US drug-factory boom while widely used generics still come from overseas, the NYT reports.",
+   "why": "Capex follows patented margin, not vulnerability. The investable chain is construction, fill-finish and cold-chain for branded drugs; the unpriced risk remains generic supply, which policy has not paid to fix.",
+   "strength": "Building",
+   "horizon": "1–3 years",
+   "winners": [
+    "US pharma construction and fill-finish capacity",
+    "GLP-1 manufacturers"
+   ],
+   "picks": [
+    "Cold-chain logistics",
+    "Single-use bioprocessing suppliers"
+   ],
+   "losers": [
+    "Generic manufacturers without pricing power"
+   ],
+   "confirm": "More branded-drug plant announcements with named capacity and dates.",
+   "kill": "GLP-1 pricing pressure cuts factory economics before plants open.",
+   "source": {
+    "name": "NYT Business",
+    "url": "https://www.nytimes.com/2026/12/30/business/economy/america-drug-factories-glp1.html",
+    "access": "NYT subscription"
+   }
+  },
+  {
+   "id": "sig-dc-consent",
+   "theme": "Data-centre consent as bottleneck",
+   "signal": "Italy dropped a planned EU AI data-centre bid over demand concerns, a Texas congressman challenged permitting for a SpaceX-linked gas plant, and Ackland and NEXTDC dispute control in public.",
+   "why": "Power, water, permitting classification and governance are now the constraints, not demand headlines. Capacity that is powered, permitted and contracted is worth more than announced capacity — which is exactly what the NEXTDC fight is pricing.",
+   "strength": "Strong",
+   "horizon": "1–3 years",
+   "winners": [
+    "NEXTDC and Goodman Group (contested capacity)",
+    "Owners of permitted, powered sites"
+   ],
+   "picks": [
+    "Grid connection and electrical equipment",
+    "Permitting and environmental services"
+   ],
+   "losers": [
+    "Speculative unpowered capacity",
+    "Projects dependent on portable-generation loopholes"
+   ],
+   "confirm": "More bids withdrawn or permits challenged; premium paid for contracted capacity.",
+   "kill": "Permitting fast-tracks clear the backlog and capacity scarcity fades.",
+   "source": {
+    "name": "Bloomberg Technology headlines",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-29/italy-drops-planned-eu-ai-data-center-bid-due-to-demand-concerns",
+    "access": "paywalled"
+   }
+  }
+ ],
+ "radar": [
+  {
+   "id": "edge-mlcc",
+   "type": "Shortage or bottleneck",
+   "headline": "MLCC contract pricing diverges in 1Q27 as consumer spot prices fall",
+   "note": "Split between committed server demand and weak consumer demand; TrendForce headline only, figures unverified.",
+   "source": "TrendForce press centre",
+   "url": "https://www.trendforce.com/presscenter/news/20261230-13378.html",
+   "access": "free"
+  },
+  {
+   "id": "edge-alu",
+   "type": "Price threshold",
+   "headline": "Aluminium slumps to 18-month low as shortage flips to surplus",
+   "note": "Regime change in a squeezed LME market.",
+   "source": "Bloomberg Markets headlines",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-30/aluminum-slumps-to-18-month-low-on-glut-forecast-and-ai-jitters",
+   "access": "paywalled"
+  },
+  {
+   "id": "edge-leapmotor",
+   "type": "Contract or order",
+   "headline": "Leapmotor signs three-year, 100 GWh battery deal with Gotion",
+   "note": "Double the previous six years' volume in three years.",
+   "source": "CnEVPost",
+   "url": "https://cnevpost.com/2026/12/30/leapmotor-signs-100-gwh-battery-deal-gotion/?ref=rss",
+   "access": "free"
+  },
+  {
+   "id": "edge-oracle",
+   "type": "Funding or capital",
+   "headline": "Oracle borrowing up to US$16 billion to buy OpenAI's Jalapeño chips",
+   "note": "Vendor financing reaches custom silicon.",
+   "source": "The Information",
+   "url": "https://www.theinformation.com/articles/oracle-borrowing-16-billion-buy-openais-jalapeno-chips",
+   "access": "paywalled"
+  },
+  {
+   "id": "edge-quantum",
+   "type": "Research or technology",
+   "headline": "Quantum computer errors down to five in a million — still too many for long calculations",
+   "note": "Quantinuum Helios figure from October, reported by The Quantum Insider.",
+   "source": "The Quantum Insider",
+   "url": "https://thequantuminsider.com/2026/12/29/quantum-computer-errors-are-down-to-five-in-a-million-will-they-ever-reach-zero/",
+   "access": "free"
+  },
+  {
+   "id": "edge-miit",
+   "type": "Policy or regulation",
+   "headline": "China's MIIT inspects supplier payment practices at BYD, Seres, SAIC, Sunwoda and CALB",
+   "note": "Anti-involution reaches working capital.",
+   "source": "CnEVPost",
+   "url": "https://cnevpost.com/2026/12/30/china-miit-inspects-supplier-payment-byd-seres-saic-sunwoda-calb/?ref=rss",
+   "access": "free"
+  },
+  {
+   "id": "edge-nev",
+   "type": "Consumer or culture",
+   "headline": "China NEV retail falls 6% in December 1–27; penetration 69.5%",
+   "note": "Share gain inside a shrinking car market.",
+   "source": "CnEVPost",
+   "url": "https://cnevpost.com/2026/12/30/china-nev-retail-dec-1-27-2026/?ref=rss",
+   "access": "free"
+  },
+  {
+   "id": "edge-aclara",
+   "type": "Out of favour",
+   "headline": "Aclara delays rare-earth production in Chile and US pending funding",
+   "note": "Non-China supply stalls on financing and offtake.",
+   "source": "Bloomberg Markets headlines",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-30/aclara-delays-rare-earth-production-in-chile-us-pending-funding",
+   "access": "paywalled"
+  },
+  {
+   "id": "edge-sk",
+   "type": "Contract or order",
+   "headline": "SK hynix to spend about US$7 billion on ASML DUV tools",
+   "note": "Memory capex escalates against Samsung.",
+   "source": "Bloomberg Technology headlines",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-30/sk-hynix-plans-to-spend-7-billion-on-asml-chipmaking-gear",
+   "access": "paywalled"
+  }
+ ],
+ "on_ideas": [],
+ "watch_changes": [
+  {
+   "theme": "Data-centre capacity",
+   "stage": "Building",
+   "why": "Ackland publicly disputes NEXTDC's control claim; Italy drops an EU AI data-centre bid over demand; Texas permitting challenged. Scarcity is real, consent is the constraint."
+  },
+  {
+   "theme": "Chip export controls",
+   "stage": "Building",
+   "why": "Huawei sales above 1 trillion yuan with supply the constraint; yttrium controls leaking to Japan; state media frames US controls as a spur."
+  },
+  {
+   "theme": "Sticky inflation",
+   "stage": "Building",
+   "why": "US 10-year at 5.064% on Tuesday; FOMC minutes due around 6am Sydney today were after the sweep, so no update is claimed here."
+  },
+  {
+   "theme": "AI capex returns",
+   "stage": "Emerging",
+   "why": "Economist finds little productivity lift while Oracle borrows US$16 billion for OpenAI chips and the IPO market concentrates in Anthropic and SpaceX."
+  },
+  {
+   "theme": "China consumption",
+   "stage": "Building",
+   "why": "Trade-in subsidies narrowed for 2027, NEV retail down 6%, overall car retail down 17% — support is getting targeted, not larger."
+  }
+ ]
+}
