@@ -1,95 +1,95 @@
 {
- "fetched_at_utc": "2026-12-30T23:47:09+00:00",
+ "fetched_at_utc": "2026-12-31T01:44:45+00:00",
  "source": "Yahoo Finance via yfinance; ASX 200 members from Wikipedia",
  "errors": [],
  "asx_date": "2026-12-31",
- "asx_count": 184,
+ "asx_count": 188,
  "asx_top": [
   {
-   "code": "LLC",
-   "name": "Lendlease",
-   "sector": "Real Estate",
-   "level": 1.817,
-   "chg": 2.37
+   "code": "SNZ",
+   "name": "Summerset Group Holdings",
+   "sector": "Healthcare",
+   "level": 5.1,
+   "chg": 3.03
   },
   {
    "code": "CTD",
    "name": "Corporate Travel Management",
    "sector": "Consumer Discretionary",
-   "level": 4.41,
-   "chg": 1.85
+   "level": 4.4,
+   "chg": 1.62
   },
   {
-   "code": "WOW",
-   "name": "Woolworths Group",
-   "sector": "Consumer Staples",
-   "level": 37.82,
-   "chg": 1.26
-  },
-  {
-   "code": "VGN",
-   "name": "Virgin Australia Holdings",
-   "sector": "Industrials",
-   "level": 2.71,
-   "chg": 0.74
-  },
-  {
-   "code": "ASB",
-   "name": "Austal",
-   "sector": "Industrials",
-   "level": 4.69,
-   "chg": 0.64
+   "code": "PDN",
+   "name": "Paladin Energy",
+   "sector": "Energy",
+   "level": 6.985,
+   "chg": 1.23
   },
   {
    "code": "WTC",
    "name": "Wisetech Global",
    "sector": "Information Technology",
-   "level": 61.94,
-   "chg": 0.62
+   "level": 62.23,
+   "chg": 1.09
+  },
+  {
+   "code": "TUA",
+   "name": "Tuas",
+   "sector": "Communication Services",
+   "level": 1.715,
+   "chg": 0.88
+  },
+  {
+   "code": "XRO",
+   "name": "Xero",
+   "sector": "Information Technology",
+   "level": 84.83,
+   "chg": 0.82
   }
  ],
  "asx_bottom": [
   {
-   "code": "AAI",
-   "name": "Alcoa",
+   "code": "ALK",
+   "name": "Alkane Resources",
    "sector": "Materials",
-   "level": 53.27,
-   "chg": -2.95
+   "level": 1.575,
+   "chg": -4.26
   },
   {
-   "code": "CIA",
-   "name": "Champion Iron",
-   "sector": "Materials",
-   "level": 1.615,
-   "chg": -2.71
+   "code": "LLC",
+   "name": "Lendlease",
+   "sector": "Real Estate",
+   "level": 1.7,
+   "chg": -4.23
   },
   {
-   "code": "CSC",
-   "name": "Capstone Copper",
+   "code": "OBM",
+   "name": "Ora Banda Mining",
    "sector": "Materials",
-   "level": 9.265,
-   "chg": -2.37
+   "level": 1.377,
+   "chg": -3.71
   },
   {
    "code": "WAF",
    "name": "West African Resources",
    "sector": "Materials",
-   "level": 4.015,
-   "chg": -2.31
+   "level": 3.965,
+   "chg": -3.53
   },
   {
-   "code": "EOS",
-   "name": "Electro Optic Systems Holdings",
-   "sector": "Industrials",
-   "level": 7.47,
-   "chg": -2.23
+   "code": "EVN",
+   "name": "Evolution Mining",
+   "sector": "Materials",
+   "level": 11.87,
+   "chg": -3.5
   },
   {
    "code": "CMM",
    "name": "Capricorn Metals",
    "sector": "Materials",
-   "level": 15.215,
-   "chg": -2.22
+   "level": 15.065,
+   "chg": -3.18
   }
  ],
  "highs": [
@@ -99,20 +99,6 @@
    "sector": "Consumer Staples",
    "level": 6.84,
    "chg": 0.15
-  },
-  {
-   "code": "COL",
-   "name": "Coles Group",
-   "sector": "Consumer Staples",
-   "level": 24.9,
-   "chg": 0.0
-  },
-  {
-   "code": "RHC",
-   "name": "Ramsay Health Care",
-   "sector": "Healthcare",
-   "level": 58.07,
-   "chg": 0.0
   }
  ],
  "lows": [
@@ -120,249 +106,249 @@
    "code": "CIA",
    "name": "Champion Iron",
    "sector": "Materials",
-   "level": 1.615,
-   "chg": -2.71
-  },
-  {
-   "code": "NIC",
-   "name": "Nickel Industries",
-   "sector": "Materials",
-   "level": 0.532,
-   "chg": -1.48
+   "level": 1.617,
+   "chg": -2.59
   },
   {
    "code": "ALQ",
    "name": "ALS",
    "sector": "Industrials",
-   "level": 16.53,
-   "chg": -0.78
+   "level": 16.49,
+   "chg": -1.02
+  },
+  {
+   "code": "NIC",
+   "name": "Nickel Industries",
+   "sector": "Materials",
+   "level": 0.535,
+   "chg": -0.93
   }
  ],
- "advancers": 23,
- "decliners": 153,
+ "advancers": 25,
+ "decliners": 158,
  "sectors": [
+  {
+   "name": "Healthcare",
+   "count": 15,
+   "chg": -0.02,
+   "m1": 5.77,
+   "m3": 8.66
+  },
   {
    "name": "Information Technology",
    "count": 7,
-   "chg": 0.11,
-   "m1": 13.67,
-   "m3": 32.59
+   "chg": -0.06,
+   "m1": 13.44,
+   "m3": 32.46
+  },
+  {
+   "name": "Utilities",
+   "count": 6,
+   "chg": -0.15,
+   "m1": 3.22,
+   "m3": 8.8
   },
   {
    "name": "Consumer Staples",
    "count": 7,
-   "chg": 0.11,
-   "m1": 1.69,
-   "m3": 7.27
-  },
-  {
-   "name": "Healthcare",
-   "count": 14,
-   "chg": -0.12,
-   "m1": 6.1,
-   "m3": 10.42
-  },
-  {
-   "name": "Utilities",
-   "count": 4,
-   "chg": -0.28,
-   "m1": 1.88,
-   "m3": 10.01
+   "chg": -0.33,
+   "m1": 1.25,
+   "m3": 6.82
   },
   {
    "name": "Communication Services",
    "count": 10,
-   "chg": -0.29,
-   "m1": 7.19,
-   "m3": 12.41
-  },
-  {
-   "name": "Consumer Discretionary",
-   "count": 15,
-   "chg": -0.34,
-   "m1": 1.58,
-   "m3": 9.33
-  },
-  {
-   "name": "Real Estate",
-   "count": 16,
-   "chg": -0.35,
-   "m1": 3.55,
-   "m3": 8.44
+   "chg": -0.56,
+   "m1": 6.89,
+   "m3": 12.08
   },
   {
    "name": "Industrials",
    "count": 21,
-   "chg": -0.38,
-   "m1": 4.85,
-   "m3": 5.16
+   "chg": -0.57,
+   "m1": 4.65,
+   "m3": 4.98
   },
   {
    "name": "Financials",
-   "count": 33,
-   "chg": -0.62,
-   "m1": 0.53,
-   "m3": 4.55
+   "count": 34,
+   "chg": -0.58,
+   "m1": 0.76,
+   "m3": 4.74
+  },
+  {
+   "name": "Consumer Discretionary",
+   "count": 15,
+   "chg": -0.7,
+   "m1": 1.21,
+   "m3": 8.94
   },
   {
    "name": "Energy",
    "count": 11,
-   "chg": -0.62,
-   "m1": 4.78,
-   "m3": -4.33
+   "chg": -0.92,
+   "m1": 4.43,
+   "m3": -4.65
+  },
+  {
+   "name": "Real Estate",
+   "count": 16,
+   "chg": -1.15,
+   "m1": 2.68,
+   "m3": 7.73
   },
   {
    "name": "Materials",
    "count": 46,
-   "chg": -1.35,
-   "m1": 3.1,
-   "m3": -4.09
+   "chg": -2.04,
+   "m1": 2.38,
+   "m3": -4.78
   }
  ],
  "themes": [
   {
    "name": "Semiconductors",
    "ticker": "SMH",
-   "level": 437.14,
-   "date": "2026-12-30",
-   "chg": -1.55,
-   "m1": -2.69,
-   "m3": -28.22
+   "level": 444.03,
+   "date": "2026-12-29",
+   "chg": -1.74,
+   "m1": 0.9,
+   "m3": -26.84
   },
   {
    "name": "Software",
    "ticker": "IGV",
-   "level": 105.59,
-   "date": "2026-12-30",
-   "chg": 0.89,
-   "m1": 6.93,
-   "m3": -0.84
+   "level": 104.66,
+   "date": "2026-12-29",
+   "chg": 0.43,
+   "m1": 7.31,
+   "m3": -0.53
   },
   {
    "name": "Robotics and AI",
    "ticker": "BOTZ",
-   "level": 30.89,
-   "date": "2026-12-30",
-   "chg": -1.5,
-   "m1": -0.99,
-   "m3": -12.32
+   "level": 31.36,
+   "date": "2026-12-29",
+   "chg": -0.35,
+   "m1": 3.64,
+   "m3": -11.01
   },
   {
    "name": "Quantum computing",
    "ticker": "QTUM",
-   "level": 126.0,
-   "date": "2026-12-30",
-   "chg": -0.43,
-   "m1": 1.8,
-   "m3": -16.9
+   "level": 126.54,
+   "date": "2026-12-29",
+   "chg": -0.7,
+   "m1": 5.23,
+   "m3": -16.68
   },
   {
    "name": "Space",
    "ticker": "UFO",
-   "level": 40.38,
-   "date": "2026-12-30",
-   "chg": -1.1,
-   "m1": 2.1,
-   "m3": -4.57
+   "level": 40.83,
+   "date": "2026-12-29",
+   "chg": -0.44,
+   "m1": 6.13,
+   "m3": -3.75
   },
   {
    "name": "US aerospace and defence",
    "ticker": "ITA",
-   "level": 74.83,
-   "date": "2026-12-30",
-   "chg": -0.28,
-   "m1": 5.11,
-   "m3": 8.36
+   "level": 75.04,
+   "date": "2026-12-29",
+   "chg": -0.64,
+   "m1": 6.65,
+   "m3": 7.56
   },
   {
    "name": "Uranium",
    "ticker": "URA",
-   "level": 29.53,
-   "date": "2026-12-30",
-   "chg": -1.99,
-   "m1": -1.04,
-   "m3": -25.9
+   "level": 30.13,
+   "date": "2026-12-29",
+   "chg": -0.95,
+   "m1": 3.29,
+   "m3": -24.75
   },
   {
    "name": "Lithium and batteries",
    "ticker": "LIT",
-   "level": 54.83,
-   "date": "2026-12-30",
-   "chg": 0.07,
-   "m1": -2.37,
-   "m3": -19.86
+   "level": 54.79,
+   "date": "2026-12-29",
+   "chg": -0.72,
+   "m1": -0.87,
+   "m3": -20.06
   },
   {
    "name": "Rare earths and strategic metals",
    "ticker": "REMX",
-   "level": 47.24,
-   "date": "2026-12-30",
-   "chg": -0.21,
-   "m1": 2.9,
-   "m3": -26.49
+   "level": 47.34,
+   "date": "2026-12-29",
+   "chg": -0.25,
+   "m1": 4.23,
+   "m3": -26.93
   },
   {
    "name": "Copper miners",
    "ticker": "COPX",
-   "level": 58.6,
-   "date": "2026-12-30",
-   "chg": -2.01,
-   "m1": -6.13,
-   "m3": -30.81
+   "level": 59.8,
+   "date": "2026-12-29",
+   "chg": -1.47,
+   "m1": -2.51,
+   "m3": -30.04
   },
   {
    "name": "Gold miners",
    "ticker": "GDX",
-   "level": 74.08,
-   "date": "2026-12-30",
-   "chg": -1.55,
-   "m1": -5.01,
-   "m3": -15.63
+   "level": 75.25,
+   "date": "2026-12-29",
+   "chg": -1.84,
+   "m1": -4.96,
+   "m3": -15.52
   },
   {
    "name": "Grid infrastructure",
    "ticker": "GRID",
-   "level": 159.59,
-   "date": "2026-12-30",
-   "chg": -0.6,
-   "m1": 2.06,
-   "m3": -9.89
+   "level": 160.55,
+   "date": "2026-12-29",
+   "chg": -0.27,
+   "m1": 4.49,
+   "m3": -9.94
   },
   {
    "name": "Clean energy",
    "ticker": "ICLN",
-   "level": 14.73,
-   "date": "2026-12-30",
-   "chg": -0.94,
-   "m1": -1.07,
-   "m3": -13.35
+   "level": 14.87,
+   "date": "2026-12-29",
+   "chg": -0.34,
+   "m1": 0.81,
+   "m3": -12.58
   },
   {
    "name": "Biotech",
    "ticker": "XBI",
-   "level": 152.63,
-   "date": "2026-12-30",
-   "chg": -1.35,
-   "m1": -4.76,
-   "m3": -3.2
+   "level": 154.72,
+   "date": "2026-12-29",
+   "chg": -0.37,
+   "m1": -2.38,
+   "m3": -1.33
   },
   {
    "name": "Water",
    "ticker": "PHO",
-   "level": 74.85,
-   "date": "2026-12-30",
-   "chg": -1.08,
-   "m1": -3.17,
-   "m3": 10.35
+   "level": 75.67,
+   "date": "2026-12-29",
+   "chg": -0.15,
+   "m1": -2.96,
+   "m3": 10.77
   },
   {
    "name": "China internet",
    "ticker": "KWEB",
-   "level": 21.56,
-   "date": "2026-12-30",
-   "chg": -0.55,
-   "m1": -1.24,
-   "m3": -12.04
+   "level": 21.68,
+   "date": "2026-12-29",
+   "chg": -1.63,
+   "m1": -1.94,
+   "m3": -11.04
   }
  ]
 }
