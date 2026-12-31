@@ -1,0 +1,1107 @@
+{
+ "date": "2027-01-01",
+ "generated_at": "1 Jan 2027, 6:00am AEDT",
+ "topline": [
+  "Copper is the year's first shock: a 15% US tariff on refined copper takes effect today and doubles to 30% in 2028. Comex copper jumped as much as 18.6% to US$6.4965 a pound on Thursday, London rose as much as 9%, and Shanghai hit its 9% daily limit — with about a year's supply already stockpiled in the US and Shanghai inventories down to 19,493 tonnes from 433,458 tonnes in March.",
+  "The Fed minutes landed hawkish: officials said progress on taming inflation had stalled, with some supporting a half-point rate increase in December. Oil jumped and Treasury yields rose as Trump weighed fresh strikes on Iran, so the sticky-inflation theme starts 2027 with energy and rates pulling the same way.",
+  "Data-centre power is being contracted in gigawatts, not megawatts: Xcel Energy disclosed a 20-year deal to supply about 4.4GW to an unnamed hyperscaler, requiring roughly US$8 billion of new capital spending. Note on data: the repo markets file is from 12:44pm Sydney on 31 December (ASX intraday, US 30 December close), so Thursday's US session is not in the dashboard."
+ ],
+ "coverage": {
+  "sources_ok": 136,
+  "sources_missed": [
+   "ABS media releases",
+   "Morgan Stanley Thoughts on the Market",
+   "Matt Levine, Money Stuff",
+   "Australian Journal of Pharmacy",
+   "Fierce Biotech"
+  ]
+ },
+ "sections": [
+  {
+   "name": "Australian macro",
+   "summary": "A public-holiday lull after a soft final session: breadth on 31 December was 25 advancers to 158 decliners at the midday snapshot, with materials down 2.04% and real estate down 1.15%. The day's real news was corporate — Woolworths put a $1 billion figure on its cyberattack, Lendlease paid to exit Milan, and Novonix defaulted on its Yorkville funding.",
+   "checked": [
+    "ABC News Business",
+    "ASX company announcements",
+    "AFR headlines (via sweep)",
+    "RBA (no new release in sweep)",
+    "ABS (sweep error; no new release found)"
+   ],
+   "items": [
+    {
+     "id": "au-woolworths-cyber",
+     "headline": "Woolworths reveals $1 billion cost of cyber attack",
+     "body": "ABC reports Woolworths has put the cost of its cyberattack at about $1 billion in lost sales, with AP reporting the supermarket chain expects to resume online services in January after the attacks. That is a revenue hit of a size normally associated with a demand shock, not an IT incident, and it lands alongside the CommSec and Equifax breaches in the same week.",
+     "theme": "Cyber as an earnings risk",
+     "so_what": "So what: cyber is now a line item big enough to move a supermarket's year — watch for insurance, remediation capex and whether rivals gain share while online services restart.",
+     "source": {
+      "name": "ABC News Business",
+      "url": "https://www.abc.net.au/news/2026-12-31/impact-woolworths-cyber-attack-1-billion-dollars/107547270",
+      "access": "free"
+     }
+    },
+    {
+     "id": "au-lendlease-milan",
+     "headline": "Lendlease takes about $100 million loss to exit Milan development",
+     "body": "Lendlease told the ASX on Thursday it has agreed to sell its interest in the Milano Santa Giulia North development to Intesa Sanpaolo, Italy's largest banking group. Completion removes all future funding obligations, including about $160 million flagged for the first half of FY27, at the cost of an expected pre-tax operating loss of about $100 million in FY27, largely the write-down of the remaining $83 million held-for-sale asset. Lendlease shares were down 4.23% in the midday breadth snapshot.",
+     "theme": "Capital release and simplification",
+     "so_what": "So what: this is the capital-release program in miniature — a non-cash loss now to stop cash going into a non-core market; completion conditions are the thing to watch.",
+     "source": {
+      "name": "ASX company announcements (Lendlease)",
+      "url": "https://www.newsstack.io/article/lendlease-announces-sale-of-msg-north",
+      "access": "free"
+     }
+    },
+    {
+     "id": "au-novonix-default",
+     "headline": "Novonix defaults on Yorkville funding; lender may act from 20 January",
+     "body": "Novonix (ASX: NVX) said on 30 December an event of default had occurred under its July 2025 funding agreement with a Yorkville Advisors affiliate after it chose not to make the US$7 million amortisation payment due 21 December. US$15.9 million remains outstanding, interest rises from 5% to 18% a year while the default continues, and the company held about US$20.8 million cash on 29 December — enough to fund operations to about June 2027 if no further payments are made, but only to about mid-January if the full balance is demanded. The AFR put the story plainly: once worth $6 billion, now on the brink.",
+     "theme": "Battery supply chain outside China",
+     "so_what": "So what: a synthetic-graphite anode plant outside China still needs years of funding before sales carry it — 20 January, when the lender may enforce, is the date that decides whether this is a restructuring or a collapse.",
+     "source": {
+      "name": "ASX company announcements (Novonix)",
+      "url": "https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03183435",
+      "access": "free"
+     }
+    }
+   ],
+   "quick": [
+    {
+     "headline": "CommSec international clients' IDs stolen in third-party vendor hack",
+     "note": "AFR headline in sweep; no free version verified, so headline only.",
+     "source": "AFR (via sweep)",
+     "url": "https://www.afr.com",
+     "access": "paywalled"
+    },
+    {
+     "headline": "NDIS hits 800,000 participants as Labor struggles to curb growth",
+     "note": "AFR headline in sweep; fiscal pressure point for 2027.",
+     "source": "AFR (via sweep)",
+     "url": "https://www.afr.com",
+     "access": "paywalled"
+    },
+    {
+     "headline": "Consumers urged to check credit scores after Equifax breach",
+     "note": "ABC; fraudulent-loan fallout via Pepper Money.",
+     "source": "ABC News Business",
+     "url": "https://www.abc.net.au/news/2026-12-31/equifax-customers-fraudulent-loan-pepper-money/107546766",
+     "access": "free"
+    },
+    {
+     "headline": "Rubicon secures major US water stewardship contract",
+     "note": "ASX announcement, price-sensitive, 31 December 1:25pm.",
+     "source": "ASX company announcements (Rubicon)",
+     "url": "https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03183726",
+     "access": "free"
+    },
+    {
+     "headline": "End of half-price fares drives 18,000 Victorians to buy annual myki",
+     "note": "ABC; price elasticity in public transport, revealed.",
+     "source": "ABC News Business",
+     "url": "https://www.abc.net.au/news/2026-12-31/vic-half-price-public-transport-pass-purchases/107547318",
+     "access": "free"
+    }
+   ]
+  },
+  {
+   "name": "US macro",
+   "summary": "The December FOMC minutes, released after yesterday's sweep, are the story: inflation progress described as stalled and some officials backing a half-point rise. Labour data stayed calm on the surface — claims at 188,000 — but cyberattacks on state unemployment systems muddy the read, and oil and yields jumped together on Iran strike risk.",
+   "checked": [
+    "NYT Business",
+    "Federal Reserve press releases",
+    "Axios",
+    "WSJ headlines (via sweep)",
+    "Apollo Daily Spark (Torsten Slok)"
+   ],
+   "items": [
+    {
+     "id": "us-fomc-minutes",
+     "headline": "Fed officials said progress on taming inflation had 'stalled'",
+     "body": "Minutes of the 8–9 December FOMC meeting, published by the Federal Reserve on Wednesday (US time), showed some policymakers supported a half-point rate increase to bring inflation closer to the 2% target, the NYT reports. The FT reported US short-term borrowing costs at their highest in more than two years on Thursday as rising crude prices bolstered Fed rate-rise bets. This is the minutes release flagged as pending in yesterday's edition.",
+     "theme": "Sticky inflation",
+     "so_what": "So what: a Fed debating 50bp hikes while the S&P 500 finished the year up about 7% is the tension of 2027 — the 8 January jobs report is the next hard read.",
+     "source": {
+      "name": "NYT Business",
+      "url": "https://www.nytimes.com/2026/12/30/business/economy/inflation-fed-rates.html",
+      "access": "NYT subscription"
+     }
+    },
+    {
+     "id": "us-jobless-claims",
+     "headline": "Jobless claims rose to 188,000, but state systems were under cyberattack",
+     "body": "Initial claims rose 6,000 to a seasonally adjusted 188,000 in the week ended 26 December, below the 190,000 economists expected, and continuing claims eased to 1.637 million, the lowest since February 2023, the Labor Department said. Reuters reported cyberattacks on several states' unemployment insurance systems have muddled the picture, making a clear labour-market read difficult.",
+     "theme": "Sticky inflation",
+     "so_what": "So what: low-fire holds in the headline, but the measurement itself is now a cyber story — revisions matter more than usual.",
+     "source": {
+      "name": "US Department of Labor",
+      "url": "https://dol.gov/ui/data.pdf",
+      "access": "free"
+     }
+    },
+    {
+     "id": "us-oil-iran",
+     "headline": "Oil jumps as Trump weighs fresh strikes on Iran",
+     "body": "Reports that President Trump is considering a resumption of attacks on Iran jolted oil traders on Thursday, the NYT reports, and Axios reported Trump convened his national security team on Wednesday evening to weigh resuming major combat. The FT reported oil and Treasury yields jumping together, with stocks stumbling into the final session of 2026.",
+     "theme": "Energy security premium",
+     "so_what": "So what: an oil spike feeding straight into Fed hike bets is the 2026 transmission chain repeating — Hormuz bypass pipelines (yesterday's EIA card) cap the physical risk, not the price risk.",
+     "source": {
+      "name": "NYT Business",
+      "url": "https://www.nytimes.com/2026/12/31/business/oil-prices-iran-war.html",
+      "access": "NYT subscription"
+     }
+    }
+   ],
+   "quick": [
+    {
+     "headline": "Stock investors survived 2026, but few early assumptions did",
+     "note": "NYT: S&P 500 up 7% for the year entering the final session, after nearly ending in the red two weeks earlier.",
+     "source": "NYT Business",
+     "url": "https://www.nytimes.com/2026/12/31/business/stock-market-survival-2026-ai.html",
+     "access": "NYT subscription"
+    },
+    {
+     "headline": "Trump signs ban on war and death bets on prediction markets",
+     "note": "Axios; federally regulated markets can no longer take those bets.",
+     "source": "Axios",
+     "url": "https://www.axios.com/2026/12/30/trump-prediction-markets-war-death-bets-ban",
+     "access": "free"
+    },
+    {
+     "headline": "US airlines ask Trump not to impose tariffs on Brazilian jets",
+     "note": "NYT: proposed 10% tariff on Brazilian aircraft could lift fares.",
+     "source": "NYT Business",
+     "url": "https://www.nytimes.com/2026/12/31/us/tariffs-airplanes-brazil-trump.html",
+     "access": "NYT subscription"
+    },
+    {
+     "headline": "Family health coverage now costs US$28,000 a year",
+     "note": "Apollo Daily Spark chart of the day.",
+     "source": "Apollo Daily Spark (Torsten Slok)",
+     "url": "https://www.apolloacademy.com/wealth/insights-news/insights/daily-spark/family-health-coverage-now-costs-28k-a-year",
+     "access": "free"
+    },
+    {
+     "headline": "Odd Lots: what legendary Fed watcher Lou Crandall learned in 44 years",
+     "note": "Podcast; Money Market Observer's author on reading the Fed.",
+     "source": "Odd Lots",
+     "url": "https://omny.fm/shows/odd-lots/what-legendary-fed-watcher-lou-crandall-learned-in-his-44-year-career",
+     "access": "opinion"
+    }
+   ]
+  },
+  {
+   "name": "China macro and politics",
+   "summary": "Xi used the New Year gathering to set the frame for the 21st Party Congress in 2027: 2026 growth about 4.6% with GDP near 148 trillion yuan, and a call for a world-class military. Underneath the ceremony, Beijing passed its first overarching financial law and moved state firms further into the tech self-reliance drive, while the US copper tariff squeezed the world's biggest copper user.",
+   "checked": [
+    "SCMP China economy",
+    "SCMP China politics",
+    "CnEVPost",
+    "Caixin Global headlines (via sweep)",
+    "Pekingnology"
+   ],
+   "items": [
+    {
+     "id": "china-xi-speech",
+     "headline": "Xi puts 2026 growth at about 4.6% and focuses China on the 2027 Party Congress",
+     "body": "Xi Jinping told the CPPCC New Year gathering on Thursday that China's GDP is estimated to reach 148 trillion yuan in 2026, growing about 4.6% year on year, and that the main economic and social targets for the year were accomplished. The SCMP reports he pointed ahead to the Communist Party's national congress in 2027 and called for all-out efforts to build a world-class military. Full-year figures are still to be published by the statistics bureau.",
+     "theme": "China consumption and control",
+     "so_what": "So what: 4.6% at the low end of target with a congress year ahead argues for stability-first policy — targeted support, not a bazooka, consistent with yesterday's narrowed trade-in subsidies.",
+     "source": {
+      "name": "SCMP China politics",
+      "url": "https://www.scmp.com/news/china/politics/article/3379986/new-years-speech-xi-focuses-china-key-communist-party-congress",
+      "access": "free"
+     }
+    },
+    {
+     "id": "china-financial-law",
+     "headline": "China passes first overarching financial law for 'financial powerhouse' ambitions",
+     "body": "China has adopted its first overarching financial law, a milestone in Beijing's effort to strengthen the legal foundations for becoming a global financial powerhouse, the SCMP reports. Separately, China is moving closer to a law giving state-owned firms a bigger role in the tech self-reliance drive while tightening oversight of overseas state assets.",
+     "theme": "State capacity and self-reliance",
+     "so_what": "So what: law is becoming the delivery mechanism for industrial policy — the same week anti-spy rules were extended to AI and drones, with powers to inspect financial assets codified.",
+     "source": {
+      "name": "SCMP China economy",
+      "url": "https://www.scmp.com/economy/policy/article/3379946/china-passes-first-overarching-financial-law-underpin-powerhouse-ambitions",
+      "access": "free"
+     }
+    },
+    {
+     "id": "china-copper-squeeze",
+     "headline": "US copper tariffs cause an 'immediate squeeze' in China",
+     "body": "As US tariffs on refined copper push global prices sharply higher, analysts told the SCMP that China — the world's biggest user of the refined metal — could face greater market volatility and would seek to boost domestic supply. Shanghai copper hit its 9% daily limit on Thursday and Shanghai inventories have fallen from 433,458 tonnes in March to 19,493 tonnes, Mining.com reports citing The Copper Journal.",
+     "theme": "Critical minerals and tariffs",
+     "so_what": "So what: the tariff pulls metal into the US through 2027 and tightens the rest of the world — Chinese smelters and fabricators are the squeeze point, Australian copper the beneficiary.",
+     "source": {
+      "name": "SCMP China economy",
+      "url": "https://www.scmp.com/economy/china-economy/article/3379977/why-us-new-copper-tariffs-are-causing-immediate-squeeze-china",
+      "access": "free"
+     }
+    }
+   ],
+   "quick": [
+    {
+     "headline": "China's new anti-spy rules target AI and drones",
+     "note": "SCMP: enforcement rule book expands the intelligence agency's toolkit, including inspecting financial assets.",
+     "source": "SCMP China politics",
+     "url": "https://www.scmp.com/news/china/politics/article/3379931/chinas-new-anti-spy-rules-target-ai-and-drones-codify-powers-inspect-financial-assets",
+     "access": "free"
+    },
+    {
+     "headline": "PLA activity around Taiwan dropped in 2026",
+     "note": "SCMP: reversal of the steady escalation since August 2022; will it continue?",
+     "source": "SCMP China politics",
+     "url": "https://www.scmp.com/news/china/military/article/3379965/pla-activity-around-taiwan-dropped-2026-will-trend-continue-new-year",
+     "access": "free"
+    },
+    {
+     "headline": "Alibaba's chip unit targets telecom sales ahead of listing",
+     "note": "Caixin headline in sweep; no free version verified.",
+     "source": "Caixin Global (via sweep)",
+     "url": "https://www.caixinglobal.com",
+     "access": "paywalled"
+    },
+    {
+     "headline": "How Chinese citizens see the world in 2026",
+     "note": "Pekingnology (opinion): rare mainland survey — more optimism on US–China ties, less support for further opening, optimism on AI.",
+     "source": "Pekingnology",
+     "url": "https://www.pekingnology.com/p/how-chinese-citizens-see-the-world",
+     "access": "opinion"
+    },
+    {
+     "headline": "Shanghai extends free EV licence plates for 2027, ends corporate eligibility",
+     "note": "CnEVPost: support narrows to individual buyers, matching the trade-in subsidy pattern.",
+     "source": "CnEVPost",
+     "url": "https://cnevpost.com/2026/12/31/shanghai-extends-free-ev-plate-2027-ends-corporate-buyers/?ref=rss",
+     "access": "free"
+    }
+   ]
+  },
+  {
+   "name": "Global macro",
+   "summary": "The dollar's 2026 rise wrong-footed bears and may do so again in 2027, investors told Reuters via the Economic Times, as higher-for-longer US rates draw overseas buying. India was the bond-market casualty of the year — worst performance since 2022 on the oil shock and rate hikes — and the yen stayed weak enough to keep Bank of Japan intervention talk alive.",
+   "checked": [
+    "Economic Times (India) markets",
+    "Nikkei Asia",
+    "WSJ headlines (via sweep)",
+    "Brookings (via sweep)"
+   ],
+   "items": [
+    {
+     "id": "global-dollar-2027",
+     "headline": "Dollar may wrong-foot bears again in 2027, investors say",
+     "body": "The dollar's 2026 rise caught investors off guard as expectations of higher interest rates delivered annual gains, and analysts point to the rate outlook, economic growth and overseas buying of US stocks and bonds as key supports into 2027. The repo markets file had the US dollar index at 106.967 and AUD/USD at 0.6475 at midday Thursday Sydney time.",
+     "theme": "Sticky inflation",
+     "so_what": "So what: a strong dollar with the Fed debating hikes is a tightening impulse for everyone else — AUD at 0.6475 already prices a lot of it.",
+     "source": {
+      "name": "Economic Times (India) markets",
+      "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/dollar-may-wrong-foot-bears-again-in-2027-say-investors/articleshow/137204266.cms",
+      "access": "free"
+     }
+    },
+    {
+     "id": "global-india-bonds",
+     "headline": "Indian bonds suffer worst year since 2022 on oil shock and rate hikes",
+     "body": "Indian bonds posted their worst performance in four years in 2026 as yields climbed amid higher oil prices, rising US yields and inflation; oil surged 47% on fears of conflict involving Iran and the RBI raised rates, the Economic Times reports. The rupee ended 2026 about 4% lower, its ninth annual fall, despite the central bank's defences.",
+     "theme": "Energy security premium",
+     "so_what": "So what: India is the cleanest read on what an Iran oil premium does to an importing economy — bond yields first, currency second, policy third.",
+     "source": {
+      "name": "Economic Times (India) markets",
+      "url": "https://economictimes.indiatimes.com/markets/bonds/indian-bonds-suffer-worst-year-since-2022-on-oil-shock-rate-hikes/articleshow/137201377.cms",
+      "access": "free"
+     }
+    },
+    {
+     "id": "global-sebi-ipo",
+     "headline": "SEBI overhauls IPO rules; minimum SME application halved",
+     "body": "India's securities regulator has overhauled IPO rules, halving the minimum SME IPO application size to Rs 1 lakh from Rs 2 lakh and introducing market-capitalisation-based listing criteria, the Economic Times reports. India's IPO market raised a record Rs 1.93 lakh crore in 2026, led by Jio Platforms and NSE.",
+     "theme": "Capital formation in Asia",
+     "so_what": "So what: record issuance plus looser entry rules is either deepening or late-cycle froth — the aftermarket performance of the 2026 cohort decides.",
+     "source": {
+      "name": "Economic Times (India) markets",
+      "url": "https://economictimes.indiatimes.com/markets/stocks/news/sebi-overhauls-sme-ipo-framework-minimum-application-size-cut-to-rs-1-lakh/articleshow/137199366.cms",
+      "access": "free"
+     }
+    }
+   ],
+   "quick": [
+    {
+     "headline": "Yen weakness keeps BOJ intervention expectations alive",
+     "note": "WSJ headline in sweep; no free version verified.",
+     "source": "WSJ Markets headlines (via sweep)",
+     "url": "https://www.wsj.com",
+     "access": "Apple News+"
+    },
+    {
+     "headline": "The forces shaping America's fiscal future",
+     "note": "Brookings overview piece in sweep; original link not resolved, headline only.",
+     "source": "Brookings (via sweep)",
+     "url": "https://www.brookings.edu",
+     "access": "free"
+    },
+    {
+     "headline": "Fujitsu plans US$1.8 billion quantum computing build-up in Japan",
+     "note": "Nikkei Asia headline in sweep.",
+     "source": "Nikkei Asia",
+     "url": "https://asia.nikkei.com/business/technology/fujitsu-plans-1.8bn-quantum-computing-build-up-in-japan",
+     "access": "paywalled"
+    },
+    {
+     "headline": "Rupee falls for ninth year as oil and outflows test RBI defences",
+     "note": "Economic Times: about 4% lower in 2026, back from record lows when oil eased.",
+     "source": "Economic Times (India) markets",
+     "url": "https://economictimes.indiatimes.com/markets/forex/forex-news/rupee-falls-for-ninth-year-as-oil-outflows-test-rbi-defences/articleshow/137197269.cms",
+     "access": "free"
+    }
+   ]
+  },
+  {
+   "name": "Tech and AI",
+   "summary": "Security, not models, led the tech news into year-end: Datadog disclosed a partner-data breach via a stored application key, days after Google's Gemini code theft and Anthropic's distillation fight. On the supply side, TrendForce says component shortages are driving up 1.6T optical transceiver costs, while memory prices diverge — NAND plunging, DRAM gains slowing.",
+   "checked": [
+    "The Information",
+    "Bloomberg Technology headlines",
+    "TrendForce press centre",
+    "TechCrunch",
+    "The Quantum Insider"
+   ],
+   "items": [
+    {
+     "id": "tech-datadog-breach",
+     "headline": "Hackers breached Datadog system and accessed partner data",
+     "body": "An unauthorised party gained access to a Datadog system earlier this week and obtained sensitive information, The Information reported, citing a security notice Datadog sent to a partner network company on Wednesday. Reuters reported the intruder used a stored application key to access a partner's API keys, organisation settings and user contact information; Datadog removed the access and blocked the IP addresses, and its shares fell more than 3%. No archived copy of the original was found, so the Reuters report is linked.",
+     "theme": "Cyber as an earnings risk",
+     "so_what": "So what: the observability vendor itself is now the breach vector — API-key hygiene across the SaaS supply chain is the second-order audit every enterprise will run in January.",
+     "source": {
+      "name": "Reuters",
+      "url": "https://srnnews.com/hackers-breached-datadog-system-and-accessed-partner-data-the-information-reports/",
+      "access": "free"
+     }
+    },
+    {
+     "id": "tech-optical-shortage",
+     "headline": "Component shortages drive up 1.6T optical transceiver costs: TrendForce",
+     "body": "TrendForce says widespread optical communication component shortages are driving up 1.6T optical transceiver costs, setting the stage for price hikes on next-generation products. A separate TrendForce item in the sweep reports 1.6T modules reportedly up to 30% higher as DSP supply tightens.",
+     "theme": "AI interconnect bottleneck",
+     "so_what": "So what: the bottleneck keeps moving — GPUs, then memory, now the optics between racks; pricing power sits with whoever holds the scarce component.",
+     "source": {
+      "name": "TrendForce press centre",
+      "url": "https://www.trendforce.com/presscenter/news/20261231-13382.html",
+      "access": "free"
+     }
+    },
+    {
+     "id": "tech-snap-settlement",
+     "headline": "Snap settles child-safety claims with states; figures differ by source",
+     "body": "Snap agreed to settle a bipartisan child-safety lawsuit brought by 39 state and local attorneys general, Axios reports, in what it calls a historic agreement that will force changes to Snapchat. The NYT reported Snap will pay US$350 million and introduce limits on teen time in the app; Bloomberg and The Information put the deal at up to US$500 million — the difference appears to be what is counted, and neither figure is confirmed here beyond those reports.",
+     "theme": "Platform regulation",
+     "so_what": "So what: Snap joining Meta in settling sets the template — money plus product guardrails; the question is whether guardrails, not damages, are the binding constraint on engagement.",
+     "source": {
+      "name": "Axios",
+      "url": "https://www.axios.com/2026/12/30/snap-meta-social-media-settlement",
+      "access": "free"
+     }
+    }
+   ],
+   "quick": [
+    {
+     "headline": "Nearly 190 new unicorns minted in 2026",
+     "note": "TechCrunch list; AI drove a unicorn a month pace.",
+     "source": "TechCrunch",
+     "url": "https://techcrunch.com/2026/12/31/nearly-190-new-unicorns-were-minted-in-2026-here-they-are/",
+     "access": "free"
+    },
+    {
+     "headline": "NSA advises urgent switch from encryption most vulnerable to AI",
+     "note": "The Information: agencies urged faster post-quantum migration after frontier-lab mathematical discoveries.",
+     "source": "The Information",
+     "url": "https://www.theinformation.com/briefings/nsa-advises-urgent-switch-encryption-methods-vulnerable-ai",
+     "access": "paywalled"
+    },
+    {
+     "headline": "Hong Kong PolyU establishes 150-kilometre quantum encryption network",
+     "note": "The Quantum Insider: chip-based network with China Mobile Hong Kong.",
+     "source": "The Quantum Insider",
+     "url": "https://thequantuminsider.com/2026/12/31/hong-kong-polyu-establishes-150-kilometer-quantum-encryption-network/",
+     "access": "free"
+    },
+    {
+     "headline": "Tesla heads for first yearly decline since 2022; Micron falls again",
+     "note": "Bloomberg Stock Movers: AI excitement fizzles, scuppered SpaceX merger cited.",
+     "source": "Bloomberg Technology headlines",
+     "url": "https://www.bloomberg.com/news/videos/2026-12-31/tesla-heads-for-yearly-decline-micron-falls-again-video",
+     "access": "paywalled"
+    },
+    {
+     "headline": "Coinbase says deposit bug led to US$87.5 million corporate fund loss",
+     "note": "The Information: Christmas Day Solana processing flaw exploited.",
+     "source": "The Information",
+     "url": "https://www.theinformation.com/briefings/coinbase-says-deposit-bug-led-87-5-million-corporate-fund-loss",
+     "access": "paywalled"
+    }
+   ]
+  },
+  {
+   "name": "Defence, industry and geopolitics",
+   "summary": "Washington closed the year with industrial policy as defence policy: Chinese cars banned from the US until at least 2042, and a new National Space Security Strategy asserting US 'manifest destiny' in space. The Pentagon's China report kept coming — sixth-generation naval fighter, a likely nuclear-powered carrier — while Europe gears up for the drone-wingman race.",
+   "checked": [
+    "Breaking Defense",
+    "The War Zone",
+    "NYT Business",
+    "Splash247 (shipping)",
+    "CnEVPost"
+   ],
+   "items": [
+    {
+     "id": "defence-chinese-cars-ban",
+     "headline": "Trump signs bill banning Chinese cars from the US until at least 2042",
+     "body": "President Trump signed legislation locking China, the world's largest auto exporter, out of the US market for at least 15 years, the NYT reports; CnEVPost reports the bill bans import, production and sale of Chinese cars and extends restrictions on heavy-duty trucks and buses to 2032. ABC reports the ban runs until at least 2042.",
+     "theme": "Autos and trade blocs",
+     "so_what": "So what: Chinese makers' growth now routes entirely through Europe, Australia and emerging markets — which raises the competitive pressure in exactly the markets Australian buyers see.",
+     "source": {
+      "name": "NYT Business",
+      "url": "https://www.nytimes.com/2026/12/31/us/politics/trump-us-chinese-cars-ban.html",
+      "access": "NYT subscription"
+     }
+    },
+    {
+     "id": "defence-china-naval-fighter",
+     "headline": "China eyeing sixth-generation naval fighter, Pentagon report says",
+     "body": "The War Zone reports China is making major progress on its newest, largest and likely first nuclear-powered aircraft carrier, and is eyeing a sixth-generation naval fighter, per the Pentagon's annual China military report. Breaking Defense reported from the same document yesterday that China is poised to overtake Russia in arms exports; the SCMP notes US advances in 2026 included a first long-range hypersonic missile battery and a live-fire uncrewed combat aircraft test.",
+     "theme": "AUKUS and Indo-Pacific balance",
+     "so_what": "So what: carrier aviation is the long-lead item — hulls and naval fighters ordered now decide the 2030s balance that AUKUS planning assumes.",
+     "source": {
+      "name": "The War Zone",
+      "url": "https://www.twz.com/sea/china-eying-sixth-generation-naval-fighter-pentagon-report",
+      "access": "free"
+     }
+    },
+    {
+     "id": "defence-space-strategy",
+     "headline": "Trump's National Space Security Strategy aims to protect commercial Moon and Mars efforts",
+     "body": "Breaking Defense reports the new strategy asserts US 'manifest destiny' in space, drawing concern from former officials and experts about rhetoric extending beyond Earth. SpaceX separately filed with the FCC for a 605-satellite 'Lunarlink' Moon network, DatacenterDynamics reports.",
+     "theme": "Space as infrastructure",
+     "so_what": "So what: strategy documents plus constellation filings are how a lunar economy gets claimed before it exists — spectrum and landing-site norms are the picks and shovels.",
+     "source": {
+      "name": "Breaking Defense",
+      "url": "https://breakingdefense.com/2026/12/trumps-national-space-security-strategy-aims-to-protect-commercial-efforts-on-moon-mars-and-beyond/",
+      "access": "free"
+     }
+    }
+   ],
+   "quick": [
+    {
+     "headline": "Will Europe's drone-wingman push instil industry confidence?",
+     "note": "Breaking Defense 2027 preview: Europe joins the collaborative combat aircraft race.",
+     "source": "Breaking Defense",
+     "url": "https://breakingdefense.com/2026/12/will-europes-cca-push-instill-industry-confidence-2027-preview/",
+     "access": "free"
+    },
+    {
+     "headline": "COSCO rounds off year with US$1 billion boxship order",
+     "note": "Splash247: 12 newbuilds at Huangpu Wenchong.",
+     "source": "Splash247 (shipping)",
+     "url": "https://splash247.com/cosco-rounds-off-year-with-1bn-boxship-order/",
+     "access": "free"
+    },
+    {
+     "headline": "Saipem lands US$3 billion offshore deal in Africa",
+     "note": "Splash247: contract from an Eni-controlled company in Sub-Saharan Africa.",
+     "source": "Splash247 (shipping)",
+     "url": "https://splash247.com/saipem-lands-3bn-offshore-deal-in-africa/",
+     "access": "free"
+    },
+    {
+     "headline": "Xpeng flying-car unit reportedly to cut about 60% of staff",
+     "note": "CnEVPost: Aridge missed its mass-production goal and type certificate.",
+     "source": "CnEVPost",
+     "url": "https://cnevpost.com/2026/12/31/xpeng-aridge-cut-staff-missing-production-goal-report/?ref=rss",
+     "access": "free"
+    },
+    {
+     "headline": "CATL-backed AutoFlight eVTOL sets 905.6 km single-flight record",
+     "note": "CnEVPost: 2-ton hybrid flew 4 hours 27 minutes at 206 km/h average.",
+     "source": "CnEVPost",
+     "url": "https://cnevpost.com/2026/12/31/autoflights-2-ton-hybrid-evtol-sets-record-single-flight/?ref=rss",
+     "access": "free"
+    }
+   ]
+  },
+  {
+   "name": "Energy",
+   "summary": "Power for AI dominated: Xcel's 4.4GW hyperscale deal is the largest single data-centre power commitment in the sweep, and Amazon has reportedly locked up 20 years of nuclear power, per Doomberg's headline. Oil's Iran premium and the Hormuz bypass pipelines frame the fossil side; geothermal and fusion startups took the long-dated slots.",
+   "checked": [
+    "DatacenterDynamics",
+    "Bloomberg Technology headlines",
+    "World Nuclear News",
+    "TechCrunch",
+    "AEMO media releases (via sweep)"
+   ],
+   "items": [
+    {
+     "id": "energy-xcel-hyperscale",
+     "headline": "Xcel strikes 20-year, 4.4GW hyperscale data-centre power deal",
+     "body": "Xcel Energy disclosed in an SEC filing a 20-year electric service agreement with an unnamed hyperscaler, supported by about 4,400MW of new generation — 3,000MW company-owned and 1,400MW from power purchase agreements — requiring about US$8 billion of incremental capital investment, with the hyperscaler responsible for those costs under credit protections. Regulatory approval will be sought in 2027; Xcel had already planned US$7 billion of spending through 2031 for 2GW of contracted data centres.",
+     "theme": "Data-centre power",
+     "so_what": "So what: utilities are becoming AI capex vehicles with regulated returns — the approval process, and who bears stranded-asset risk, is where the value question sits.",
+     "source": {
+      "name": "DatacenterDynamics",
+      "url": "https://www.datacenterdynamics.com/en/news/xcel-energy-enters-into-20-year-44gw-hyperscale-data-center-energy-deal/",
+      "access": "free"
+     }
+    },
+    {
+     "id": "energy-geothermal-2027",
+     "headline": "Geothermal promises to start reshaping the grid in 2027",
+     "body": "TechCrunch reports geothermal power made big strides in 2026, setting it up for a big 2027, as enhanced geothermal moves from pilots toward contracted capacity. It sits alongside a new wave of fusion startups promising cheaper, faster plants with AI-enabled design, also reported by TechCrunch this week.",
+     "theme": "Firm clean power",
+     "so_what": "So what: firm, carbon-free, drillable power is the scarce product hyperscalers want — geothermal's learning curve is the one to track against SMR timelines.",
+     "source": {
+      "name": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/30/geothermal-promises-to-start-reshaping-the-grid-in-2027/",
+      "access": "free"
+     }
+    },
+    {
+     "id": "energy-nuclear-2027",
+     "headline": "World Nuclear Association sets out what to watch in 2027",
+     "body": "World Nuclear News published an edited transcript of WNA director general Sama Bilbao y León on the priorities, key events and likely big developments in new nuclear capacity in 2027. Indonesia separately gave a positive preliminary assessment of Rosatom's floating power plant design with two RITM-200M small modular reactors, finding no fundamental obstacles in a preliminary safety review.",
+     "theme": "Nuclear and SMRs",
+     "so_what": "So what: floating SMRs for archipelago grids and hyperscaler PPAs are the two demand pools that could finally give SMRs an order book.",
+     "source": {
+      "name": "World Nuclear News",
+      "url": "https://www.world-nuclear-news.org/articles/in-quotes-what-to-watch-out-for-in-2027",
+      "access": "free"
+     }
+    }
+   ],
+   "quick": [
+    {
+     "headline": "Amazon just locked up 20 years of nuclear power",
+     "note": "Doomberg headline in sweep (expert commentary); details not verified beyond headline.",
+     "source": "Doomberg (via sweep)",
+     "url": "https://doomberg.substack.com",
+     "access": "opinion"
+    },
+    {
+     "headline": "Next wave of fusion startups promise cheaper and faster",
+     "note": "TechCrunch: AI-enabled design as the claimed edge.",
+     "source": "TechCrunch",
+     "url": "https://techcrunch.com/2026/12/31/the-next-wave-of-fusion-power-startups-promise-to-do-it-cheaper-and-faster/",
+     "access": "free"
+    },
+    {
+     "headline": "Indonesia gives positive preliminary assessment of floating nuclear design",
+     "note": "World Nuclear News: Rosatom RITM-200M design, no fundamental obstacles found.",
+     "source": "World Nuclear News",
+     "url": "https://www.world-nuclear-news.org/articles/indonesia-positive-preliminary-assessment-of-floating-power-plant-design",
+     "access": "free"
+    },
+    {
+     "headline": "Nio ends 2026 with 4,524 battery swap stations, targets 1,000 more in 2027",
+     "note": "CnEVPost: 841 added in 2026, up from about 680 in each of the prior two years.",
+     "source": "CnEVPost",
+     "url": "https://cnevpost.com/2026/12/31/nio-ends-2026-with-4524-battery-swap-stations-china/?ref=rss",
+     "access": "free"
+    }
+   ]
+  },
+  {
+   "name": "Commodities",
+   "summary": "Copper rewrote the year-end: a 15% tariff from today, 30% in 2028, Comex up 18.6% intraday and miners surging in overnight trade, including BHP up 6% and Rio Tinto 4.5% in New York. In Sydney's early close BHP finished 1% higher and Sandfire jumped 4%. Gold's 2027 outlook and lithium's long-life plans filled out a quieter tail.",
+   "checked": [
+    "Mining.com",
+    "Bloomberg Markets headlines",
+    "SCMP China economy"
+   ],
+   "items": [
+    {
+     "id": "commodities-copper-tariff",
+     "headline": "Copper soars more than 18% in New York as Trump imposes tariff on refined metal",
+     "body": "Comex copper for March delivery jumped as much as 18.6% to US$6.4965 a pound (US$14,322 a tonne) on Thursday after the 15% tariff on refined copper imports was proclaimed with barely a day's notice, Mining.com reports; London rose as much as 9% to US$13,088 a tonne and Shanghai hit its 9% daily limit. The duty doubles to 30% in 2028, derivative products are to follow, and Chile — 46% of US refined imports — is expected to seek an exemption. US stocks of about 1.7 million tonnes, roughly a year's consumption, may explain why New York has not priced the full duty.",
+     "theme": "Critical minerals and tariffs",
+     "so_what": "So what: a two-year escalating tariff with a year's stockpile in the US means metal keeps flowing to America through 2027 and stays tight elsewhere — smelter capacity, not mine supply, is the binding constraint.",
+     "source": {
+      "name": "Mining.com",
+      "url": "https://www.mining.com/copper-price-soars-17-in-new-york-as-trump-imposes-tariff-on-refined-metal/",
+      "access": "free"
+     }
+    },
+    {
+     "id": "commodities-core-lithium",
+     "headline": "Core Lithium eyes 12-year Finniss underground mine",
+     "body": "Core Lithium's planned expansion would underpin the long-term future of Finniss in the Northern Territory, where Core resumed mining in May 2026, Mining.com reports. The 12-year underground plan is a bet that lithium prices support a longer-life, higher-cost operation than the original open pit.",
+     "theme": "Lithium restart economics",
+     "so_what": "So what: restarts and life extensions at Australian lithium mines are the supply response to watch if prices hold — each one caps the next spike.",
+     "source": {
+      "name": "Mining.com",
+      "url": "https://www.mining.com/core-lithium-eyes-12-year-finniss-underground-mine/",
+      "access": "free"
+     }
+    },
+    {
+     "id": "commodities-sandvik",
+     "headline": "Sandvik to invest €80 million in Tampere factory expansion",
+     "body": "Sandvik will invest €80 million expanding its Tampere factory in Finland, with new facilities planned to be operational by the end of 2028, Mining.com reports. It is a small but telling capex signal from the mining-equipment chain into a year of critical-minerals competition.",
+     "theme": "Mining equipment capex",
+     "so_what": "So what: equipment makers expanding capacity is a coincident indicator miners are spending — orders lead production by years.",
+     "source": {
+      "name": "Mining.com",
+      "url": "https://www.mining.com/sandvik-to-invest-e80-million-in-tampere-factory-expansion/",
+      "access": "free"
+     }
+    }
+   ],
+   "quick": [
+    {
+     "headline": "New year's resolutions for miners navigating geopolitical risk in 2027",
+     "note": "Mining.com: critical-minerals race brings miners closer to political power.",
+     "source": "Mining.com",
+     "url": "https://www.mining.com/new-years-resolutions-for-miners-navigating-geopolitical-risk-in-2027/",
+     "access": "free"
+    },
+    {
+     "headline": "Trump announces 15% tariff on refined copper (Bloomberg video)",
+     "note": "Bloomberg: end of more than a year of uncertainty; scramble for copper expected.",
+     "source": "Bloomberg Markets headlines",
+     "url": "https://www.bloomberg.com/news/videos/2026-12-31/trump-announces-15-tariff-on-refined-copper-video",
+     "access": "paywalled"
+    },
+    {
+     "headline": "Gold futures rise as Middle East risk lifts oil",
+     "note": "WSJ headline in sweep.",
+     "source": "WSJ Markets headlines (via sweep)",
+     "url": "https://www.wsj.com",
+     "access": "Apple News+"
+    }
+   ]
+  },
+  {
+   "name": "Health",
+   "summary": "GLP-1 price competition opened the year: Lilly cut Zepbound by US$100 for the first two months against Novo's newly approved Glemway. Biotech's tail was consolidation and exits — Seres seeking a new home for live biotherapeutics, Oura refreshing its postponed IPO filing — while US hospital consolidation drew antitrust settlements.",
+   "checked": [
+    "Endpoints News",
+    "Fierce Healthcare",
+    "STAT News",
+    "Apollo Daily Spark (Torsten Slok)",
+    "ClinicalTrials.gov phase 3 (industry)"
+   ],
+   "items": [
+    {
+     "id": "health-lilly-zepbound",
+     "headline": "Lilly cuts Zepbound price to take on Novo's new obesity med Glemway",
+     "body": "Eli Lilly is cutting the price of Zepbound, the biggest-selling obesity drug in existence, by US$100 for the first two months, Endpoints reports; its summary puts the lowest doses at US$199–299 a month against Novo's newly approved Glemway at US$149–299 a month. The full article is behind a sign-up wall, so figures beyond the summary are not claimed here.",
+     "theme": "GLP-1 competition",
+     "so_what": "So what: the obesity market is moving from scarcity pricing to share pricing — volume, adherence and payer coverage now decide the winner, not list price.",
+     "source": {
+      "name": "Endpoints News",
+      "url": "https://endpoints.news/lilly-cuts-zepbound-price-to-take-on-novos-new-obesity-med-glemway/",
+      "access": "free"
+     }
+    },
+    {
+     "id": "health-seres",
+     "headline": "Seres caps 2026 with search for a new home for live biotherapeutics",
+     "body": "Seres Therapeutics' 15-year journey transforming gut microbes into treatments, beginning in Flagship Pioneering's labs, could be reaching its conclusion, Endpoints reports; the Cambridge biotech said on the penultimate day of 2026 it is seeking a new home for its live biotherapeutics platform.",
+     "theme": "Microbiome therapeutics",
+     "so_what": "So what: a platform pioneer looking for a home is the out-of-favour marker for microbiome — assets will change hands cheaply if the science still works.",
+     "source": {
+      "name": "Endpoints News",
+      "url": "https://endpoints.news/seres-caps-2026-with-search-for-a-new-home-for-live-biotherapeutics/",
+      "access": "free"
+     }
+    },
+    {
+     "id": "health-oura-ipo",
+     "headline": "Oura refreshes registration filing months after postponing IPO",
+     "body": "Three months after pulling its initial public offering, smart-ring maker Oura filed an amended registration statement with the SEC on Wednesday, Endpoints reports. Oura had delayed its debut in September.",
+     "theme": "Health tech listings",
+     "so_what": "So what: a revived consumer-health IPO filing is a risk-appetite tell for 2027 listings — and a comp for every wearable and diagnostics name behind it.",
+     "source": {
+      "name": "Endpoints News",
+      "url": "https://endpoints.news/oura-refreshes-registration-filing-months-after-postponing-ipo/",
+      "access": "free"
+     }
+    }
+   ],
+   "quick": [
+    {
+     "headline": "Advocate Aurora agrees to US$575 million anticompetition settlement",
+     "note": "Fierce Healthcare: 2022 class action alleged market strength drove unreasonably high prices.",
+     "source": "Fierce Healthcare",
+     "url": "https://www.fiercehealthcare.com/providers/advocate-aurora-health-agrees-575m-settlement-anticompetition-class-action",
+     "access": "free"
+    },
+    {
+     "headline": "FTC order forces US Anesthesia Partners to scale back in Texas",
+     "note": "Fierce Healthcare: settlement over alleged roll-up scheme.",
+     "source": "Fierce Healthcare",
+     "url": "https://www.fiercehealthcare.com/regulatory/ftc-secures-11th-hour-settlement-pe-firm-welsh-carson-over-alleged-roll-scheme",
+     "access": "free"
+    },
+    {
+     "headline": "Alignment Health taps Weight Watchers for cobranded Medicare Advantage plans",
+     "note": "Fierce Healthcare: two plans centred on weight management.",
+     "source": "Fierce Healthcare",
+     "url": "https://www.fiercehealthcare.com/payers/alignment-health-taps-weight-watchers-new-cobranded-ma-plans",
+     "access": "free"
+    },
+    {
+     "headline": "Boehringer Ingelheim survodutide obesity study results posted",
+     "note": "ClinicalTrials.gov phase 3 listing; results posted, outcomes not summarised in sweep.",
+     "source": "ClinicalTrials.gov phase 3 (industry)",
+     "url": "https://clinicaltrials.gov/study/NCT06066515",
+     "access": "free"
+    }
+   ]
+  },
+  {
+   "name": "Water",
+   "summary": "A thin water day in the sweep, honestly labelled: the material items are cyber risk to bulk-water supply, an Australian water-technology contract win in the US, and China's seawater-hydrogen trial, which is as much a water story as an energy one. Heatwave warnings for eastern Australia sat in the sweep without a resolvable original link.",
+   "checked": [
+    "DatacenterDynamics",
+    "Bloomberg Technology headlines",
+    "ASX company announcements",
+    "Bureau of Meteorology (via sweep; original links unresolved)",
+    "SCMP China politics"
+   ],
+   "items": [
+    {
+     "id": "water-africa-cyber",
+     "headline": "Top Africa water firm sees cyberattacks as biggest risk",
+     "body": "Africa's largest bulk-water supplier identified cyberattacks as its leading strategic risk, ranking the threat higher than non-paying customers, Bloomberg reports. It echoes the week's pattern — Woolworths, Datadog, CommSec and US unemployment systems all hit in the same few days.",
+     "theme": "Water infrastructure resilience",
+     "so_what": "So what: when a water utility ranks hackers above bad debts, OT security capex for utilities stops being discretionary.",
+     "source": {
+      "name": "Bloomberg Technology headlines",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-31/top-africa-water-firm-sees-cyber-attacks-as-biggest-risk",
+      "access": "paywalled"
+     }
+    },
+    {
+     "id": "water-rubicon-contract",
+     "headline": "Rubicon secures major US water stewardship contract",
+     "body": "Rubicon Water announced a major US water stewardship contract in a price-sensitive ASX release on Thursday afternoon. Contract value and counterparty are in the announcement itself and are not summarised in the sweep, so no figures are claimed here.",
+     "theme": "Irrigation efficiency",
+     "so_what": "So what: Australian irrigation-efficiency technology selling into US water scarcity is the export version of the Murray–Darling story — read the announcement for scale.",
+     "source": {
+      "name": "ASX company announcements (Rubicon)",
+      "url": "https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03183726",
+      "access": "free"
+     }
+    },
+    {
+     "id": "water-seawater-hydrogen",
+     "headline": "China takes step closer to clean hydrogen with megawatt seawater trial",
+     "body": "China has carried out the world's largest sea trial of technology that makes hydrogen directly from seawater, the SCMP reports, bringing it closer to turning offshore wind into clean fuel for uses from steelmaking onward. Direct seawater electrolysis would remove the desalination step that freshwater scarcity imposes on coastal hydrogen projects.",
+     "theme": "Water for industry",
+     "so_what": "So what: if seawater electrolysis scales, the water constraint on coastal green hydrogen and steel loosens — and offshore wind gains a second customer.",
+     "source": {
+      "name": "SCMP China politics",
+      "url": "https://www.scmp.com/news/china/science/article/3379888/china-boosts-sea-hydrogen-production-160-times-megawatt-power-trial",
+      "access": "free"
+     }
+    }
+   ],
+   "quick": [
+    {
+     "headline": "Cash is king again? AI cyberattacks give physical money a new lease of life",
+     "note": "SCMP: payment-system disruption risk revives cash demand.",
+     "source": "SCMP China economy",
+     "url": "https://www.scmp.com/economy/policy/article/3379890/cash-king-again-ai-cyberattacks-give-physical-money-new-lease-life",
+     "access": "free"
+    },
+    {
+     "headline": "Salmon company Tassal to start using antibiotic florfenicol in Tasmania",
+     "note": "ABC: Bruny Island, Great Taylors Bay.",
+     "source": "ABC News Business",
+     "url": "https://www.abc.net.au/news/2026-12-31/tassal-florfenicol-use-bruny-island-great-taylors-bay/107546928",
+     "access": "free"
+    }
+   ]
+  }
+ ],
+ "calendar": [
+  {
+   "date": "2027-01-01",
+   "event": "US 15% tariff on refined copper takes effect; EU ban on seaborne Russian LNG and US 340B rebate pilot begin (per yesterday's edition)",
+   "why": "Copper flows reroute from today; replacement LNG cargo demand; hospital drug-discount cash flow changes."
+  },
+  {
+   "date": "2027-01-04",
+   "event": "ASIC online services scheduled to resume, 9am AEDT",
+   "why": "Whether the precautionary cyber shutdown ends quietly or extends."
+  },
+  {
+   "date": "2027-01-07",
+   "event": "US weekly jobless claims (week ended 2 January)",
+   "why": "First claims read with holiday distortion fading — and a check on cyberattack revisions."
+  },
+  {
+   "date": "2027-01-08",
+   "event": "US December jobs report",
+   "why": "Last major labour read before the Fed's late-January meeting, against hawkish minutes."
+  },
+  {
+   "date": "2027-01-20",
+   "event": "Novonix lender may exercise enforcement rights if default unremedied",
+   "why": "Decides restructuring versus collapse for the graphite anode maker."
+  },
+  {
+   "date": "2027-01-27",
+   "event": "Australian December-quarter CPI",
+   "why": "Key test for sticky inflation and the February RBA decision."
+  },
+  {
+   "date": "2027-02-09",
+   "event": "Amodei, Altman, Musk and Zuckerberg testify to Congress on AI (per Axios)",
+   "why": "First joint frontier-lab testimony; distillation, security and jobs on the agenda."
+  }
+ ],
+ "signals": [
+  {
+   "id": "sig-copper-tariff",
+   "theme": "Copper tariff squeeze",
+   "signal": "A 15% US tariff on refined copper takes effect 1 January, doubling to 30% in 2028; Comex jumped 18.6% intraday, Shanghai hit its daily limit, and Shanghai inventories are down to 19,493 tonnes from 433,458 tonnes in March.",
+   "why": "A year's supply already sits in the US, yet the escalating schedule keeps pulling metal in through 2027, tightening the rest of the world. The second-order winners are non-US smelters and Australian copper producers; the losers are Chinese fabricators and any manufacturer who priced copper off London.",
+   "strength": "Strong",
+   "horizon": "1–3 years",
+   "winners": [
+    "Australian copper producers (Sandfire, Capstone Copper)",
+    "BHP and Rio Tinto (copper exposure, US smelter for Rio)"
+   ],
+   "picks": [
+    "Copper smelting and refining capacity outside China",
+    "Scrap copper collection and recycling"
+   ],
+   "losers": [
+    "Chinese copper fabricators facing prompt tightness",
+    "US manufacturers paying tariff-inclusive prices"
+   ],
+   "confirm": "Chile or Canada fail to win exemptions; Shanghai inventories stay near record lows; Comex–London spread holds above US$1,000 a tonne.",
+   "kill": "Broad exemptions for major suppliers, or US demand destruction releases the stockpile back to the world market.",
+   "source": {
+    "name": "Mining.com",
+    "url": "https://www.mining.com/copper-price-soars-17-in-new-york-as-trump-imposes-tariff-on-refined-metal/",
+    "access": "free"
+   }
+  },
+  {
+   "id": "sig-sticky-inflation",
+   "theme": "Sticky inflation, hawkish Fed",
+   "signal": "December FOMC minutes show officials describing inflation progress as stalled, with some supporting a half-point increase; oil and yields jumped together on Iran strike risk on the final day of 2026.",
+   "why": "Rate-rise bets are being driven by energy, not demand — the combination that hurts equities and bonds simultaneously. Australian implications run through the AUD at 0.6475, imported inflation, and an RBA already out of step with peers.",
+   "strength": "Building",
+   "horizon": "under 12 months",
+   "winners": [
+    "Cash and short-duration instruments",
+    "Energy producers with unhedged oil exposure"
+   ],
+   "picks": [
+    "Inflation-linked bonds",
+    "Pricing-power consumer staples"
+   ],
+   "losers": [
+    "Long-duration growth equities",
+    "Highly leveraged property and infrastructure"
+   ],
+   "confirm": "December jobs report firm on 8 January; oil holds its premium; December-quarter Australian CPI on 27 January stays hot.",
+   "kill": "Oil premium fades without strikes and US inflation prints soften for two consecutive months.",
+   "source": {
+    "name": "NYT Business",
+    "url": "https://www.nytimes.com/2026/12/30/business/economy/inflation-fed-rates.html",
+    "access": "NYT subscription"
+   }
+  },
+  {
+   "id": "sig-hyperscaler-power",
+   "theme": "Hyperscaler power contracting",
+   "signal": "Xcel Energy disclosed a 20-year agreement to supply about 4.4GW to an unnamed hyperscaler, requiring about US$8 billion of incremental capital spending borne by the customer under credit protections.",
+   "why": "Single-customer power deals now rival national grid programs in size. Utilities become AI capex vehicles with regulated returns, while the stranded-asset question — who pays if the load never arrives — moves to regulators in 2027 approvals.",
+   "strength": "Strong",
+   "horizon": "1–3 years",
+   "winners": [
+    "Regulated utilities with hyperscaler contracts",
+    "Powered data-centre owners with contracted tenants"
+   ],
+   "picks": [
+    "Grid equipment, transformers and electrical contractors",
+    "Firm clean power: geothermal, nuclear, gas with storage"
+   ],
+   "losers": [
+    "Uncontracted speculative data-centre capacity",
+    "Ratepayers if cost allocation fails"
+   ],
+   "confirm": "Regulatory approval in 2027 with customer-borne costs intact; more multi-gigawatt single-customer filings.",
+   "kill": "Approvals impose costs on ratepayers and trigger political backlash that stalls further deals.",
+   "source": {
+    "name": "DatacenterDynamics",
+    "url": "https://www.datacenterdynamics.com/en/news/xcel-energy-enters-into-20-year-44gw-hyperscale-data-center-energy-deal/",
+    "access": "free"
+   }
+  },
+  {
+   "id": "sig-cyber-earnings",
+   "theme": "Cyber as an earnings risk",
+   "signal": "In one week: Woolworths put a $1 billion figure on cyberattack lost sales, Datadog disclosed a partner-data breach via a stored API key, CommSec clients' IDs were stolen via a vendor, and US state unemployment systems were attacked.",
+   "why": "Breaches have crossed from IT cost to revenue and measurement risk — a supermarket's year, a labour statistic's credibility. The second-order spend is identity, API-key governance and vendor-risk auditing across every enterprise supply chain.",
+   "strength": "Building",
+   "horizon": "under 12 months",
+   "winners": [
+    "Identity and access-management vendors",
+    "Cyber insurers with disciplined underwriting"
+   ],
+   "picks": [
+    "Vendor-risk and API-security tooling",
+    "Incident-response and remediation services"
+   ],
+   "losers": [
+    "Retailers and platforms with concentrated online revenue",
+    "SaaS vendors holding partner credentials"
+   ],
+   "confirm": "More listed companies quantifying breach costs in results; insurance pricing hardens for retail and SaaS.",
+   "kill": "Breach costs prove one-off and insurable at stable premiums with no repeat incidents.",
+   "source": {
+    "name": "ABC News Business",
+    "url": "https://www.abc.net.au/news/2026-12-31/impact-woolworths-cyber-attack-1-billion-dollars/107547270",
+    "access": "free"
+   }
+  },
+  {
+   "id": "sig-china-state-law",
+   "theme": "China legislates self-reliance",
+   "signal": "China adopted its first overarching financial law, moved to give state-owned firms a bigger statutory role in tech self-reliance, and issued anti-spy enforcement rules covering AI and drones — all in the final days of 2026.",
+   "why": "Industrial policy is being codified, which makes it harder to reverse in any trade thaw and raises compliance risk for foreign firms holding China assets. The investable read is continued state-directed capex into chips, robotics and finance, with private and foreign capital in a supporting role.",
+   "strength": "Building",
+   "horizon": "3–5 years",
+   "winners": [
+    "Chinese state-backed chip and robotics supply chains",
+    "Domestic Chinese financial infrastructure"
+   ],
+   "picks": [
+    "Semiconductor equipment localisation",
+    "Compliance and audit services for multinationals in China"
+   ],
+   "losers": [
+    "Foreign firms with large China state-asset exposure",
+    "Import-dependent Chinese private tech"
+   ],
+   "confirm": "Implementing rules publish with enforcement actions; SOE capex guidance for 2027 names self-reliance sectors.",
+   "kill": "Laws remain framework-only with no implementing rules or cases through 2027.",
+   "source": {
+    "name": "SCMP China economy",
+    "url": "https://www.scmp.com/economy/policy/article/3379946/china-passes-first-overarching-financial-law-underpin-powerhouse-ambitions",
+    "access": "free"
+   }
+  }
+ ],
+ "radar": [
+  {
+   "id": "rad-copper-spread",
+   "type": "Shortage or bottleneck",
+   "headline": "Comex–London copper spread blew out past US$1,200 a tonne at Thursday's highs",
+   "note": "A 15% duty priced in full would imply above US$1,900; the gap is the exemption bet.",
+   "source": "Mining.com",
+   "url": "https://www.mining.com/copper-price-soars-17-in-new-york-as-trump-imposes-tariff-on-refined-metal/",
+   "access": "free"
+  },
+  {
+   "id": "rad-optical",
+   "type": "Shortage or bottleneck",
+   "headline": "1.6T optical transceiver costs driven up by component shortages",
+   "note": "TrendForce; DSP supply tight, modules reportedly up to 30% higher.",
+   "source": "TrendForce press centre",
+   "url": "https://www.trendforce.com/presscenter/news/20261231-13382.html",
+   "access": "free"
+  },
+  {
+   "id": "rad-glp1-price",
+   "type": "Price threshold",
+   "headline": "Zepbound cut by US$100 for first two months against Novo's Glemway",
+   "note": "Lowest doses US$199–299 a month versus Glemway US$149–299, per Endpoints summary.",
+   "source": "Endpoints News",
+   "url": "https://endpoints.news/lilly-cuts-zepbound-price-to-take-on-novos-new-obesity-med-glemway/",
+   "access": "free"
+  },
+  {
+   "id": "rad-xcel",
+   "type": "Contract or order",
+   "headline": "Xcel signs 20-year, 4.4GW hyperscale power deal",
+   "note": "About US$8 billion incremental capex, customer-borne; approval sought in 2027.",
+   "source": "DatacenterDynamics",
+   "url": "https://www.datacenterdynamics.com/en/news/xcel-energy-enters-into-20-year-44gw-hyperscale-data-center-energy-deal/",
+   "access": "free"
+  },
+  {
+   "id": "rad-cosco",
+   "type": "Contract or order",
+   "headline": "COSCO orders 12 boxships for US$1 billion",
+   "note": "Splash247; bumper containership contracting year closes.",
+   "source": "Splash247 (shipping)",
+   "url": "https://splash247.com/cosco-rounds-off-year-with-1bn-boxship-order/",
+   "access": "free"
+  },
+  {
+   "id": "rad-unicorns",
+   "type": "Funding or capital",
+   "headline": "Nearly 190 new unicorns minted in 2026",
+   "note": "TechCrunch list; AI drove the pace — crowding marker.",
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/31/nearly-190-new-unicorns-were-minted-in-2026-here-they-are/",
+   "access": "free"
+  },
+  {
+   "id": "rad-quantum-hk",
+   "type": "Research or technology",
+   "headline": "Hong Kong PolyU establishes 150-kilometre quantum encryption network",
+   "note": "Chip-based network with China Mobile Hong Kong.",
+   "source": "The Quantum Insider",
+   "url": "https://thequantuminsider.com/2026/12/31/hong-kong-polyu-establishes-150-kilometer-quantum-encryption-network/",
+   "access": "free"
+  },
+  {
+   "id": "rad-chinese-cars",
+   "type": "Policy or regulation",
+   "headline": "Chinese cars banned from the US until at least 2042",
+   "note": "Import, production and sale banned; trucks and buses restricted to 2032.",
+   "source": "NYT Business",
+   "url": "https://www.nytimes.com/2026/12/31/us/politics/trump-us-chinese-cars-ban.html",
+   "access": "NYT subscription"
+  },
+  {
+   "id": "rad-novonix",
+   "type": "Out of favour",
+   "headline": "Novonix defaults on Yorkville funding; once worth $6 billion",
+   "note": "US$15.9 million outstanding at 18% default interest; lender may act from 20 January.",
+   "source": "ASX company announcements (Novonix)",
+   "url": "https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03183435",
+   "access": "free"
+  }
+ ],
+ "on_ideas": [],
+ "watch_changes": [
+  {
+   "theme": "Sticky inflation",
+   "stage": "Building",
+   "why": "FOMC minutes show some officials backed a 50bp rise in December; oil and yields jumped together on Iran risk. Australian CPI on 27 January is the local test."
+  },
+  {
+   "theme": "Critical minerals and tariffs",
+   "stage": "Building",
+   "why": "Copper tariff live from today at 15%, doubling in 2028; Shanghai inventories near record lows; yttrium controls already leaking (yesterday)."
+  },
+  {
+   "theme": "Data-centre capacity",
+   "stage": "Building",
+   "why": "Xcel's 4.4GW single-customer deal shows power contracting at national-program scale; consent and cost allocation remain the constraints."
+  },
+  {
+   "theme": "Chip export controls",
+   "stage": "Building",
+   "why": "China codifies self-reliance in law and anti-spy rules for AI and drones; Alibaba's chip unit targets telecom sales ahead of a listing (Caixin headline)."
+  },
+  {
+   "theme": "China consumption",
+   "stage": "Building",
+   "why": "Xi claims 4.6% growth for 2026; support stays targeted — Shanghai EV plates extended for individuals only, corporate eligibility ended."
+  }
+ ]
+}
