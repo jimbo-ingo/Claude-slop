@@ -1,11 +1,11 @@
 {
- "fetched_at_utc": "2026-12-31T23:27:40Z",
+ "fetched_at_utc": "2027-01-01T01:48:25Z",
  "window_hours": 48,
  "summary": {
   "sources": 141,
   "ok": 138,
-  "items": 579,
-  "links": "0/245 Google News links resolved"
+  "items": 558,
+  "links": "0/246 Google News links resolved"
  },
  "sources": [
   {
@@ -19,7 +19,7 @@
    "note": "feed ok (1 entries)",
    "fallback": "",
    "tier": "primary",
-   "seconds": 0.6,
+   "seconds": 0.4,
    "items": []
   },
   {
@@ -33,7 +33,7 @@
    "note": "feed ok (1 entries)",
    "fallback": "",
    "tier": "primary",
-   "seconds": 0.6,
+   "seconds": 0.4,
    "items": []
   },
   {
@@ -47,7 +47,7 @@
    "note": "HTTPError: 503 Server Error: Service Temporarily Unavailable for url: https://www.abs.gov.au/media-centre/media-releases",
    "fallback": "",
    "tier": "primary",
-   "seconds": 6.7,
+   "seconds": 7.3,
    "items": []
   },
   {
@@ -61,7 +61,7 @@
    "note": "page ok (10 links, 0 new)",
    "fallback": "",
    "tier": "primary",
-   "seconds": 0.7,
+   "seconds": 0.5,
    "items": []
   },
   {
@@ -76,7 +76,7 @@
    "note": "page ok (3 links, 0 new)",
    "fallback": "",
    "tier": "research",
-   "seconds": 0.7,
+   "seconds": 0.9,
    "items": []
   },
   {
@@ -91,7 +91,7 @@
    "note": "page ok (11 links, 0 new)",
    "fallback": "",
    "tier": "research",
-   "seconds": 0.6,
+   "seconds": 0.7,
    "items": []
   },
   {
@@ -105,7 +105,7 @@
    "note": "google news ok (1 results)",
    "fallback": "",
    "tier": "research",
-   "seconds": 0.9,
+   "seconds": 0.8,
    "items": [
     {
      "title": "What can public holidays teach us about regulation?",
@@ -129,7 +129,7 @@
    "note": "feed ok (50 entries)",
    "fallback": "",
    "tier": "research",
-   "seconds": 7.9,
+   "seconds": 8.9,
    "items": []
   },
   {
@@ -195,7 +195,7 @@
    "note": "feed ok (659 entries); matched 'Exchanges' by Goldman Sachs",
    "fallback": "",
    "tier": "research",
-   "seconds": 1.0,
+   "seconds": 1.3,
    "items": []
   },
   {
@@ -240,7 +240,7 @@
    "note": "feed ok (1787 entries); matched 'Thoughts on the Market' by Morgan Stanley",
    "fallback": "",
    "tier": "research",
-   "seconds": 6.9,
+   "seconds": 11.1,
    "items": [
     {
      "title": "Special Encore: The Fed's Path to More Hikes",
@@ -269,7 +269,7 @@
    "note": "page ok (4 links, 0 new)",
    "fallback": "",
    "tier": "research",
-   "seconds": 0.3,
+   "seconds": 0.4,
    "items": []
   },
   {
@@ -283,7 +283,7 @@
    "note": "page ok (5 links, 0 new)",
    "fallback": "",
    "tier": "research",
-   "seconds": 1.2,
+   "seconds": 3.9,
    "items": []
   },
   {
@@ -295,10 +295,10 @@
    "access": "free",
    "home": "",
    "status": "ok",
-   "note": "google news ok (98 results)",
+   "note": "google news ok (100 results)",
    "fallback": "",
    "tier": "research",
-   "seconds": 0.6,
+   "seconds": 0.8,
    "items": [
     {
      "title": "The forces shaping America’s fiscal future: Introduction and overview",
@@ -337,7 +337,7 @@
    "note": "page ok (13 links, 0 new)",
    "fallback": "",
    "tier": "research",
-   "seconds": 0.6,
+   "seconds": 1.5,
    "items": []
   },
   {
@@ -367,7 +367,7 @@
    "note": "feed ok (1331 entries); matched 'Odd Lots' by Bloomberg",
    "fallback": "",
    "tier": "commentary",
-   "seconds": 1.9,
+   "seconds": 2.3,
    "items": [
     {
      "title": "What Legendary Fed Watcher Lou Crandall Learned in His 44-Year Career",
@@ -388,7 +388,7 @@
    "note": "feed ok (10 entries); matched 'Best of Luck with Kyla Scanlon' by Vox Media Podcast Network",
    "fallback": "search",
    "tier": "commentary",
-   "seconds": 7.5,
+   "seconds": 7.6,
    "items": []
   },
   {
@@ -404,7 +404,7 @@
    "note": "feed ok (20 entries)",
    "fallback": "",
    "tier": "commentary",
-   "seconds": 0.8,
+   "seconds": 1.6,
    "items": []
   },
   {
@@ -419,7 +419,7 @@
    "note": "feed ok (430 entries); matched 'Plain English with Derek Thompson' by The Ringer",
    "fallback": "",
    "tier": "commentary",
-   "seconds": 0.9,
+   "seconds": 3.5,
    "items": []
   },
   {
@@ -434,7 +434,7 @@
    "note": "google news ok (13 results)",
    "fallback": "",
    "tier": "primary",
-   "seconds": 6.7,
+   "seconds": 6.6,
    "items": [
     {
      "title": "Billionaire Investor Stanley Druckenmiller Eliminated His Fund's Position in Alphabet and Piled Into a Stock That Is Positioning Itself Like Shopify But for Videogames",
@@ -455,15 +455,7 @@
     {
      "title": "George Soros and 6 Other Big Funds Bought IREN Last Quarter. Stanley Druckenmiller and 9 Others Sold. Who’s Right?",
      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNWHRUdFVzeGNnMnkwaTRFNmRsSFd5VjZBbTVpSUl0Z2tfZlplbDBYUHFrUHNHQWJRRU1VSjVZR3VTR0dRbllIWlpqcTFTQ0pGR1BpaGFVajBwYjZrXy1OVzdlQVlSM3hDaGNfTm5xcWtmYkJWV3FObXg5VVEyTXlwTERKZXhfWU5XRGNEbTNaMkFrT2R1RUVfODBOOXg2T1dpZUlTT1JicGRDZFRiZHpHTS1hSFY5R0NRTExDdFc3T2UxZzZWZW5hOUkzN1RvSnU0NW1zU092UEtiWHFldVNHT08yaw?oc=5",
-     "published": "2026-12-31T18:56:15+00:00",
-     "summary": "",
-     "publisher": "TIKR.com",
-     "via": "google-news"
-    },
-    {
-     "title": "Stanley Druckenmiller and 11 Other Big Funds Bought Seagate Last Quarter. It’s Down 34% Since. Time to Buy?",
-     "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOYWlQNnl5TnFQTzh0emdYZ2dFanl5aVFuRGNETHpxNG9ZTUd2ZWw3U0sweW9remdycFBOem1RMWQ3YmplbnB4b0JoU3JhUURxTmxJTnJvRmZ1a1RHci1wc3E5QXFyX2lMRGdVMlBuckJBeHY5azNDcjRYZXMzcGM5MjNfRTZ4RFhpdXFUTnZVRVJTXzVETjJCcmhLNDlDc0JJNWQtTnhMUGxxLW5OYklqUnFzMDN4MDAxRTd2b3lBTy1aTThjbHNn?oc=5",
-     "published": "2026-12-31T02:37:30+00:00",
+     "published": "2026-12-31T19:07:00+00:00",
      "summary": "",
      "publisher": "TIKR.com",
      "via": "google-news"
@@ -477,11 +469,11 @@
      "via": "google-news"
     },
     {
-     "title": "31% of Druckenmiller’s Stock List Is One Name: Natera (NTRA)",
-     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQTG0yZi11VnZDbEtzQ0JRd0ZjREZaQ09USXl6SGhmLS1wWXltTlZnLXdmN0V6bjJqbThIOGNRZDN1Ykd6RUtHZk1kdXFVM3lWeHVwYVNnb2FfX1R2R0l5bWoyQnBGdVBzQzhMU1BrY0NwT1RmTExoUjA2enVlbkk0a2R0bFN5d0xMMWJVV3R2YzBtQTg?oc=5",
-     "published": "2026-12-30T13:58:14+00:00",
+     "title": "Stanley Druckenmiller and 11 Other Big Funds Bought Seagate Last Quarter. It’s Down 34% Since. Time to Buy?",
+     "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOYWlQNnl5TnFQTzh0emdYZ2dFanl5aVFuRGNETHpxNG9ZTUd2ZWw3U0sweW9remdycFBOem1RMWQ3YmplbnB4b0JoU3JhUURxTmxJTnJvRmZ1a1RHci1wc3E5QXFyX2lMRGdVMlBuckJBeHY5azNDcjRYZXMzcGM5MjNfRTZ4RFhpdXFUTnZVRVJTXzVETjJCcmhLNDlDc0JJNWQtTnhMUGxxLW5OYklqUnFzMDN4MDAxRTd2b3lBTy1aTThjbHNn?oc=5",
+     "published": "2026-12-31T02:37:30+00:00",
      "summary": "",
-     "publisher": "FourWeekMBA",
+     "publisher": "TIKR.com",
      "via": "google-news"
     },
     {
@@ -525,6 +517,14 @@
      "via": "google-news"
     },
     {
+     "title": "28 Funds Dumped Alphabet While 14 Piled Into Meta—Quit Buying the Loser’s Dip",
+     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE96dkhGZ2lkalo4R2VQc3hoZ2xHSmNLOEFMem9fSzFfYXRKTjJEWEdJelEzOGlFNDJ4R0xFeUx5VFlncEV4NXpsVnExM19DU0RiaWpxeXBzYmtwQUFlY0plUldZeEloLW9OLVE1enpIY01fQ0NUQjVfeGt1aUNRWU0?oc=5",
+     "published": "2026-12-31T13:45:44+00:00",
+     "summary": "",
+     "publisher": "AOL.com",
+     "via": "google-news"
+    },
+    {
      "title": "Mark Austin Druckenmiller Obituary (1950-2026) | Denver, CO",
      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOZ3dia2VHVl9MbmZOckZ2NUNuRVVFS0haWXVmcDVyX1hxbzRGblNUWWJyVnVuYkt1blNzMy05YmhhTjEwTVZDZGlJTmx4ZC1uTWRlM1RVTXVUTXkxRUYwZGczWFQ5cW5KWUZuTDZVV3k2YUlrREF1THgwc0pQNlpiMDJB?oc=5",
      "published": "2026-12-31T00:59:55+00:00",
@@ -546,7 +546,7 @@
    "note": "feed ok (10 entries)",
    "fallback": "",
    "tier": "expert",
-   "seconds": 0.6,
+   "seconds": 1.2,
    "items": []
   },
   {
@@ -558,11 +558,19 @@
    "access": "free",
    "home": "",
    "status": "ok",
-   "note": "google news ok (100 results)",
+   "note": "google news ok (81 results)",
    "fallback": "",
    "tier": "commentary",
-   "seconds": 0.7,
+   "seconds": 0.9,
    "items": [
+    {
+     "title": "Amit Kallakuri, Sterling",
+     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE05cEtjVk03aGgxd19rdUJCODNJMWpIZ2hSVzRrMnZCeUd4UC1Sa3pWZ3ZfZjlpRXhOREZQd1JoQktlSkZjSEpWZVVuVDJxWUl5YlYxY1Z6MEN4NEtNLWtuMzdVZUNaeVRnQnNr?oc=5",
+     "published": "2026-12-31T17:25:30+00:00",
+     "summary": "",
+     "publisher": "Andreessen Horowitz",
+     "via": "google-news"
+    },
     {
      "title": "Brand Designer at Kaizen | Andreessen Horowitz",
      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOTVgxN3Rsb0wySkpQRU9temVxUGwyekI5VGVWMHF1TzRxMDBzSmxoWkxPSVNPYnQ4NkNvd3Rwdy16NjBtZGtDUjZOaklZRkJzWmltVVFWR19RbTNvVFlmN3NBUnRkeWhJUGxadHFycnVCSDRHNW5DaGRUeUJTd3FzM1pGemNPcWpnVVdVTlZkckdvYzZuTUE?oc=5",
@@ -588,14 +596,6 @@
      "via": "google-news"
     },
     {
-     "title": "Remote Psychiatric Nurse Practitioner (PMHNP) - Minnesota at Talkiatry",
-     "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQTDJ3WUxZeW4ta0dFTERJWG1vbFFPYUtSUkZOTnJ4WUtiLVpPSlNzN1BfMVVPQUxRR2lKVWlCMW1sQWVta1ktQU1xZWljb1lMOVJQLUthd0xQM2hoRjZYSnAxNHpESG9kdDZTZ0VyakFvZk1hckZtUVVMcGJ3WFRabUFoYmxJRmg3V3pua1B2Z1FfLS1JY0xEYS1mTzVqU0ZYeDMzb2t2c1RNYjhDV3dUSUxCVlhFVHl2TURVTEpsZ0xoSC1xb0pN?oc=5",
-     "published": "2026-12-31T17:00:56+00:00",
-     "summary": "",
-     "publisher": "Andreessen Horowitz Jobs",
-     "via": "google-news"
-    },
-    {
      "title": "Remote Therapist - Rhode Island at Talkiatry",
      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQUldtUWxRNWxyNkVqOUNFTUl2LUpDa1pQN2NJM1BULUZ3Zy1WVDVmZ1p4MmY3VVBrY3d0VkRVcHFHZFNSLW40eXVyWThldzJPQ014RU1CLWpQQ3AtWWF2OVlaVUhjRFlwQng4YW1zMGdvT09mS2Y5aTlXT3ZKNUVCQnVjTzYyT0xISFFNNVA1RTN2RVh2UUI0UHF4d2Z5OFZNem5udTRwSQ?oc=5",
      "published": "2026-12-31T17:44:13+00:00",
@@ -607,6 +607,14 @@
      "title": "Remote Psychiatrist (MD/DO) - Washington, D.C. at Talkiatry",
      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOWVVQQW44djNzblA5UTJISzNZUGpOaENKZHlTQmlBN3RZU3duWWhiUHR5Wkw1V0xYd2QyaFRQcUZ1N1dhbk1uVDhlX2k5MmRTaDJGY3ZUemsxNEFSZHdlOXhVVnY4VXduZ3JGa2xPeGh5NV9NNkhYazhhV0U5bVZIR0Z4RklVYXpKVjgtTnJMeHVrSnZiU1Zta01WNVFzajFKT0t6Q2h4QlJmUTFaU3hKVjd5TWt0UQ?oc=5",
      "published": "2026-12-31T16:21:41+00:00",
+     "summary": "",
+     "publisher": "Andreessen Horowitz Jobs",
+     "via": "google-news"
+    },
+    {
+     "title": "Remote Psychiatric Nurse Practitioner (PMHNP) - Nevada at Talkiatry",
+     "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQQ1huWFFFOFVJQVZBOUd2ZGlNcThIWGVBMGVTWjNWTnczZElYTkR5ODBlUWlGWU5qNU5Oc0tVWnQzT0dpV0JsYXJGRWliaHI3QURUdTZScHZkU2dKOGJSNEhTSzZfRzdybkk0OUI2aWpfb3VuS1hEQnZzVnA0YzdWWHdLUDFpdDRSQ2dNNGRldjNPZlVJdGVPeUlWTkJlUEtfVUdTUzAxT3RIVDB6RGgyY2U4a0x5em4zeXNiVlB2eUl6Vjg?oc=5",
+     "published": "2026-12-31T16:57:07+00:00",
      "summary": "",
      "publisher": "Andreessen Horowitz Jobs",
      "via": "google-news"
@@ -628,22 +636,6 @@
      "via": "google-news"
     },
     {
-     "title": "Analytics Lead at Lyft | Andreessen Horowitz",
-     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5LdTlaWkZsZXl0UWRldEpZZGlvbTcyYkJUU3plOHZwSnJpS1NKM2YzVXhpTjZVd19kT2lvcC1kaV9xSHU1YU5YZC1YUTRaZU81dEs2SGc2bTlnZ0hnUk0teWotM1JSb2xLRGc?oc=5",
-     "published": "2026-12-30T00:31:15+00:00",
-     "summary": "",
-     "publisher": "Andreessen Horowitz Jobs",
-     "via": "google-news"
-    },
-    {
-     "title": "Autonomous Equipment Operator at Mariana Minerals",
-     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNX2pjWFUzc1NiaDQwcTR1VnNGQ2ZCa01UczBzS3JpVUVpaEVybnlLdmJEdWJOVU10YnBxT0FTWUl6ZXBmY2p3SS00QWRMSndydmpCWXFCc1pjc0pzQk5tUUxYM2FmS2pOd2xFc2gzTmJ1NVRmc2JXWnJ4TGl1YmVMN0NhUGRyaXNVUzJXYUJvT1N0NUtnOHdSUW92djBSNXNGQW81Yk84ai1TUFY2NnlrUw?oc=5",
-     "published": "2026-12-30T01:38:00+00:00",
-     "summary": "",
-     "publisher": "Andreessen Horowitz Jobs",
-     "via": "google-news"
-    },
-    {
      "title": "Senior Software Engineer at Cross River Bank",
      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQd0lPZnZFaERNd0dVREVPUGF5aVp4MlR1QVRfYTFzX3MtZ2FDVTRWZVVsSDI2ZFM3N2lfQmd4NmlQbDQxVHRYMHBpbHRuVzVkUmxEaW9nSUJaQ3RKZXlCaW5XVW9GYnJaZ016QVFORXEyVmhjUmxmWE5jTjh6Ym1LekZUWjl2Zk0?oc=5",
      "published": "2026-12-31T12:11:48+00:00",
@@ -652,9 +644,17 @@
      "via": "google-news"
     },
     {
-     "title": "Business Recruiter at Northwood Space",
-     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOanpGSGZzVERYaV8wOXp6ZklqaHFrc1YxbUFqZG5aLTVTcmYta0dpZ2paNUhPZ190bkJ5cndqeVUxM19yWGV6UkphNVl0Z3laVXN3T3pCX2xyVnVLTGd1Yk1tcUtveVlqOGg4UEE0ZUZEQXBMMmEtYm81NGx1aEtZM1J6VmRCbDNRVnFBM2I5TFo4Z0RXNjE5TW92cG9fN214?oc=5",
-     "published": "2026-12-30T01:23:13+00:00",
+     "title": "External Job Title at Shield AI",
+     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNbXRQZkpqVlZ5V1MxVExONDlEbzlDaW9MQTJtSGJZSjBGTTZPN2c0eFBMY0I2bzVJdXEzYmQ5VmNiR2hPVkFVb1EwRHFlZ1EtcGtjNk8wUWxYRGZwUktrUTdsVE5JM0dhaU83SU5LSzhJVzJVVkUwNmNtb3BHUnNQcnF1MTZreWFlR0tkNExKeEE5QVMtMDNrTA?oc=5",
+     "published": "2026-12-30T16:52:32+00:00",
+     "summary": "",
+     "publisher": "Andreessen Horowitz Jobs",
+     "via": "google-news"
+    },
+    {
+     "title": "Infrastructure Solution Architect, Amsterdam at Mistral | Andreessen Horowitz",
+     "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPZEhQd085SWM3Zlg1dFdrMkVOUmlZeGgxUkNsU25aaDFCTWNSSEJWeVRqTFI4ZnNaU0wzaENRT2JRV2pNSERISy15SEJ3b3RfUFRLcGZEdzh4eE1PSms0TU9lRW5fNGV6UThlYVk0TDNhWnlFX1JyVnEwSjhNM09ud19VWDQtOG1ucnJ0WGU2SlRiS3FMeWZzSUMxT1ZFYWF0S2lBU2VJRjJaeUVYaVdBSXJremQwWkJERnJB?oc=5",
+     "published": "2026-12-31T10:07:23+00:00",
      "summary": "",
      "publisher": "Andreessen Horowitz Jobs",
      "via": "google-news"
@@ -673,7 +673,7 @@
    "note": "feed ok (1000 entries); matched 'The a16z Show' by Andreessen Horowitz",
    "fallback": "",
    "tier": "commentary",
-   "seconds": 5.7,
+   "seconds": 9.6,
    "items": [
     {
      "title": "REPLAY: Making Culture, Making Influence: Dapper Dan [2019]",
@@ -702,7 +702,7 @@
    "note": "feed ok (20 entries)",
    "fallback": "",
    "tier": "expert",
-   "seconds": 1.8,
+   "seconds": 2.0,
    "items": [
     {
      "title": "ChinaTalk in 2026 and 2027",
@@ -723,7 +723,7 @@
    "note": "feed ok (20 entries)",
    "fallback": "",
    "tier": "commentary",
-   "seconds": 0.4,
+   "seconds": 0.7,
    "items": []
   },
   {
@@ -737,7 +737,7 @@
    "note": "feed ok (102 entries); matched 'The Trivium China Podcast' by Trivium China",
    "fallback": "",
    "tier": "commentary",
-   "seconds": 0.9,
+   "seconds": 1.1,
    "items": []
   },
   {
@@ -751,7 +751,7 @@
    "note": "page ok (1 links, 0 new)",
    "fallback": "",
    "tier": "research",
-   "seconds": 0.8,
+   "seconds": 1.1,
    "items": []
   },
   {
@@ -767,7 +767,7 @@
    "note": "feed ok (1390 entries); matched 'Lowy Institute' by Lowy Institute",
    "fallback": "",
    "tier": "research",
-   "seconds": 4.2,
+   "seconds": 8.6,
    "items": []
   },
   {
@@ -778,11 +778,27 @@
    "access": "free",
    "home": "",
    "status": "ok",
-   "note": "google news ok (7 results)",
+   "note": "google news ok (9 results)",
    "fallback": "",
    "tier": "primary",
    "seconds": 0.4,
    "items": [
+    {
+     "title": "Clean Efficient Cooking",
+     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPYXRNQXoxQ2VubFhfekE2aHBta3hzZ1ZOTmdkWnFYbHptZGRZQUd1aGJIVG53X0tXSmVlWllDRUNuMVJZcjJZN19aQy1zNDltSTV0U2V3eThVVDZFbkcyTkZjZnVJclVSM3Exa2dnNFhaTEx3U2x5WGtTSkhFeEhSb1IySTBodjl5a3RuYmpRM2l2X1dUWThkNnpjZWlKNmc3?oc=5",
+     "published": "2026-12-31T22:50:40+00:00",
+     "summary": "",
+     "publisher": "IEA - International Energy Agency",
+     "via": "google-news"
+    },
+    {
+     "title": "Energy Efficiency",
+     "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPdDJSQ0luVnZ1R2RBLUtEQlpMUkItVWtrY3VUdFN6ck5rTzFFOThpZjBwd25uenNzR3FQdk53cEFKTkpidWQ2SGhnSVdRUUhhbnFQYUo0a0VmN2VPTmhwSXg5N1ZWTXhUN1dtNnJuU1c2Z0RLY2pLSVotbmRFb2RTWUVwbC1MMXc?oc=5",
+     "published": "2026-12-31T22:37:18+00:00",
+     "summary": "",
+     "publisher": "IEA - International Energy Agency",
+     "via": "google-news"
+    },
     {
      "title": "District Hea+ng/CHP Opportuni+es and Challenges in Russia and CIS",
      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE41LWlnZEtrTXdVdGFGUUJ2RWczdGxSamVYakRyLWRZOGNTYVB2S1U0UkI5MFdENWFvT0ZqLVRSUi11djhHMUJiS2o5X3ZtbGgwR3h2bVpUMWlfRDJhalJuekVlTUFwcWdw?oc=5",
@@ -846,7 +862,7 @@
    "access": "free",
    "home": "",
    "status": "ok",
-   "note": "google news ok (5 results)",
+   "note": "google news ok (6 results)",
    "fallback": "",
    "tier": "primary",
    "seconds": 0.3,
@@ -855,6 +871,14 @@
      "title": "NEM Reform Program - Industry Readiness Approach",
      "url": "https://news.google.com/rss/articles/CBMimANBVV95cUxPN21SeTFERWkwYlBobEtUb0JIMTdMc3gyQ21mclBaeUZFS28xdTNuMTVTeXEtaHBzdWlCbnh0bVl2Y2ZYVVA4ajcyd2R1OTZHNjNmUlNaUU9pTmhDQTZzcld1YW5ZejZtTUFjeWoxSUlnVkdjTFVMR0pzdWFQNXIzZmdzRTFGMHlSZ0VtMEhNYzJOSC1uWlVXSktLRV82dWVaMUdMYnJNYmNreXlTbnhQcWFUaU53TUV3cFpsTDhtc0lGMVM4RThPaWpqMXd0Vm5hQWFsWEVHbm44T2tfcXlzd1F2MVo3ZWNTcmVzZmtXR0xwNFBZZlQySkxUcHFXZnduOFRoU0NPUjRIMDhhRE5TcGZZdmJLQXJjWTJiVF9yRG14czhBVk1XTUI3Y29ISmJaM1NIelJpVkVQQVlrcVpNWWRxcUdaWGxDcXU4c2NmUlBTYmltUU5hdlM5RFRIazI0XzhkM0pLUGI5Mms0ejJxaTY3RFVTaWI3ek9CTjhGS2F1WE0wRmFqQ0Q5NUgzc1p3TmVvQ1JVUkE?oc=5",
      "published": "2026-12-31T08:39:29+00:00",
+     "summary": "",
+     "publisher": "AEMO | Australian Energy Market Operator",
+     "via": "google-news"
+    },
+    {
+     "title": "Presentation Title",
+     "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxPZFI1b3lBeVhwRm1DQXdOV2dENFAxdzcyazRjalFoSUZXSHdmN1g3Q1BpS3VHWC1VT1VlRjFyMTlvazFBMGJoa2p6RDVmdGRzMDhqcEJTVUctc3BOLUc1NG96OUtjQ2RuLXR4SUhHbERjMWV2MVVlMkpITUM4VFFiTFFKU2p0N0wwSUc3TDNJWFFXcGtzbU84LWxWMmdXLXNVa3cwNEEyV0FaMngtS2lid0gyRmRWbVl2NnJka1NNOWlKZVdDMUYyT1l5dURCeUQwRGdHNFgwbWZVQUJkOV9tTXpQOEJHVUxJd1hIb2hid196TUJjRTFvX2FfMzY4N3llTEhkbmltMS1lTVZTTEE?oc=5",
+     "published": "2026-12-31T22:35:01+00:00",
      "summary": "",
      "publisher": "AEMO | Australian Energy Market Operator",
      "via": "google-news"
@@ -907,10 +931,10 @@
    "access": "free",
    "home": "",
    "status": "ok",
-   "note": "google news ok (6 results)",
+   "note": "google news ok (5 results)",
    "fallback": "",
    "tier": "primary",
-   "seconds": 0.4,
+   "seconds": 0.3,
    "items": [
     {
      "title": "Australia's Energy Paradox: A Top Coal and LNG Exporter Faces Snowy 2.0 Cost Blowouts and Gas Gaps at Home",
@@ -942,14 +966,6 @@
      "published": "2026-12-30T11:42:15+00:00",
      "summary": "",
      "publisher": "Crux Investor",
-     "via": "google-news"
-    },
-    {
-     "title": "Is the Rio Tinto share price good value or expensive?",
-     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPZTU4bXFoaWM5aTdsNG1nbnVocFZGMm50UUlrSy13R2dFaldsUENZemNzRHFhVm9fc3J4UDhMSEJYYzdnNmVoYWpiSUhjeGVUWnpTai1vUTN2aEpITW15bGw5Yzkzdkp2aTdNcGZ0M2JMcXFQME5LRWI1VVdUVl9FdGYxYTY0dENkSm5EWEQ1aGNDQQ?oc=5",
-     "published": "2026-12-30T01:10:49+00:00",
-     "summary": "",
-     "publisher": "The Motley Fool Australia",
      "via": "google-news"
     },
     {
@@ -1036,7 +1052,7 @@
    "note": "feed ok (24 entries)",
    "fallback": "",
    "tier": "news",
-   "seconds": 0.4,
+   "seconds": 0.3,
    "items": [
     {
      "title": "Seres caps 2026 with search for a new home for live biotherapeutics",
@@ -1083,20 +1099,12 @@
    "note": "google news ok (100 results)",
    "fallback": "",
    "tier": "primary",
-   "seconds": 0.6,
+   "seconds": 0.7,
    "items": [
-    {
-     "title": "Severe weather update: Heatwaves and storms for eastern Australia",
-     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOakJZSTg2UUJOZUdRRC1kb2F1UUtOS2pMMHg0Sk54MVF2ZUI2eGMzN043WVMwaVhTSDZkbHdDOTFHNlQzMHNWR2JPdEFLMVpfOW9MSl9WX1MtNVpXQl9CTzNuUURVNUU3eWtnSVdKRHlyS3dpRlpzZ3NQazhoZDFCUkVIaGJ5TFNkX3BzTUF0bFptRmk5dlZMeA?oc=5",
-     "published": "2026-12-30T01:25:15+00:00",
-     "summary": "",
-     "publisher": "The Bureau of Meteorology",
-     "via": "google-news"
-    },
     {
      "title": "- The Bureau of Meteorology",
      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBnYkEtZW9SVk03dkVORHp3QThLM1l4cm0yZEFoSnNzN3dNLTdqZkFxcTVqNmVDR0E1c0xXa01sXzFPOENrV1BBcXhpMno4RDZ5TDFqWDlOU1NTU0hrMm1J?oc=5",
-     "published": "2026-12-31T20:06:52+00:00",
+     "published": "2026-12-31T23:07:29+00:00",
      "summary": "",
      "publisher": "The Bureau of Meteorology",
      "via": "google-news"
@@ -1112,7 +1120,7 @@
     {
      "title": "- The Bureau of Meteorology",
      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE50OWx4d24yaGxEWlNQQWJSN29aOF93U01CQWREVVI0OXJNdU9qQUdrOHZSQ0p4VWh0a3NST3pCRkotREQzeUoycXZpUVR2T25KYW5GY3BKRVplTFV6LUE?oc=5",
-     "published": "2026-12-31T20:40:57+00:00",
+     "published": "2026-12-31T23:41:34+00:00",
      "summary": "",
      "publisher": "The Bureau of Meteorology",
      "via": "google-news"
@@ -1128,7 +1136,7 @@
     {
      "title": "- The Bureau of Meteorology",
      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE42cm5QYXl0T1F5bUhRQzlTYlc1bUFwRS11MUJCOFFHTnFkMm5OcWdnNWxCUUpMbzJCcFNtNUcySWZUekNVbGxOTXNJZ2YyMmtJbGx0QUdYR2k0V0szUUE?oc=5",
-     "published": "2026-12-31T19:36:48+00:00",
+     "published": "2026-12-31T22:37:22+00:00",
      "summary": "",
      "publisher": "The Bureau of Meteorology",
      "via": "google-news"
@@ -1159,14 +1167,6 @@
     },
     {
      "title": "- The Bureau of Meteorology",
-     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1HV3VLTjNfNE1JZDl3Tm03R2VhalBKem9MODB0V2tROUpHenNZTzNlWTZFck9BMktKcWQ5cjhTYUxIV3pfY2E4M1RNY0RJVTRTdk9NWmNBTGIxZFNQcEE?oc=5",
-     "published": "2026-12-30T01:20:30+00:00",
-     "summary": "",
-     "publisher": "The Bureau of Meteorology",
-     "via": "google-news"
-    },
-    {
-     "title": "- The Bureau of Meteorology",
      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE82aUFhY2dUeGd6TmUtU2ZCMWlmVmZNelZvc3FYdXVEajhfZjNLZUMyOVV0RExpbW9nYkdIX01YSjVkd3R1VHU4S1pKNkI5YXFXR3JuNWdySXc?oc=5",
      "published": "2026-12-31T11:21:28+00:00",
      "summary": "",
@@ -1179,6 +1179,22 @@
      "published": "2026-12-31T21:46:11+00:00",
      "summary": "",
      "publisher": "BOM",
+     "via": "google-news"
+    },
+    {
+     "title": "Seacliff - BoM",
+     "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBuTE5RTDFNT1JneUNMaVRTUUdPU0lnSG5XUV9aeWk4WkpwSG9mbHdyUHNWLWppaHU5dnJHMHdwQVF2YW9RQjZhbVJZZEh3UGQ4d2RqRA?oc=5",
+     "published": "2026-12-30T08:55:07+00:00",
+     "summary": "",
+     "publisher": "The Bureau of Meteorology",
+     "via": "google-news"
+    },
+    {
+     "title": "State of the Climate - BoM",
+     "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBTbUk5TkI2d2cyeUdPcGNXZFlUY2RHRTVDbDB2cl9OVVhieDNCVzFpQ05XX0lUQ1d6T0NYNTVTTGdUUGlRallfWEF1WjdOVTA?oc=5",
+     "published": "2026-12-31T23:21:43+00:00",
+     "summary": "",
+     "publisher": "The Bureau of Meteorology",
      "via": "google-news"
     }
    ]
@@ -1208,7 +1224,7 @@
    "note": "feed ok (12 entries)",
    "fallback": "",
    "tier": "research",
-   "seconds": 0.7,
+   "seconds": 0.9,
    "items": []
   },
   {
@@ -1223,7 +1239,7 @@
    "note": "feed ok (20 entries)",
    "fallback": "",
    "tier": "expert",
-   "seconds": 0.8,
+   "seconds": 1.6,
    "items": []
   },
   {
@@ -1238,7 +1254,7 @@
    "note": "feed ok (20 entries)",
    "fallback": "",
    "tier": "expert",
-   "seconds": 2.5,
+   "seconds": 4.8,
    "items": []
   },
   {
@@ -1268,7 +1284,7 @@
    "note": "feed ok (20 entries)",
    "fallback": "",
    "tier": "commentary",
-   "seconds": 0.5,
+   "seconds": 1.0,
    "items": [
     {
      "title": "🔮 What to watch in the AI economy in 2027",
@@ -1293,6 +1309,12 @@
    "tier": "research",
    "seconds": 1.1,
    "items": [
+    {
+     "title": "Editors’ picks for 2026: ‘The Chinese Communist Party’s politics are seeping into US AI models’",
+     "url": "https://www.aspistrategist.org.au/editors-picks-for-2026-the-chinese-communist-partys-politics-are-seeping-into-us-ai-models/",
+     "published": "2027-01-01T01:00:42+00:00",
+     "summary": "Originally published on 19 November 2026. A new class of AI models designed to make automated decisions is showing marked bias towards the Chinese Communist Party’s politics. Where they are built on a Chinese AI ..."
+    },
     {
      "title": "Editors’ picks for 2026: ‘America cannot destroy Iran’s missiles. China’s will be a far greater challenge’",
      "url": "https://www.aspistrategist.org.au/editors-picks-for-2026-america-cannot-destroy-irans-missiles-chinas-will-be-a-far-greater-challenge/",
@@ -1322,16 +1344,22 @@
    "access": "NYT",
    "home": "https://rss.nytimes.com/services/xml/rss/nyt/Business.xml",
    "status": "ok",
-   "note": "feed ok (42 entries)",
+   "note": "feed ok (43 entries)",
    "fallback": "",
    "tier": "news",
    "seconds": 0.4,
    "items": [
     {
+     "title": "Meta A.I. Chief Apologizes to Colleagues for Comments About A.I. and Human Workers",
+     "url": "https://www.nytimes.com/2026/12/31/science/meta-ai-chief-apologizes.html",
+     "published": "2027-01-01T01:39:05+00:00",
+     "summary": "At a private retreat this summer, Alexandr Wang had used unsparing terms and a slur in predicting that artificial intelligence would supplant human labor."
+    },
+    {
      "title": "Trump to Raise Tariffs on Canadian Cars, Reigniting Trade War",
      "url": "https://www.nytimes.com/2026/12/31/business/trump-canadian-tariffs-cars.html",
-     "published": "2026-12-31T22:58:52+00:00",
-     "summary": "The move would fulfill a threat the president issued in August, and come as Democrats prepare to try to undo his duties."
+     "published": "2027-01-01T01:16:43+00:00",
+     "summary": "The move provoked a defiant response from Canada, raising the prospect of another damaging tit-for-tat escalation."
     },
     {
      "title": "Jump in Oil Prices Serves as Reminder of Iran War’s Economic Toll",
@@ -1392,12 +1420,6 @@
      "url": "https://www.nytimes.com/2026/12/30/technology/snapchat-child-safety-claims-penalties.html",
      "published": "2026-12-30T19:02:34+00:00",
      "summary": "The company said it would introduce limits on how much time teens could spend on Snapchat as it seeks to fend off more lawsuits."
-    },
-    {
-     "title": "The Fed, A.I. and Other Big Questions for 2027",
-     "url": "https://www.nytimes.com/2026/12/30/business/dealbook/fed-ai-big-questions-2027.html",
-     "published": "2026-12-30T12:16:46+00:00",
-     "summary": "How high will interest rates go? Will artificial intelligence upend the job market and digital security? Here’s what DealBook will be watching."
     }
    ]
   },
@@ -1413,7 +1435,7 @@
    "note": "feed ok (20 entries)",
    "fallback": "",
    "tier": "news",
-   "seconds": 0.3,
+   "seconds": 0.2,
    "items": [
     {
      "title": "U.S. Airlines Ask Trump Not to Impose Tariffs on Brazilian Jets",
@@ -1443,16 +1465,16 @@
    "access": "paywalled",
    "home": "https://www.ft.com/rss/home",
    "status": "ok",
-   "note": "feed ok (9 entries)",
+   "note": "feed ok (8 entries)",
    "fallback": "",
    "tier": "news",
-   "seconds": 0.5,
+   "seconds": 0.8,
    "items": [
     {
      "title": "Trump to hit Canadian cars with 35% tariff in escalation of trade war",
      "url": "https://www.ft.com/content/84a0eb67-c37c-427c-9ffa-6889de124063?syn-25a6b1a6=1",
-     "published": "2026-12-31T23:05:22+00:00",
-     "summary": "President’s decision to increase import taxes on autos and parts will heap fresh pressure on supply chains"
+     "published": "2026-12-31T23:41:46+00:00",
+     "summary": "US president’s decision draws rebuke from Mark Carney and threatens to inflame an affordability crisis"
     },
     {
      "title": "US stocks post slim gains in worst year since 2022",
@@ -1479,16 +1501,10 @@
      "summary": "Traders fret over spectre of fresh flare-up of hostilities in the Middle East"
     },
     {
-     "title": "Activist short sellers enjoy revival as AI trade unravels",
-     "url": "https://www.ft.com/content/54b703a2-39d9-42c5-94cc-7222caf99e3a?syn-25a6b1a6=1",
-     "published": "2026-12-31T05:00:09+00:00",
-     "summary": "Biggest fall since 2022 in shares of companies targeted by campaigners"
-    },
-    {
-     "title": "‘Beaten and exhausted’: hedge funds suffer in AI rout",
-     "url": "https://www.ft.com/content/90747535-c5b4-4a80-871f-792f4df55066?syn-25a6b1a6=1",
-     "published": "2026-12-31T05:00:27+00:00",
-     "summary": "Managers are on track for their worst year since 2022 tech stock sell-off"
+     "title": "Why China is worried about AI’s encryption threat",
+     "url": "https://www.ft.com/content/62a58427-9b1d-4b9e-b87a-68a6b61a485e?syn-25a6b1a6=1",
+     "published": "2027-01-01T01:00:17+00:00",
+     "summary": "Alarm bells in Beijing follow unexpected strength in cryptographic research shown by MiniMax’s latest model"
     },
     {
      "title": "Groq seeks to dismiss lawsuit over $20bn Nvidia licensing deal",
@@ -1513,11 +1529,18 @@
    "access": "free",
    "home": "https://www.abc.net.au/news/business",
    "status": "ok",
-   "note": "page ok (39 links, 0 new)",
+   "note": "page ok (39 links, 1 new)",
    "fallback": "",
    "tier": "news",
-   "seconds": 0.9,
-   "items": []
+   "seconds": 1.2,
+   "items": [
+    {
+     "title": "Community garden digs deep to ease cost-of-living pressures",
+     "url": "https://www.abc.net.au/news/2027-01-01/thommos-community-garden-helps-foodbank/107529924",
+     "published": null,
+     "summary": ""
+    }
+   ]
   },
   {
    "name": "The Conversation (business, AU)",
@@ -1530,7 +1553,7 @@
    "note": "feed ok (25 entries)",
    "fallback": "",
    "tier": "news",
-   "seconds": 0.8,
+   "seconds": 0.7,
    "items": [
     {
      "title": "New year, new business? Why 2027’s best opportunity might be saving a local venture",
@@ -1552,7 +1575,7 @@
    "note": "feed ok (10 entries)",
    "fallback": "",
    "tier": "news",
-   "seconds": 0.3,
+   "seconds": 0.6,
    "items": []
   },
   {
@@ -1567,7 +1590,7 @@
    "note": "feed ok (30 entries)",
    "fallback": "",
    "tier": "news",
-   "seconds": 2.8,
+   "seconds": 3.4,
    "items": [
     {
      "title": "From the All Blacks to leading through crises: these video interviews share all sorts of wisdom",
@@ -1580,18 +1603,6 @@
      "url": "https://www.croakey.org/revealed-in-crisis-lessons-for-medical-administrators-from-a-culture-tested-by-terrorism-2/",
      "published": "2026-12-31T00:00:00+00:00",
      "summary": "Health leaders can learn much from the extraordinary staff response to a terrorist attack on the Taj Mahal Hotel in Mumbai, India, in 2008, a conference of medical administrators was told this week."
-    },
-    {
-     "title": "Stick by our values",
-     "url": "https://www.croakey.org/stick-by-our-values/",
-     "published": "2026-12-30T00:00:00+00:00",
-     "summary": "These interviews, with Mark Chenery and Professor Kathryn Backholer, were first published as part of our special Victorian election report, After the historic poll: challenges, opportunities and lessons."
-    },
-    {
-     "title": "Concerns, questions, challenges and complexities around patient consent and AI in healthcare",
-     "url": "https://www.croakey.org/concerns-questions-challenges-and-complexities-around-patient-consent-and-ai-in-healthcare-2/",
-     "published": "2026-12-30T00:00:00+00:00",
-     "summary": "Many concerns, questions, challenges and complexities around patient consent and the use of AI in healthcare were raised at a recent medical conference."
     }
    ]
   },
@@ -1607,7 +1618,7 @@
    "note": "feed ok (200 entries)",
    "fallback": "",
    "tier": "news",
-   "seconds": 1.5,
+   "seconds": 2.2,
    "items": []
   },
   {
@@ -1623,7 +1634,7 @@
    "note": "feed ok (10 entries)",
    "fallback": "",
    "tier": "news",
-   "seconds": 0.3,
+   "seconds": 0.7,
    "items": []
   },
   {
@@ -1637,7 +1648,7 @@
    "note": "feed ok (25 entries)",
    "fallback": "",
    "tier": "research",
-   "seconds": 0.6,
+   "seconds": 1.4,
    "items": []
   },
   {
@@ -1651,7 +1662,7 @@
    "note": "feed ok (100 entries)",
    "fallback": "",
    "tier": "research",
-   "seconds": 1.2,
+   "seconds": 3.4,
    "items": []
   },
   {
@@ -1677,17 +1688,17 @@
      "via": "google-news"
     },
     {
-     "title": "Inside the ‘Truth Machine’— What Kalshi Doesn’t Tell You",
-     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOLV9jX0d6ejB2QnNkeTFlR21nMVBrS2NBXzRMX09pZEtSOVc4eGFRME9ZbUN5QlVwVkQ0c3FXSHdXa3RGU2d4VmFjYkhNTUlYQWFVUDVmVjM0NHhtUERveFFRTXZEZXVmWXk1YlBYS2RJdkxNUlg4NDFqLXE4eEdUdk1mdFpOUlRpanBBREUxdXZyWnM?oc=5",
-     "published": "2026-12-30T02:00:00+00:00",
+     "title": "U.S. Stocks Slide as Rising Iran Tensions End Year on Dour Note",
+     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQR0tpZExQeTFsTkw3WUhvOWcxT1N5RXVFa2pXQUx6bjVTZHJ3b19hcGdMOVdUcURSVVFVY1VCNWtzQl8tRDE0ZjhTT2pieEYzMHZQZXdEb1BHMmV6UFRFYWdIZXFqM1I1M3I2SDE3NXZwUS1kRTdzUmdfUGs4WkdRa1BrLTRWYUpzWE1FMHBzUHdkcVFGZVJIREllQnpUcks0VGhXUUtQTklwQQ?oc=5",
+     "published": "2026-12-31T21:26:00+00:00",
      "summary": "",
      "publisher": "WSJ",
      "via": "google-news"
     },
     {
-     "title": "U.S. Stocks Slide as Rising Iran Tensions End Year on Dour Note",
-     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQR0tpZExQeTFsTkw3WUhvOWcxT1N5RXVFa2pXQUx6bjVTZHJ3b19hcGdMOVdUcURSVVFVY1VCNWtzQl8tRDE0ZjhTT2pieEYzMHZQZXdEb1BHMmV6UFRFYWdIZXFqM1I1M3I2SDE3NXZwUS1kRTdzUmdfUGs4WkdRa1BrLTRWYUpzWE1FMHBzUHdkcVFGZVJIREllQnpUcks0VGhXUUtQTklwQQ?oc=5",
-     "published": "2026-12-31T21:26:00+00:00",
+     "title": "Inside the ‘Truth Machine’— What Kalshi Doesn’t Tell You",
+     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOLV9jX0d6ejB2QnNkeTFlR21nMVBrS2NBXzRMX09pZEtSOVc4eGFRME9ZbUN5QlVwVkQ0c3FXSHdXa3RGU2d4VmFjYkhNTUlYQWFVUDVmVjM0NHhtUERveFFRTXZEZXVmWXk1YlBYS2RJdkxNUlg4NDFqLXE4eEdUdk1mdFpOUlRpanBBREUxdXZyWnM?oc=5",
+     "published": "2026-12-30T02:00:00+00:00",
      "summary": "",
      "publisher": "WSJ",
      "via": "google-news"
@@ -1709,9 +1720,25 @@
      "via": "google-news"
     },
     {
+     "title": "U.S. 10-Year Treasury Yield Ends Year Above 5%",
+     "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNcG5OdUM2SDdjVGp1M3lCMzVLN014TmFYQ3U1TmJaeTZlVjVTQmFwbXV6bzlrZlZWSURSbEIyTjBnVERfSURjRzZhR0NuX3I4ak5FaHNHQnVTbkpfSGkyd3l0cDRNNVNUNU02YzhFTktfNnFGUm1mQmhVVjdlVTlNS013?oc=5",
+     "published": "2026-12-31T20:19:00+00:00",
+     "summary": "",
+     "publisher": "WSJ",
+     "via": "google-news"
+    },
+    {
      "title": "U.S. Natural Gas Ends Year Lower as Mild Winter Crimps Demand",
      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOMEI3b05SRkFrVzFfSWlMdVNCUFpBdWdVdFRST0hnS1ptYUw2eXlNdU5oS0pfZVBxcWZUaWs0bmZrcnUzX0RKNElrM3FHMmdyc0s2bnhvTkF2RWVxYjNLSFFUWngtZFAtN3QyZjVSczBuWmduN0RiN0FwME5xNFgtUGZGdzNRSnRtbWQ3ZFExN25LYU1CSFgxRFc2UHJGRDFNcV9IYnF5QjlNSHM?oc=5",
      "published": "2026-12-31T20:53:00+00:00",
+     "summary": "",
+     "publisher": "WSJ",
+     "via": "google-news"
+    },
+    {
+     "title": "Fed Officials Worried This Month That Inflation Progress Has Stalled",
+     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOYUJRUXQtUVllaFJMYnFoR19WT3BBcGY3Q1pMVG52V3RuM3pWWGJiN1MyOHhCcU9HN1BNbU80STJyWHlYNWNoTWNTY1c4ZzRHNnNsV0VkelMzekNkMjFGZm9semdKOEpHQ3dTcVZNLTl1WmRzN2Z3a283dTd5ZWFOa2pISHBYamxYS2NNU0pIYWU5NXd0Q09FWVlkZzJXU2E4QklYTnlRU1VWOFY3bjdVTzB1Y3JPUVhEVklmQlpn?oc=5",
+     "published": "2026-12-30T19:54:00+00:00",
      "summary": "",
      "publisher": "WSJ",
      "via": "google-news"
@@ -1725,6 +1752,14 @@
      "via": "google-news"
     },
     {
+     "title": "Energy & Utilities Roundup: Market Talk",
+     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxObmluV3VmbTVjaXVDbkRqZkN0dV80bjJKWXk5eHhxVE9zVWxCMnVaRUltTktONzk2WWNHcWF3cEFYRWFiaUlYWjlVMWtnUC04SGppdW5fSkczNy1mTXJ4c2xtbWlTX2VJTGY1aXVqOFdMakQxZHMxS25tUWJqYWdhNW5Mdm1uVm1FZHVNSzNR?oc=5",
+     "published": "2026-12-31T21:56:00+00:00",
+     "summary": "",
+     "publisher": "WSJ",
+     "via": "google-news"
+    },
+    {
      "title": "Treasury, Gilt Yields Jump in Shortened Trading Day",
      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPRTBBbW5RTVJTZU9lejNIS0RRYVFUdDFvY1hpVlRyTmdxaDRjVXRkZHNJU1dnNjNTYWpyeGQta3lleVVfOFYzV2YyVlNCM3NTVTBKdHVXUHZGTUprcEpsQ2x6Vmh2dFptNU9CNW1WZ3Fpa2pMYVdtbDJYTm5UdnhZUXdhdw?oc=5",
      "published": "2026-12-31T08:39:00+00:00",
@@ -1733,33 +1768,9 @@
      "via": "google-news"
     },
     {
-     "title": "U.S. Stocks Extend Losses as Hopes of Year-End Rally Fade",
-     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPdmgtRFhEVmcyYXZpa3oxMWdQMUY2eGpmdWlpUXhTZDB2YW1WMTBaWEhPYzlSZTc0dVQxeE90ci1YaGJMSmsycXVIUmY4MWZOd0lfeHVueFd3ekR6UGJpVThoV1FrUGNFZTkyVlEzQ1cwdGwteWdHUmJZSjJtVHhZSnRzRm5iOHhJSGRWank2V09va0xZQ21wY2VJZWx6N1lUWFFTaUtB?oc=5",
-     "published": "2026-12-30T22:01:00+00:00",
-     "summary": "",
-     "publisher": "WSJ",
-     "via": "google-news"
-    },
-    {
      "title": "Oil Prices Fall as U.S. Inventory Build Outweighs Risks in the Middle East",
      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQa19sQUhwdjdkc0RNTVlETnFNM2g2UUhrT1RfekpsSjVDSzNFQ3hCajRlTFM1MEQ5NGt5RkZJZko2LWQyNXdRbUM2MFhwMnV5S09lYnQ5YmJwQUg4NEdEY21PNWNNX3lVVkt3N3RqMW9GcjM2YVFmQzhFLWFlWlk0VDQ5bDFEZXlHUGY1UjFkQ0JIdXhTZUg4cQ?oc=5",
      "published": "2026-12-30T20:56:00+00:00",
-     "summary": "",
-     "publisher": "WSJ",
-     "via": "google-news"
-    },
-    {
-     "title": "Oil Futures Bounce as Trump Said Mulling New Strikes on Iran",
-     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQOGV0anEtWWtjM0llQjBVQmYzNHR2SXI5eURocU9OYThrbk01c01BVFRzaV9nN2d2ckZtd2p2QzNVNnJxNGVVR3ppUHpTeUFaRGpYcW5Cd09NRlh2X2dJc3g2WXYxaE5EZzd3RzZraEFxWklzNDdaTFJwak9zT2ctOUVWRDc3UlYycnEzYXQ1a2hvb2p5RlMzcmlKMWZuYmViT3Raenh2dnpnQTJuTzlVTDVoMV8?oc=5",
-     "published": "2026-12-31T20:58:00+00:00",
-     "summary": "",
-     "publisher": "WSJ",
-     "via": "google-news"
-    },
-    {
-     "title": "Yen Weakness Keeps Expectations of Possible BOJ Intervention Alive",
-     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPR2VtXzZNam1lYU1IT2U5MjR1ejhHMXd2X2ZnUlJaVExNYmUzd1Vwd1hvd2dHWHJUWWZDNGdzckdaRE1qM2tWRmVrZTdLdnhjYm5ueGVCZTF3MEpIU2Z6M2xwRnFaYnFmOE1MZHlvUG5wYVhnY2tmaWxIUjVnS09SUUVLdldMUjlSYU5telZzNUwtV1VISTJDMzVzQTNPVEk?oc=5",
-     "published": "2026-12-31T13:05:00+00:00",
      "summary": "",
      "publisher": "WSJ",
      "via": "google-news"
@@ -1778,7 +1789,7 @@
    "note": "google news ok (100 results)",
    "fallback": "",
    "tier": "news",
-   "seconds": 0.8,
+   "seconds": 1.1,
    "items": [
     {
      "title": "The Military Empire Behind Cuba’s Economy Is Unraveling Under U.S. Pressure",
@@ -1829,17 +1840,17 @@
      "via": "google-news"
     },
     {
-     "title": "America’s Fight With Canada Has a Surprise Winner: China",
-     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBzVmhHOWtxMWx2ZXlzaFhzeFcxOVI0eVh1RGlTY2U1dzVRaEx6bjhPSnBEMDhSZzUzTENvVVNsWFdtWXRYbTFZQktZdGkxT1ZOMThFUWt0N2NMd3pIMVdEMExLUVA5ODdhTlFLYjJsUWVKQVlB?oc=5",
-     "published": "2026-12-31T15:31:25+00:00",
+     "title": "This Analyst Nailed the Iran War’s Impact on Oil. Here’s What She Thinks Is Next.",
+     "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOb0Q4dkFoSFNYemtJN1lBYjNPMGtBVHl2dFpVNk83aVgzTjY3akFkdGMtb1F4YnNIcHhLbWJWV0lwYlY1NlFBMTFGU2NZUy1NYV9ZWFdkTk5sRjd5VlVHdmN6V21LRUo2cEc4VVVFWURqay16d3VQLWFxYXdUeVVJWERpM242b2k1Qm8yVlRHcURaNlZZXzVvT3gyNFV6VkplamhfS1BxYXJVejFxRW1CVWNJU1NhMEt1VGp0a0EwNXpoUFdm?oc=5",
+     "published": "2026-12-30T03:00:00+00:00",
      "summary": "",
      "publisher": "WSJ",
      "via": "google-news"
     },
     {
-     "title": "This Analyst Nailed the Iran War’s Impact on Oil. Here’s What She Thinks Is Next.",
-     "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOb0Q4dkFoSFNYemtJN1lBYjNPMGtBVHl2dFpVNk83aVgzTjY3akFkdGMtb1F4YnNIcHhLbWJWV0lwYlY1NlFBMTFGU2NZUy1NYV9ZWFdkTk5sRjd5VlVHdmN6V21LRUo2cEc4VVVFWURqay16d3VQLWFxYXdUeVVJWERpM242b2k1Qm8yVlRHcURaNlZZXzVvT3gyNFV6VkplamhfS1BxYXJVejFxRW1CVWNJU1NhMEt1VGp0a0EwNXpoUFdm?oc=5",
-     "published": "2026-12-30T03:00:00+00:00",
+     "title": "America’s Fight With Canada Has a Surprise Winner: China",
+     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBzVmhHOWtxMWx2ZXlzaFhzeFcxOVI0eVh1RGlTY2U1dzVRaEx6bjhPSnBEMDhSZzUzTENvVVNsWFdtWXRYbTFZQktZdGkxT1ZOMThFUWt0N2NMd3pIMVdEMExLUVA5ODdhTlFLYjJsUWVKQVlB?oc=5",
+     "published": "2026-12-31T15:31:25+00:00",
      "summary": "",
      "publisher": "WSJ",
      "via": "google-news"
@@ -1853,9 +1864,9 @@
      "via": "google-news"
     },
     {
-     "title": "Trump’s Military Attack on Cuba",
-     "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNb2dfNkY1Y2JsZUNxNWlrSE1FOWNNdm9FVURNazluWVI3bWYwZnN5OTFRQXVpM0dEd1Fadmh6MXVmY0RUUUhoX0hOTVhyT09XTFdaZ2hhVVJLMmI3ajJiS1hvM3Fvd2s0dW5lcXJaVkNnVkhjZ01hX01ETklCcmY3S19hcw?oc=5",
-     "published": "2026-12-31T09:05:28+00:00",
+     "title": "The Man Trying to Fix Gucci Says Its Biggest Customers Are ‘Crazy’",
+     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPRlhnZkNPbVQ5R1BTQUI1U2dydWFpTjFpU2M5MjN6dDdsZ3RMaXhFVlUyZFhyeUZVYWs3UC1ZSF82V2FieWJyVFJ2RWw2V0dONVpiTnNZOVF2RGtuQzRnQmxxZURlcXA0ZlZwQW10WllKZGUtdDEyWUc4eWVWWFZFbXlDRUQxX28tMUZjaW04WW1ZT3czeV91YUp0ZFlTVGFDSERTSkZQVklueXRsLVE?oc=5",
+     "published": "2026-12-30T21:52:00+00:00",
      "summary": "",
      "publisher": "WSJ",
      "via": "google-news"
@@ -1869,9 +1880,9 @@
      "via": "google-news"
     },
     {
-     "title": "Oil Prices Fall as U.S. Inventory Build Outweighs Risks in the Middle East",
-     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQa19sQUhwdjdkc0RNTVlETnFNM2g2UUhrT1RfekpsSjVDSzNFQ3hCajRlTFM1MEQ5NGt5RkZJZko2LWQyNXdRbUM2MFhwMnV5S09lYnQ5YmJwQUg4NEdEY21PNWNNX3lVVkt3N3RqMW9GcjM2YVFmQzhFLWFlWlk0VDQ5bDFEZXlHUGY1UjFkQ0JIdXhTZUg4cQ?oc=5",
-     "published": "2026-12-30T20:56:00+00:00",
+     "title": "Trump’s Military Attack on Cuba",
+     "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNb2dfNkY1Y2JsZUNxNWlrSE1FOWNNdm9FVURNazluWVI3bWYwZnN5OTFRQXVpM0dEd1Fadmh6MXVmY0RUUUhoX0hOTVhyT09XTFdaZ2hhVVJLMmI3ajJiS1hvM3Fvd2s0dW5lcXJaVkNnVkhjZ01hX01ETklCcmY3S19hcw?oc=5",
+     "published": "2026-12-31T09:05:28+00:00",
      "summary": "",
      "publisher": "WSJ",
      "via": "google-news"
@@ -1889,8 +1900,14 @@
    "note": "feed ok (20 entries)",
    "fallback": "",
    "tier": "news",
-   "seconds": 0.4,
+   "seconds": 0.6,
    "items": [
+    {
+     "title": "Ricardo Martinelli, Ex-President of Panama, Convicted in Odebrecht Graft Case",
+     "url": "https://www.bloomberg.com/news/articles/2027-01-01/ricardo-martinelli-ex-president-of-panama-convicted-odebrecht-graft-case",
+     "published": "2027-01-01T01:23:40+00:00",
+     "summary": "A criminal court in Panama convicted former President Ricardo Martinelli of money laundering in a corruption case centered on a decade-old bribery scandal involving Brazilian construction company Odebrecht."
+    },
     {
      "title": "How the Stock Market Crash in ’87 Led to a Marriage Proposal",
      "url": "https://www.bloomberg.com/news/videos/2026-12-31/how-the-stock-market-crash-in-87-led-to-a-marriage-proposal",
@@ -1956,12 +1973,6 @@
      "url": "https://www.bloomberg.com/news/videos/2026-12-31/trump-weighs-additional-iran-strikes-video",
      "published": "2026-12-31T19:30:40+00:00",
      "summary": "President Donald Trump has repeatedly threatened to bomb Pickaxe Mountain, a heavily fortified underground complex in Iran suspected of housing nuclear-related facilities. While it’s not clear what the US or Israel might hit in the event of intensified hostilities, Pickaxe Mountain has long been cited as a possibility.…"
-    },
-    {
-     "title": "Are Hedge Funds a Growing Risk to the Financial System?",
-     "url": "https://www.bloomberg.com/news/videos/2026-12-31/are-hedge-funds-a-growing-risk-to-the-financial-system-video",
-     "published": "2026-12-31T19:02:27+00:00",
-     "summary": "Hedge funds are playing a bigger role in the US Treasury market, but does better risk management make the financial system safer? Lou Crandall, chief economist at Wrightson ICAP, joins Tracy Alloway and Joe Weisenthal to explain why transferring risk isn’t the same as reducing it and reflects on lessons from the global…"
     }
    ]
   },
@@ -1978,7 +1989,7 @@
    "note": "feed ok (20 entries)",
    "fallback": "",
    "tier": "commentary",
-   "seconds": 0.6,
+   "seconds": 1.2,
    "items": [
     {
      "title": "Let people write with AI",
@@ -2000,7 +2011,7 @@
    "note": "feed ok (10 entries)",
    "fallback": "",
    "tier": "news",
-   "seconds": 0.3,
+   "seconds": 0.6,
    "items": []
   },
   {
@@ -2014,7 +2025,7 @@
    "note": "feed ok (15 entries)",
    "fallback": "",
    "tier": "primary",
-   "seconds": 0.5,
+   "seconds": 0.8,
    "items": []
   },
   {
@@ -2046,10 +2057,10 @@
    "access": "free",
    "home": "",
    "status": "ok",
-   "note": "google news ok (26 results)",
+   "note": "google news ok (25 results)",
    "fallback": "",
    "tier": "research",
-   "seconds": 0.3,
+   "seconds": 0.4,
    "items": [
     {
      "title": "Financial Stability Assessment Program Presentation",
@@ -2116,6 +2127,22 @@
      "via": "google-news"
     },
     {
+     "title": "Pricing Artificial Intelligence: Evidence from U.S. and European Equity Markets, WP/26/271, December 2026",
+     "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOUHNQNURlR0lnR2tTSDUtUnAwa0FPLUhGM2pSeEoyN2JmMVNZd2xPLVJXVUZxc2RSRHhXN1prRVFuSWgxOXF6dTBkTFhvZC1tWlljMk5pLTNZZF94TWdyMXpraDEyWEJGUko0M3FQWVhhZGozNWk1cjFPRWRrY2o2SGxoZk9zMWs5ZF9nUlBhS2s?oc=5",
+     "published": "2026-12-31T18:43:41+00:00",
+     "summary": "",
+     "publisher": "IMF Library",
+     "via": "google-news"
+    },
+    {
+     "title": "AI-Driven Insights into Bank Credit Conditions: Evidence from Earnings Call Transcripts, WP/26/273, December 2026",
+     "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQcjZNcVJ2V0pWWG5RVC1wd1k3ZVo2amtwekt6UldjQ2VMcGlkTy1hbGNRU19ySXFGajRxbV9oZmF6eUE1RFNiaElnUFF2UVlTOTJGelFSSHlNdEx3azg0MkdTZ0xSOGZKLTI3Q3NfRC1nakdYeFY4TkZtZ2NkbzB2YWdxcGRrclJIQTJKUWhpa0w?oc=5",
+     "published": "2026-12-31T17:42:11+00:00",
+     "summary": "",
+     "publisher": "IMF Library",
+     "via": "google-news"
+    },
+    {
      "title": "Branko Milanovic on The Post-Global World",
      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOMFVLMFVLTGpnYnU0bWNUbXFndDhFVnplZnhybzduQ0RpZkhHU0tVU1RZS0U5bGRnenpGb1U1azlJTXUzUWRXcmV4ZU1rZTEtR3c4czY1UEU0emFhUWlXNDhTZDZPVnU1OFMzUGYzTXc3Z0FsUW00MzlhQk1tRkFSWklJS0dHSlhESDJ4UU15MnA1d045SHR6M3ZyZE1sZVRC?oc=5",
      "published": "2026-12-30T15:40:06+00:00",
@@ -2130,22 +2157,6 @@
      "summary": "",
      "publisher": "International Monetary Fund | IMF",
      "via": "google-news"
-    },
-    {
-     "title": "Public Finances in Modern History - Government expenditure, percent of GDP",
-     "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPeGZYUDc2YjdXNTJXMUFBOXlrUzNyQnNKd1M1aXdqVWRBRVZSYzBLTUxXUWVwZk1GMXVmUU5tUlRfTzYwSzNWMGN1dTlSOG9DM1gzSUZYVmNuVW9OMkZEclJsQUFIOE5lZEtXSERfM0Y2VXNMc2NxeXhlci1VQ2xuUHgxNlpoUQ?oc=5",
-     "published": "2026-12-30T09:47:00+00:00",
-     "summary": "",
-     "publisher": "International Monetary Fund | IMF",
-     "via": "google-news"
-    },
-    {
-     "title": "Innovation and Economic Integration",
-     "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE8yTkxiaFFlWEpxdHNCQ3ZZNVV3aWdGSEVoRTVGczJrMGw3RXJSaEJYMEk2aDVzMHUwWlJqUC1JdWdzTnhYT09mS0l1UTlIdHU2RzBGazBmbWRqa0h4Qlk5OXVn?oc=5",
-     "published": "2026-12-29T23:46:18+00:00",
-     "summary": "",
-     "publisher": "International Monetary Fund | IMF",
-     "via": "google-news"
     }
    ]
   },
@@ -2157,10 +2168,10 @@
    "access": "free",
    "home": "",
    "status": "ok",
-   "note": "google news ok (11 results)",
+   "note": "google news ok (10 results)",
    "fallback": "",
    "tier": "research",
-   "seconds": 0.2,
+   "seconds": 0.3,
    "items": [
     {
      "title": "Regulatory perspectives on agentic banking, commerce and the new payments stack",
@@ -2224,7 +2235,7 @@
    "note": "feed ok (300 entries)",
    "fallback": "",
    "tier": "news",
-   "seconds": 0.2,
+   "seconds": 0.4,
    "items": [
     {
      "title": "In praise of pessimistic newspapers",
@@ -2266,6 +2277,12 @@
    "tier": "news",
    "seconds": 0.1,
    "items": [
+    {
+     "title": "Editor's Choice: My predictions for Asia in 2027",
+     "url": "https://asia.nikkei.com/editor-s-picks/editor-in-chief-s-picks/editor-s-choice-my-predictions-for-asia-in-2027",
+     "published": null,
+     "summary": ""
+    },
     {
      "title": "Sara Duterte ouster revives Philippines' 'revenge politics'",
      "url": "https://asia.nikkei.com/spotlight/policy-asia/sara-duterte-ouster-revives-philippines-revenge-politics",
@@ -2331,12 +2348,6 @@
      "url": "https://asia.nikkei.com/business/technology/artificial-intelligence/kora-systems-bets-on-ai-native-os-for-programmers-content-creators",
      "published": null,
      "summary": ""
-    },
-    {
-     "title": "Japan job experience game app developer seeks growth in Southeast Asia",
-     "url": "https://asia.nikkei.com/business/education/japan-job-experience-game-app-developer-seeks-growth-in-southeast-asia",
-     "published": null,
-     "summary": ""
     }
    ]
   },
@@ -2351,7 +2362,7 @@
    "note": "feed ok (50 entries)",
    "fallback": "",
    "tier": "news",
-   "seconds": 0.1,
+   "seconds": 0.2,
    "items": [
     {
      "title": "Up to 760% returns! Meet the top wealth-creator stocks of the US markets in 2026",
@@ -2659,7 +2670,7 @@
    "note": "google news ok (26 results)",
    "fallback": "",
    "tier": "news",
-   "seconds": 0.3,
+   "seconds": 0.4,
    "items": [
     {
      "title": "Analysis: China Looks to Domestic Demand as Export Engine Faces Headwinds",
@@ -2750,9 +2761,9 @@
      "via": "google-news"
     },
     {
-     "title": "China Tightens Corporate Payment Controls After AI-Assisted Thefts",
-     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPN1hxTFo5VzMtTmU2YmlGV3JFVnJJYmJZcnhSQmYwRmVobnFJNHIxYjdVUE50dE5Sby1IV3M4WWhwM0R0cFVtNUxhVXBLZm8teHhONHFRTmViSlVRakNBZHdsR051YUp5NExoeVUyVUY4d2liUnZiMWJTbzVtV2lTMUE1ODFncDloN1ozNS1iclVpQ0FiT2VrajRpWkRLVENyaERhNkEzcGhuTU9DY1dDc0pvVU1QenY4QjF0QjRB?oc=5",
-     "published": "2026-12-30T16:46:00+00:00",
+     "title": "CX Daily: Profits Remain Elusive Even as China’s Virtual Power Plants Surge",
+     "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOTkNSbEFQZVdGdlFtQUR3SkNuVVdsZUJyZklteUljOFJuV2ExNmprWVhXYV9Sd0QxZnlRaEM4ejJUYkx3QXhCdlUweHFNUTgybm5nWUowREU5QzdUUk83bDdOUUZ1b29pQTJ4bS1LMTBsVERlV19OQzRpQldkTVRoWVVrMDhYV0NrMU9iR0ZKQkFrQWpERUZRTG1EaTZQUjhlZWlnNmtrY3dVajJiZ21CVHNUWnNMbEctRkV3WDhNcmxEZTYzVFhR?oc=5",
+     "published": "2027-01-01T01:00:00+00:00",
      "summary": "",
      "publisher": "Caixin Global",
      "via": "google-news"
@@ -2770,7 +2781,7 @@
    "note": "feed ok (20 entries)",
    "fallback": "",
    "tier": "commentary",
-   "seconds": 0.2,
+   "seconds": 1.2,
    "items": [
     {
      "title": "How Chinese citizens see the world in 2026",
@@ -2803,7 +2814,7 @@
    "note": "feed ok (10 entries)",
    "fallback": "",
    "tier": "commentary",
-   "seconds": 0.3,
+   "seconds": 1.0,
    "items": []
   },
   {
@@ -2817,7 +2828,7 @@
    "note": "feed ok (10 entries)",
    "fallback": "",
    "tier": "news",
-   "seconds": 0.1,
+   "seconds": 0.2,
    "items": []
   },
   {
@@ -2831,7 +2842,7 @@
    "note": "feed ok (12 entries)",
    "fallback": "",
    "tier": "research",
-   "seconds": 0.3,
+   "seconds": 1.0,
    "items": []
   },
   {
@@ -2846,7 +2857,7 @@
    "note": "feed ok (27 entries)",
    "fallback": "",
    "tier": "news",
-   "seconds": 0.7,
+   "seconds": 1.0,
    "items": [
     {
      "title": "Indonesia gives positive preliminary assessment of floating power plant design",
@@ -2892,7 +2903,7 @@
    "note": "feed ok (300 entries)",
    "fallback": "",
    "tier": "news",
-   "seconds": 0.4,
+   "seconds": 0.8,
    "items": []
   },
   {
@@ -2939,8 +2950,20 @@
    "note": "feed ok (36 entries)",
    "fallback": "",
    "tier": "news",
-   "seconds": 0.3,
+   "seconds": 0.7,
    "items": [
+    {
+     "title": "World’s biggest mining companies lose $830 billion after best start in seven years",
+     "url": "https://www.mining.com/worlds-biggest-mining-companies-lose-830-billion-after-best-start-in-seven-years/",
+     "published": "2027-01-01T00:43:07+00:00",
+     "summary": "The ten largest came through 2026 slightly ahead. The other forty lost more than a fifth of their value, which puts rank and file miners in bear market territory."
+    },
+    {
+     "title": "INTERACTIVE: The $2.75 trillion race for a place among the world’s top 50 mining companies",
+     "url": "https://www.mining.com/interactive-the-2-75-trillion-race-for-a-place-among-the-worlds-top-50-mining-companies/",
+     "published": "2027-01-01T00:42:02+00:00",
+     "summary": "Agnico Eagle climbs from 18th to sixth, Vale slips from third to 15th and Albemarle, 12th at the height of the lithium boom, drops out. Press play, or pick your own runners by sector, country or company."
+    },
     {
      "title": "Copper price soars in New York as Trump imposes tariff on refined metal",
      "url": "https://www.mining.com/copper-price-soars-17-in-new-york-as-trump-imposes-tariff-on-refined-metal/",
@@ -2958,6 +2981,12 @@
      "url": "https://www.mining.com/sandvik-to-invest-e80-million-in-tampere-factory-expansion/",
      "published": "2026-12-31T12:24:32+00:00",
      "summary": "New facilities are planned to be operational by the end of 2028."
+    },
+    {
+     "title": "The top 50 biggest mining companies in the world",
+     "url": "https://www.mining.com/top-50-biggest-mining-companies/",
+     "published": "2026-12-31T05:01:00+00:00",
+     "summary": "The ten largest came through 2026 slightly ahead. The other forty lost more than a fifth of their value, which puts rank and file miners in bear market territory."
     },
     {
      "title": "Core Lithium eyes 12-year Finniss underground mine",
@@ -2994,12 +3023,6 @@
      "url": "https://www.mining.com/gold-prices-to-average-4200-in-2027-easing-by-2030-report/",
      "published": "2026-12-30T13:00:00+00:00",
      "summary": "BMI analysts forecast that gold will start a downward trajectory next year as the global economy recovers by the end of the decade."
-    },
-    {
-     "title": "Anfield Energy bets on US uranium revival as global competition for nuclear fuel intensifies",
-     "url": "https://www.mining.com/anfield-energy-bets-on-us-uranium-revival-as-global-competition-for-nuclear-fuel-intensifies/",
-     "published": "2026-12-30T12:51:16+00:00",
-     "summary": "With a Utah mine restart targeted for 2027 and a mill restart for 2028, Anfield CEO sees a growing case for a pricing premium on American-produced uranium."
     }
    ]
   },
@@ -3015,7 +3038,7 @@
    "note": "feed ok (50 entries)",
    "fallback": "",
    "tier": "news",
-   "seconds": 0.5,
+   "seconds": 0.9,
    "items": [
     {
      "title": "Major events in cybersecurity, animal ag, and crop protection hint at what’s in store for agtech in 2027",
@@ -3050,7 +3073,7 @@
    "note": "feed ok (10 entries)",
    "fallback": "",
    "tier": "news",
-   "seconds": 0.1,
+   "seconds": 0.2,
    "items": []
   },
   {
@@ -3168,7 +3191,7 @@
    "note": "feed ok (20 entries)",
    "fallback": "",
    "tier": "news",
-   "seconds": 0.2,
+   "seconds": 0.3,
    "items": [
     {
      "title": "US to set 15% tariff on refined copper imports",
@@ -3254,7 +3277,7 @@
    "note": "feed ok (15 entries)",
    "fallback": "",
    "tier": "news",
-   "seconds": 0.3,
+   "seconds": 0.2,
    "items": [
     {
      "title": "Democrats take the defense budget reins: 2027 preview",
@@ -3321,16 +3344,16 @@
    "access": "free",
    "home": "https://www.twz.com/feed",
    "status": "ok",
-   "note": "feed ok (20 entries)",
+   "note": "feed ok (19 entries)",
    "fallback": "",
    "tier": "news",
-   "seconds": 0.2,
+   "seconds": 0.4,
    "items": [
     {
-     "title": "Trump Mulls New Iran Strikes While Pentagon Reworks Contingency Plans For A Retaliation From Cuba",
+     "title": "Trump Mulls New Iran Strikes While Pentagon Reworks Contingency Plans For A Retaliation From Cuba (Updated)",
      "url": "https://www.twz.com/news-features/trump-mulls-new-iran-strikes-while-pentagon-reworks-contingency-plans-for-a-retaliation-from-cuba",
      "published": "2026-12-31T20:38:29+00:00",
-     "summary": "Aerial refueling tankers are heading back to the Middle East while air operations surrounding Cuba ramp-up. The post Trump Mulls New Iran Strikes While Pentagon Reworks Contingency Plans For A Retaliation From Cuba appeared first on TWZ ."
+     "summary": "Aerial refueling tankers are heading back to the Middle East while air operations continue over Cuba. The post Trump Mulls New Iran Strikes While Pentagon Reworks Contingency Plans For A Retaliation From Cuba (Updated) appeared first on TWZ ."
     },
     {
      "title": "China’s Nuclear Warhead Production Has Slowed And The Pentagon Isn’t Sure Why",
@@ -3349,12 +3372,6 @@
      "url": "https://www.twz.com/sea/china-eying-sixth-generation-naval-fighter-pentagon-report",
      "published": "2026-12-30T19:24:50+00:00",
      "summary": "China is also making major progress in the construction of its newest, largest, and likely first nuclear-powered aircraft carrier. The post China Eying Sixth-Generation Naval Fighter: Pentagon Report appeared first on TWZ ."
-    },
-    {
-     "title": "This Is The New M1E3 Abrams Next-Gen Tank Prototype Just Delivered To The Army (Updated)",
-     "url": "https://www.twz.com/land/this-is-the-new-m1e3-abrams-next-gen-tank-prototype-just-delivered-to-the-army",
-     "published": "2026-12-30T00:35:11+00:00",
-     "summary": "The M1E3's design has more substantially evolved with the first test tank to come straight from General Dynamics Land Systems. The post This Is The New M1E3 Abrams Next-Gen Tank Prototype Just Delivered To The Army (Updated) appeared first on TWZ ."
     }
    ]
   },
@@ -3370,7 +3387,7 @@
    "note": "feed ok (23 entries)",
    "fallback": "",
    "tier": "news",
-   "seconds": 0.2,
+   "seconds": 0.5,
    "items": [
     {
      "title": "Defense Business Brief: Pentagon investments + 2026 recap",
@@ -3404,7 +3421,7 @@
    "note": "feed ok (8 entries)",
    "fallback": "",
    "tier": "news",
-   "seconds": 0.2,
+   "seconds": 0.1,
    "items": []
   },
   {
@@ -3419,7 +3436,7 @@
    "note": "feed ok (10 entries)",
    "fallback": "",
    "tier": "news",
-   "seconds": 0.1,
+   "seconds": 0.4,
    "items": [
     {
      "title": "French National Quantum Update: December 2026",
@@ -3471,7 +3488,7 @@
    "note": "feed ok (15 entries)",
    "fallback": "",
    "tier": "news",
-   "seconds": 0.2,
+   "seconds": 0.3,
    "items": [
     {
      "title": "Is your organization ready for robots?",
@@ -3499,7 +3516,7 @@
    "note": "feed ok (30 entries)",
    "fallback": "",
    "tier": "news",
-   "seconds": 0.7,
+   "seconds": 0.5,
    "items": [
     {
      "title": "Engineer Turns Basic Computer Science Into a Family Board Game",
@@ -3539,7 +3556,7 @@
    "note": "feed ok (10 entries)",
    "fallback": "",
    "tier": "news",
-   "seconds": 0.1,
+   "seconds": 0.2,
    "items": [
     {
      "title": "How Copenhagen charts a path forward for clean shipping",
@@ -3579,7 +3596,7 @@
    "note": "feed ok (20 entries)",
    "fallback": "",
    "tier": "commentary",
-   "seconds": 0.4,
+   "seconds": 0.9,
    "items": []
   },
   {
@@ -3618,6 +3635,12 @@
    "tier": "news",
    "seconds": 0.2,
    "items": [
+    {
+     "title": "The government squeezes in one more startup stake before 2027",
+     "url": "https://techcrunch.com/2026/12/31/the-government-squeezes-in-one-more-startup-stake-before-2027/",
+     "published": "2027-01-01T00:27:13+00:00",
+     "summary": "The FAA is already paying this AI startup to help untangle air traffic, and now it has a shot at owning up to 10% of it, too."
+    },
     {
      "title": "AI is coming up with math that even experts find strange",
      "url": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/",
@@ -3683,12 +3706,6 @@
      "url": "https://techcrunch.com/2026/12/30/the-21-top-fintech-proptech-smart-cities-startups-from-disrupt-startup-battlefield/",
      "published": "2026-12-30T15:00:00+00:00",
      "summary": "Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants. Here is the full list of the 21 fintech, proptech, smart cities Startup Battlefield 200 selectees, along with a note on what makes them special."
-    },
-    {
-     "title": "Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture",
-     "url": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/",
-     "published": "2026-12-30T00:02:26+00:00",
-     "summary": "If you think anything is private anymore, ask Alexandr Wang how his day is going."
     }
    ]
   },
@@ -3703,16 +3720,8 @@
    "note": "google news ok (100 results)",
    "fallback": "",
    "tier": "news",
-   "seconds": 0.5,
+   "seconds": 0.8,
    "items": [
-    {
-     "title": "Oil top gainer among commodities in 2026, precious metals take a beating",
-     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPaDNYbTN4T2VVNXAwOGlXdFZGVDY3Vnd3NlRjTGIydzN2QWN4Mkh5Yjc3OTVMT2QzOFN5SHc4OU1nUXdCLWNHSEY1WWY3Zm9teC1hSktqeURkekcyNENuUkxCVFhoMEVIZk5POVRGNHFwQjNqQ3RNdnQzbE5KM203TVltVHFjWTRMWEZmMzNFRWRwRTdzZmhxZHVEanNRODc4V1JPZXNNQmFkdDRrMjRCUVpUQ1piQ2duZUE?oc=5",
-     "published": "2026-12-31T20:21:17+00:00",
-     "summary": "",
-     "publisher": "Reuters",
-     "via": "google-news"
-    },
     {
      "title": "US intelligence has not found that Cuba is developing missiles cited by Trump, sources say",
      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNOUktZmdQSmhkaWVwa2NCY3hCYzFGaGhlNnYwSW1TN0hISGduRjBIRzNkLTVyNGU0NWNkWlAydGRsVEFYTG9SbjdoMjJsOUg5QTRqdHVZS0lRYXFjUnl5VG1PYWJ3WW5Ga0dMaFlLanFPdXRzOUduWXl6cjhIS0JIck8wOWVSdEpRZEhvcUdadEFVdHVXOGt6Zms0c2VGcWtQS3dEWXdJY3FMTzRRR29GNTk1T0RGQVkybWtaRERFcmtnR1RiVDdkNUlFajh5RU82eEtxWXJzTQ?oc=5",
@@ -3722,9 +3731,17 @@
      "via": "google-news"
     },
     {
-     "title": "Italy reports surge in cyberattacks on banks, energy and IT firms",
-     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQdVRObGhqaUJGMVRLbEJCT2prbkZKZl9Db3RTNWgxSkZXaWgzTURjaEVOZWI1dXI5VDIxTkk1cmktQmdkYUJSa0ZrTHp2Z1pqLWVDUkN1SHdjcW93U3FsRExLa2Z5ZXFjRXJGVkV1VlREVHBKOW12R2RlcEhnNWYwMUpIcjdEejdOSXRXanQ2S19NdjFsZHl2YzRza0Fka0tHTnJkRU1GbW84cG8?oc=5",
-     "published": "2026-12-30T15:39:43+00:00",
+     "title": "Oil top gainer among commodities in 2026, precious metals take a beating",
+     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPaDNYbTN4T2VVNXAwOGlXdFZGVDY3Vnd3NlRjTGIydzN2QWN4Mkh5Yjc3OTVMT2QzOFN5SHc4OU1nUXdCLWNHSEY1WWY3Zm9teC1hSktqeURkekcyNENuUkxCVFhoMEVIZk5POVRGNHFwQjNqQ3RNdnQzbE5KM203TVltVHFjWTRMWEZmMzNFRWRwRTdzZmhxZHVEanNRODc4V1JPZXNNQmFkdDRrMjRCUVpUQ1piQ2duZUE?oc=5",
+     "published": "2026-12-31T20:21:17+00:00",
+     "summary": "",
+     "publisher": "Reuters",
+     "via": "google-news"
+    },
+    {
+     "title": "Trump hits refined copper imports with 15% tariff",
+     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPS0wzbFFhYTlBOFFPcDlDb1FlWVZuYXR4WDBmQnFINEJzOVNreFJUODl5dGNDWng3S0lYUEt3cHBqc2h5MXZuZ3N5MTNNc1V6V1hFdGd4eURBRFB3RzBZaHdUdkprbTRWY0lSUnVMeGRnekhieDljNGZibVA3Z1NHeTRzQWdkb1ZsblRnX1NvOGxHS2g5aVRfc3hSaWUwTGhlX29NYUtiVzJiVGdhRVJpQjNpck1QSzFmNVE?oc=5",
+     "published": "2026-12-31T18:51:58+00:00",
      "summary": "",
      "publisher": "Reuters",
      "via": "google-news"
@@ -3738,6 +3755,22 @@
      "via": "google-news"
     },
     {
+     "title": "Italy reports surge in cyberattacks on banks, energy and IT firms",
+     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQdVRObGhqaUJGMVRLbEJCT2prbkZKZl9Db3RTNWgxSkZXaWgzTURjaEVOZWI1dXI5VDIxTkk1cmktQmdkYUJSa0ZrTHp2Z1pqLWVDUkN1SHdjcW93U3FsRExLa2Z5ZXFjRXJGVkV1VlREVHBKOW12R2RlcEhnNWYwMUpIcjdEejdOSXRXanQ2S19NdjFsZHl2YzRza0Fka0tHTnJkRU1GbW84cG8?oc=5",
+     "published": "2026-12-30T15:39:43+00:00",
+     "summary": "",
+     "publisher": "Reuters",
+     "via": "google-news"
+    },
+    {
+     "title": "FAA finalizes deal for potential stake in AI startup Air Space Intelligence",
+     "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNZFpSV3FoYkJXbE5wVktEMUVvN3RrZncwSnItOTVrS3JBc0p5WGE3VXlZVE5vdVFjSndzYm5LRzUtcnd0OGlFZDFXWXVXdUdPcjVOOTh3MnBFem1LSVV5RmxWZ0dKN3NRVkVlcm5XNUp2eVVZVWg3QnNKekJXQ2xtb28wUXVrSlRyZW5zR1ZvbXowelRhZVU4QnRCYWlqa2RaNWhnWlNIV05YeXpvWDNnYjFKQlZUcXRxWkNGX2RLTXRDamJTSGo3N3NZVUM3LVk3bFJjVg?oc=5",
+     "published": "2026-12-31T20:26:07+00:00",
+     "summary": "",
+     "publisher": "Reuters",
+     "via": "google-news"
+    },
+    {
      "title": "New Trump consumer watchdog chief rescinds plan to cut agency staff, email says",
      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOVTBlUW9UUEh5a0RqYkxXejloTnFGQTIxSmc4dHJFUkZ3enBiX282RTVHU3o0dHhZUVp0TC1qTjNocm5qb1N0RkRPdUllX25VRWpjS0RDRmRCcmIwd1JjeVNhNkJGQ0tpb0c4WVVETEdTaHA2aFJLTDZjdUtuclM3anY5TUZ3UnNDVjI3a0pzM2dXRTl5SHRQRWJCN0dQV0lUSmprMXJxdFpac3hmLWJ5RkVPenI5THp5bVpBag?oc=5",
      "published": "2026-12-31T21:41:46+00:00",
@@ -3746,9 +3779,17 @@
      "via": "google-news"
     },
     {
-     "title": "Trump hits refined copper imports with 15% tariff",
-     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPS0wzbFFhYTlBOFFPcDlDb1FlWVZuYXR4WDBmQnFINEJzOVNreFJUODl5dGNDWng3S0lYUEt3cHBqc2h5MXZuZ3N5MTNNc1V6V1hFdGd4eURBRFB3RzBZaHdUdkprbTRWY0lSUnVMeGRnekhieDljNGZibVA3Z1NHeTRzQWdkb1ZsblRnX1NvOGxHS2g5aVRfc3hSaWUwTGhlX29NYUtiVzJiVGdhRVJpQjNpck1QSzFmNVE?oc=5",
-     "published": "2026-12-31T16:44:05+00:00",
+     "title": "US sugar consumers worry about higher prices from proposed tariff increase",
+     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOQWFqUXhza3J1MzA5SXVTYXVRTkMzRTdzeE05MWRSQzAtYjlYTms2ZWRlOHJzSkFvQXBHcDJZQXkxb3RaYVV4bEdvZVZhZ1ZWRkRacFNjTWg1eEdwQVhxRVlUU1hac0p6dWNMeG9Td0FSaWNlNUFaQU9WX0t3WnpYZVlLUWJ2YzhuMlViYmJNMUF0Rno1c1JaQ20zRHhDbVhqVGcyQlB1Q0MtdmNCN19tUzluMzJfdk5mVGZ6TQ?oc=5",
+     "published": "2026-12-31T19:38:14+00:00",
+     "summary": "",
+     "publisher": "Reuters",
+     "via": "google-news"
+    },
+    {
+     "title": "European offshore wind projects including BP, TotalEnergies risk cancellation, FT reports",
+     "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNYjhsaERWdWxEQ2R4UFFIb1lWVTg3ZUNJclNNWEtNVVQ0QkR5RWxfaWdXaldmYTR0a29YNVpxMFJESzNxOTBHYUs1M2lPU3ZHTTVHbk5ZTkFDRkhJR3lvNDVVMnY2Z0Y4MXdqb2hVZGlWdExyZENWbWRWUkdNR3d2WTQ4cDRWZTQxckRzN3UyVjVpeGl6SWRXODFNWEFiMWNia25wNkZ3elROanl2VVljNmVETVNJdXM3Q1psRGFpanRVclBKOE5DY0p3cw?oc=5",
+     "published": "2026-12-31T05:33:44+00:00",
      "summary": "",
      "publisher": "Reuters",
      "via": "google-news"
@@ -3770,33 +3811,9 @@
      "via": "google-news"
     },
     {
-     "title": "Reckitt to pay up to $425 million to settle over 15,000 US baby formula claims",
-     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNbWpBMHBEN2tkZlVuSk9DUTk5WGpzRWlfbm9ZUnpPQzRCNUp2MEtmSzJveFVsOVV3c0p0YnRza1Z1SjZjcF85Q21CUklrZVVDZkJEVmpDMUwtTE9tYUN0NkZkanV4QUJDSF9DVkFCMzM3d19Nb2pTZXZoSGdhQ3JkQS1zTXpXdHBRUUx3TFo2a1V5bFlqR1B4d3g2X2JwZVhUNm1ZMHpnZWhoeHZDcHktMGV1X2lpZw?oc=5",
-     "published": "2026-12-30T13:57:24+00:00",
-     "summary": "",
-     "publisher": "Reuters",
-     "via": "google-news"
-    },
-    {
      "title": "US airlines urge Trump not to impose 10% tariffs on imports of Brazilian airplanes",
      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNUFNvLXNaQkNxdTZRbkpQNkVZMlZ1OG1Od0FKTGtZbUJGX2ZZWVB5QVdfTHdtR3ROMXN1REpmZ2loaUEwV2xMVFRLTUJ3NWFzOVE5TVl3MmM0eWR3TktORHlYMDZBZjJacTNUcTRza0ZjdGI5UnJKM2dNWEE1dnRZUmpXVDNaeTNkX2FFT3g3OUNzQk95eUh6S1psdFlZS2xjU1FxalBzOWktUjEyMkVITW9PSjkyLXExdGkyVDhWc1R6TnRMc2xJYWYwUHJJOWNQ?oc=5",
      "published": "2026-12-31T01:11:12+00:00",
-     "summary": "",
-     "publisher": "Reuters",
-     "via": "google-news"
-    },
-    {
-     "title": "Russia's January oil exports from western ports seen down 10%, sources say",
-     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxObDdadlZPcmpMazNsZnFXeEJCcFRaM1dIaDIzTXVZdmcyWEJuYk9VUlBla3VTM0tXdTlxbzAtbzBVRWVial9uWFlWNUNoODc2SWRmY1ZXWW94Ni1tczZmc19vQjAzVVNCZVJDcFRFaUg3RTFMcjFfN2tKdXdMbHNJUHhoTGR2TC1TNHFuMXBBeERKRzVMaXp3ajlDYVU2MjNNbzZwa0ZwMFVHbVNZN0t1OWpBcWt1d0R5V2c?oc=5",
-     "published": "2026-12-30T09:43:43+00:00",
-     "summary": "",
-     "publisher": "Reuters",
-     "via": "google-news"
-    },
-    {
-     "title": "Musk says he cut off Anthropic at SpaceX, Tesla over 'tainted data' dispute",
-     "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPOGU0OFkwd29QRjd0blh2REdMOC1sZGItYWcyeU02NlZ3OEdWaHZIbU9DOUE3ZzZSa3k1Tm9EdGMtUm9JLVdiTDhVaE1IazFWc001WnJ5enl5c3V4ZnhpX2FHQmlFanJyc1NwaXpabVVMV3dIcWplRmdZemdxWmlUTUtKaXNxanFhMDhSMEdfRjF5WjVMRXhaYTgyOEQ1ZmxucVg1UHNGWHNuNXhCWkx0NS04VHVzNzRSYWlEN2J4SWUwU3Bw?oc=5",
-     "published": "2026-12-30T19:48:36+00:00",
      "summary": "",
      "publisher": "Reuters",
      "via": "google-news"
@@ -3814,28 +3831,12 @@
    "note": "google news ok (100 results)",
    "fallback": "",
    "tier": "news",
-   "seconds": 0.6,
+   "seconds": 0.7,
    "items": [
-    {
-     "title": "US stocks stumble to end 2026, down for fourth straight day",
-     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPRmtUc0VsQ25MdGJUTkFKSGVWWTVZUS1lVkFDWjVFMF95ekFhSV90cGJKZUtrcmZsSDlzLVF5V2h3ZHF1STRCeEU0WS1teU9WR0I2cTd1RUNnS2NkUUdWS09BazdMTjdxUnRhWWZiTVhNTnlIcjE0azBrdW1xNDRINDE4TzVwbUkzUjNWTGZXci1OdU1ERHBJdTNiUDE4ZVlMcEJNMUtqYXJEZ3A5UXYzRi1fd2tLdTg?oc=5",
-     "published": "2026-12-31T21:32:04+00:00",
-     "summary": "",
-     "publisher": "Reuters",
-     "via": "google-news"
-    },
     {
      "title": "Oil and copper jump as Trump imposes tariffs, US stocks pull back",
      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPNWlWNlRCQmtCM2ZVcUh1UXFremZKQUFPVk5DUHBBOTVWVnp6QkR3TEpsdmFmc1JNR3N1UEZWV0hPcnRYQlhKVTYyTUI1ZXNFVEVETXdrZnhXcEpONWJtUVJrSnlnZ3FsaVB1eVR4YVJrUmNPSEhVU3BValJTOVB4ZlQ4bw?oc=5",
      "published": "2026-12-31T17:38:19+00:00",
-     "summary": "",
-     "publisher": "Reuters",
-     "via": "google-news"
-    },
-    {
-     "title": "Oil surges 7% as Trump weighs resuming Iran strikes",
-     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNMkF0elRIakw4V0NmeFFla2VLbmR5REJwSEl5RTVkem9jTDZvRUxRMUJaczZwNlE5TWhFUUFoNXpKam1hczNZQTlpS1JLWmg2NGgyU1JIcXUwRjJMeWNxTUN0bU5ld09UcERENTFmanNiRGM2TVljcTZCZ0cwUER3Y3h1SWFyOXRlYmlZclRxQUlSZC1jZks1NEJDQmU3dGdTNXBFb29ORUdaVmpjZGQxNDFKSQ?oc=5",
-     "published": "2026-12-31T20:03:15+00:00",
      "summary": "",
      "publisher": "Reuters",
      "via": "google-news"
@@ -3857,41 +3858,9 @@
      "via": "google-news"
     },
     {
-     "title": "Stocks drop as AI uncertainty mounts",
-     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOTWZ0LUpLNE11bGl0Qm1kLUktMUhORGNkUERseUJkdTJHc0ZmZERaOHQzMThScE9ZeFZRbXdEWnQtU0l0a2N1NnlkU0w4aENmX0ZVN0FsZjNIaDJNNFlYTzAwUDlZUTYtY1puSHdZWWVUOE9Ic19Qb0VGZnByVTl1WEhmNHEzUTNWRF9QWklkU3VwRVVLenVuaVJ2M0hlS09fVjI5SGZGQXIzLVNrYTlURQ?oc=5",
-     "published": "2026-12-31T00:03:00+00:00",
-     "summary": "",
-     "publisher": "Reuters",
-     "via": "google-news"
-    },
-    {
-     "title": "Gold wallows at five-week low on Fed's hawkish tilt, dollar strength",
-     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNMkRPS2diRjlvVkpKdlBydDFvbkxaSDEta00xOFJqa2tMVHM0TC1vMFJHX3FsLTJ6RlF5RzZrLVNxNFlERGlRZVY5VWtraWFwSXlzS0RiRjVyenVXU1R0UmhTY1p6WGtTczdrTS1Ga0txQUNsUzNUZXBXUTdSWFhPYnNHM3BOZWRLM216RjJnVUJDbDZfSnZtRER5bllxanhodWllcg?oc=5",
-     "published": "2026-12-30T20:03:46+00:00",
-     "summary": "",
-     "publisher": "Reuters",
-     "via": "google-news"
-    },
-    {
      "title": "Markets in 2026: Bombs, bonds and bots",
      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE54Z0pIOVdzYjJmaVJvVWxDUmdvSjRBbDhkR0MzQ0Z0dnJnNlE5MW9NajhHYUNPOTJXaTl0YjhyU3NnbmNjd3JxRmkxTXJGRURVWXRYRUFrdEc2Y2pHa0x6aWFxdkJVem5XUHFkYkhLVV9CcjVNNVBmdEtEWQ?oc=5",
      "published": "2026-12-31T09:46:50+00:00",
-     "summary": "",
-     "publisher": "Reuters",
-     "via": "google-news"
-    },
-    {
-     "title": "London's FTSE 100 ends 2026 over 10% up, setting longest win streak in 37 years",
-     "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxONGJQT1gwNHV4b1g4MzllbGlQUVlmb3VsZ0tHam1CVjFxOGhLR2d3UFVKN0pRWExrdnJnUW1KOWp4amhvNktMbmhVdUxvaGFad3dfX0FCZXFBazlLV3AzUUVYSmVGQlczaUg1cmhnVDNBTXJ5U1V5YjZRdmV4ZUtYUmktMlNNSHA3S0s1MTRaY1k0Rzl5ZjltVGZnajZQM1RrZmJyS2dadWRsZnVlZGZwN0lQZWhvcV9jY1N3?oc=5",
-     "published": "2026-12-31T13:46:49+00:00",
-     "summary": "",
-     "publisher": "Reuters",
-     "via": "google-news"
-    },
-    {
-     "title": "World shares stay down after hawkish Fed minutes, oil drops",
-     "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOX2ZFRTRnSWEybC1qbFg4bnlIa25fTmFJQTNLa2dobUlSRjBZay1JOTNJYVpCM2dMNE1QME9QLUxtNnNITzhoV2JScVZOV0RuMURhTk5UUVZoZjJ2NWJ3Z3d4TWJ5QjRFQkZzcHdUMWtwQzdhaTFzUm1Xby1ENVJUcG52OA?oc=5",
-     "published": "2026-12-30T22:04:56+00:00",
      "summary": "",
      "publisher": "Reuters",
      "via": "google-news"
@@ -3905,9 +3874,57 @@
      "via": "google-news"
     },
     {
+     "title": "World shares stay down after hawkish Fed minutes, oil drops",
+     "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOX2ZFRTRnSWEybC1qbFg4bnlIa25fTmFJQTNLa2dobUlSRjBZay1JOTNJYVpCM2dMNE1QME9QLUxtNnNITzhoV2JScVZOV0RuMURhTk5UUVZoZjJ2NWJ3Z3d4TWJ5QjRFQkZzcHdUMWtwQzdhaTFzUm1Xby1ENVJUcG52OA?oc=5",
+     "published": "2026-12-30T22:04:56+00:00",
+     "summary": "",
+     "publisher": "Reuters",
+     "via": "google-news"
+    },
+    {
      "title": "Fed injects $20.5 billion in repo facility ahead of year-end",
      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPVjBjLVhrX25acHhxdU0wRlNNNzIzNXh0elhtemFzZjVLQUIwaUw2NDVBZGo2YmVpQ1NINW13OWE0SnVfc1BKNzJWUWJkSmlSc1o2cnc2UVp5bk82Yk1nOTlMRlNIY3R3Y1NMNG1MQ0QyT01lN2RVTnNCZEFMYlVFdGpzVXAya1BFbWdtTTI4dTY5REVRRExJcnRQTWR2WnpZYTRN?oc=5",
      "published": "2026-12-31T20:06:49+00:00",
+     "summary": "",
+     "publisher": "Reuters",
+     "via": "google-news"
+    },
+    {
+     "title": "London's FTSE 100 ends 2026 over 10% up, setting longest win streak in 37 years",
+     "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxONGJQT1gwNHV4b1g4MzllbGlQUVlmb3VsZ0tHam1CVjFxOGhLR2d3UFVKN0pRWExrdnJnUW1KOWp4amhvNktMbmhVdUxvaGFad3dfX0FCZXFBazlLV3AzUUVYSmVGQlczaUg1cmhnVDNBTXJ5U1V5YjZRdmV4ZUtYUmktMlNNSHA3S0s1MTRaY1k0Rzl5ZjltVGZnajZQM1RrZmJyS2dadWRsZnVlZGZwN0lQZWhvcV9jY1N3?oc=5",
+     "published": "2026-12-31T13:46:49+00:00",
+     "summary": "",
+     "publisher": "Reuters",
+     "via": "google-news"
+    },
+    {
+     "title": "China's yuan poised for best year since 2020 as exports, FX inflows fuel gains",
+     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQcXd1VWJlOE8taDV4YlVJMTZ3ZzVOMy1uMDZFYkhFSUU2Nldza2VXNFprckQ2QnhxWkJNT1MyWDBOTlFOVVFCUFczX0t6aGUxVHZMOG1UWmlJX3NiRG1Ea1RqWGt1N0Q0VXFwUVc2dHI1WUs2R2dsWldXc3ZHbm8tY2hDN1AzVEw3WXBWVGdhTEN0QU15TWZBc1FIRnhjSlNGVURPNmJWNzdMZkRiam5Ta2FQeUFTT1o3anc?oc=5",
+     "published": "2026-12-31T04:12:28+00:00",
+     "summary": "",
+     "publisher": "Reuters",
+     "via": "google-news"
+    },
+    {
+     "title": "Indian bonds suffer worst year since 2022 on oil shock, rate hikes",
+     "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQNk85ejZhY3dkTXZMazlTS1VIT3hiS0NJZ3BrLTNmQkxFX0VCcjNIVjg5aEk4YTc0emVINjExVzlvZWhWVnVqQlZGUG92eDdnWk1sd29uY0JXdFhOWWtBUmVaVV9LYXdVZUNNMWpQdGhPTENhVGRlRGdTZkF6QjFjYl9EMWRScE92YkJEaFhhek53NVM1YlpBcFp5bXJ3d01lekZqRmJHbm9uTnJfbmh4UTJtUTNqQ193bFlPLTE0a3M?oc=5",
+     "published": "2026-12-31T12:23:24+00:00",
+     "summary": "",
+     "publisher": "Reuters",
+     "via": "google-news"
+    },
+    {
+     "title": "China state investment firms pledge to help stabilise stock market",
+     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPT29JRmhxUlMtOEx5bUlMMkxyTmhRTjNhRVlPc2VHUnZibEV6cHg3REh2OENIN0JSMWtUZDl3dEk1YWpCODJaV05HZnNVNlVSS3ZqOTZVSjJUaTJKYUp1d2xCMGNqMW5UaVBmVTRzUE9JRzVrTHNldWc2VTFwNmpQRTFZQmRMbVdpeEJKZ1dhSklDa2M5cGFuT2hGLW54cW5EWjBOZFdoRmZLZG1MQlJxUDZsZEM?oc=5",
+     "published": "2026-12-31T02:16:50+00:00",
+     "summary": "",
+     "publisher": "Reuters",
+     "via": "google-news"
+    },
+    {
+     "title": "Outflows, Iran war end Indian shares' 11-year winning streak; earnings brighten 2027 outlook",
+     "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNNjkwVjR1WlJ1UHBoMVhwRldHbjRaY1hSbDNRMFZ3TlZUSk1xa29QVUd0ZUZ6UVhZNURsbFJIVmMzUDhCc2dxQlp2SnFyMFd1Tnh3VkYySWtRZjNSM2JaV3pabFRfSTVxTUR2bFR2US05WWZxcVVlektGcTJSdGFWLWhGYkRfdHA3SW1PSTQ3UFJZQVdCaVBzUG1TZ0gtWkZrN3czM0RFQlREUEVPMEZfUS1xWk84VlFOSEFQZDZnT3Vwdw?oc=5",
+     "published": "2026-12-31T10:56:44+00:00",
      "summary": "",
      "publisher": "Reuters",
      "via": "google-news"
@@ -3925,7 +3942,7 @@
    "note": "google news ok (100 results)",
    "fallback": "",
    "tier": "news",
-   "seconds": 0.4,
+   "seconds": 0.6,
    "items": [
     {
      "title": "Xi says China attains year's major economic goals, expects growth of about 4.6%",
@@ -3978,7 +3995,7 @@
     {
      "title": "COMMENTARY: Super-sized global trade imbalances are a ticking time bomb",
      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNbUFUbk1MeHFiZHpiMkxOX0xrNXJGXzMxTUNKeXZ4YzBSNEtkaW1YaUZXWW9wcmtBNkRFZHBoRXh5RGVybjJ0OTc1LWp1QUNnUEQxR0VMTm5EZVpBZU9tVl9nc3FyamtETEdGSzBOdGNJQWxBN05pU2ZUVVV4ei1iVjNBdWFDY1V5NTBPYld1OE0wcnM5aDhIMDJ3ZXBUMXJMM2x4NnRkRS1DZ2RHSFQxOGZKY3l6Ykg0cENjVWpsR3FvVC1i?oc=5",
-     "published": "2026-12-30T07:18:08+00:00",
+     "published": "2026-12-30T11:01:14+00:00",
      "summary": "",
      "publisher": "Reuters",
      "via": "google-news"
@@ -4016,9 +4033,9 @@
      "via": "google-news"
     },
     {
-     "title": "China state investment firms pledge to help stabilise stock market",
-     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPT29JRmhxUlMtOEx5bUlMMkxyTmhRTjNhRVlPc2VHUnZibEV6cHg3REh2OENIN0JSMWtUZDl3dEk1YWpCODJaV05HZnNVNlVSS3ZqOTZVSjJUaTJKYUp1d2xCMGNqMW5UaVBmVTRzUE9JRzVrTHNldWc2VTFwNmpQRTFZQmRMbVdpeEJKZ1dhSklDa2M5cGFuT2hGLW54cW5EWjBOZFdoRmZLZG1MQlJxUDZsZEM?oc=5",
-     "published": "2026-12-31T02:16:50+00:00",
+     "title": "China's Xi calls for peaceful Taiwan ties as Trump remarks stir concern",
+     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPZjdKdVY4eDhpTDBDam9FQ3ljWXF1SWEySS0yVGxLZ2JLVmsyWElCLV9IQ3dGZTJORWhUc0FjQ25xSHE2bGUtcHZSTm9iVVNiTEhFSlRxaUR2NVU4bXY1QmgybTl0d2lkajBRdW9MbmNZZXpsZnhQdkstQnVjYWtKMXFibDNtUGpPV2dnOEdvclpfOGkwcndENjNkQmtEU1hfZGVyeUFGU2hPLUV3amtsOHBkdw?oc=5",
+     "published": "2027-01-01T00:15:14+00:00",
      "summary": "",
      "publisher": "Reuters",
      "via": "google-news"
@@ -4037,8 +4054,16 @@
    "note": "google news ok (100 results)",
    "fallback": "",
    "tier": "news",
-   "seconds": 0.4,
+   "seconds": 0.5,
    "items": [
+    {
+     "title": "Mideast war risk spikes on speculation over new Iran strikes",
+     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNS2FKSEtuN25MTm9OSnVqb1BidWo5aDlSeW91NkNGd0xybDJRbzNhN3l6MTdsS2U0bU4yU0lPRE5yTVlqN1pDVmdGMnYzbW56aHpoZ3pmYmFobENGUUltbFBPN2poNjlOWi02ZG9SYkZtRkdBT3UtdWgxUkVMOU5VVEcxejB4dWEyZ3lGUGdWX3M4TWpaN1B6NGxuRThoSGctaUUyYnQ3aF9SWjZMaFA1TzlUNS0?oc=5",
+     "published": "2026-12-31T19:30:00+00:00",
+     "summary": "",
+     "publisher": "AFR",
+     "via": "google-news"
+    },
     {
      "title": "Woolworths says cyberattack wiped out $1b in sales",
      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOMENRbEt6VWVhcEhUWC1TdUJ1Z1Z1QjNia3R1SWJKQmZDVTE4TGNnSzFJdU0zSFF1bkFoZ2pueUt1OHE3a2R0VFIzaTYxUHo0MlhCSUp4cjg1ajhXRzdCbmlEemNuTXdBaVdPNEw3QnEtVzFyWW0xSGNWdTlod2ZvVkEwVkhBS2VUWGJVMjZZN0RGd05wU3BJVE9sOHZrdFoxMnR0OA?oc=5",
@@ -4072,30 +4097,6 @@
      "via": "google-news"
     },
     {
-     "title": "The student loan loophole rewarding forgetful expats",
-     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPSFF0UzBSd3d1cnpudzNNeXl0OFpuZWFfYUJyNjlkMnhhWk9fSkh5UGpEakdmRzlCcUtBSUFrOTV6VU4tZjFnVzFxMFhlRXY0R2ppQ1FFaTJpTzQ1dFVpLWZOMmRuY1Z0blVfeDZ5eTRBQktMZEM5SlVwcjhheTJiRnpTc2JjOFlGRVJrU2dRaXV1b2lPOVlEQTdfYWxrNXBwWDNtM29Vbkw5YUFmTnc?oc=5",
-     "published": "2026-12-30T00:31:00+00:00",
-     "summary": "",
-     "publisher": "AFR",
-     "via": "google-news"
-    },
-    {
-     "title": "Dollar to rebound even as RBA breaks with its global peers",
-     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNdGVwR3lLWWFYRGxTeWFnbE9OTzRVMjJuTVBMNG5aT0pUYlNkT2h2TjRZUmoyQTNrTDlVdGd2bjFoandaOVJ0YWRQTHBmUjdHbkNzMjZYNnc2M3M4dGZ2NXBUdWRHOVAwcEdPSlM1cnJjaU9PTlJiUnRWb1Z4UGJGT2FhcW1LMzd5a0k4MWpxdVFUREl1Xy0xbXJlVEk0ZzhfNmxJNlVBdVlpWU5EQVVfdHNYQ0t0Zw?oc=5",
-     "published": "2026-12-30T18:00:00+00:00",
-     "summary": "",
-     "publisher": "AFR",
-     "via": "google-news"
-    },
-    {
-     "title": "Mideast war risk spikes on speculation over new Iran strikes",
-     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNS2FKSEtuN25MTm9OSnVqb1BidWo5aDlSeW91NkNGd0xybDJRbzNhN3l6MTdsS2U0bU4yU0lPRE5yTVlqN1pDVmdGMnYzbW56aHpoZ3pmYmFobENGUUltbFBPN2poNjlOWi02ZG9SYkZtRkdBT3UtdWgxUkVMOU5VVEcxejB4dWEyZ3lGUGdWX3M4TWpaN1B6NGxuRThoSGctaUUyYnQ3aF9SWjZMaFA1TzlUNS0?oc=5",
-     "published": "2026-12-31T19:30:00+00:00",
-     "summary": "",
-     "publisher": "AFR",
-     "via": "google-news"
-    },
-    {
      "title": "Waiting to cut rates could push Australia into a recession",
      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOZlFPRlBscHB0ZWd0UXRodVJoMDBDd0FyV3R2RmZPcDRKWld5dGd2OVNjc3liRzRsTm15cDAxQnBBZVdKUVJhYlR1ejk2OXBlaDNZbzRwY0twYmhQSVdXWkJtZ0llaGswc21Bd3NBYUhsM3lPQWJBNlpEdm1KZWhuV1hHendRNWozV3NXYlZMakt4SnJWSjU0VFp4MVRxb0JaR01zal8zSXVNWGp6UGc?oc=5",
      "published": "2026-12-30T18:00:00+00:00",
@@ -4107,6 +4108,14 @@
      "title": "The 11 top AFR Magazine reads of 2026",
      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQYUdDcENPN3Y0UTVRVU5EZ2JONEJrRTNBU1dzTFBMMWFGeEptWUNaWkVTZzJyUlNpMFpUczZ6SDNRUmhpNXFMalk4RndFZDJ2MzJBQ3kzNlNqYmFIemJEc0k4d29BTWZOczBfRGxWRHZCbkg1WHhXOXAzcFZVVzgxMDZfeGk1MkE5cVU5X2UxRGl1c2xndm5rdHdHaDVDcG9kUmUzRl8xZ29CUUE?oc=5",
      "published": "2026-12-31T07:00:00+00:00",
+     "summary": "",
+     "publisher": "AFR",
+     "via": "google-news"
+    },
+    {
+     "title": "Dollar to rebound even as RBA breaks with its global peers",
+     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNdGVwR3lLWWFYRGxTeWFnbE9OTzRVMjJuTVBMNG5aT0pUYlNkT2h2TjRZUmoyQTNrTDlVdGd2bjFoandaOVJ0YWRQTHBmUjdHbkNzMjZYNnc2M3M4dGZ2NXBUdWRHOVAwcEdPSlM1cnJjaU9PTlJiUnRWb1Z4UGJGT2FhcW1LMzd5a0k4MWpxdVFUREl1Xy0xbXJlVEk0ZzhfNmxJNlVBdVlpWU5EQVVfdHNYQ0t0Zw?oc=5",
+     "published": "2026-12-30T18:00:00+00:00",
      "summary": "",
      "publisher": "AFR",
      "via": "google-news"
@@ -4134,6 +4143,14 @@
      "summary": "",
      "publisher": "AFR",
      "via": "google-news"
+    },
+    {
+     "title": "Macquarie’s enormous energy market plan a clue to how the wind blows",
+     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPUUZObzNLYVpoNjFaMkN0QlNjdWR2MXBUb085NEd5X09hUGlVY2VfbHBHOUdRVjBEZXZNNktLNTJaSkNsRE5pMlZxc01sa2M5bFJzbWxUTGo0aFVacE1ES0RSanFZWWhiV1BTNTBjbEw2UFNaVmc0VjNwT2t2UXh6R0NQT2VFQjYwRXVWRU53ZjUweHNhbVhBMFpqVTQteEdFLXMxQW5oemtfQURWSmwzcHBodGRxVjA?oc=5",
+     "published": "2026-12-30T18:00:00+00:00",
+     "summary": "",
+     "publisher": "AFR",
+     "via": "google-news"
     }
    ]
   },
@@ -4149,7 +4166,7 @@
    "note": "google news ok (100 results)",
    "fallback": "",
    "tier": "news",
-   "seconds": 0.5,
+   "seconds": 0.6,
    "items": [
     {
      "title": "Pickleball fever has spread to Asia and it’s about more than the game",
@@ -4170,7 +4187,7 @@
     {
      "title": "Pentagon says China has advanced its military capabilities as concerns grow over Taiwan",
      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPY2thcmVLNmwtZTRPTTFzWFhEYlc3OWpNdjZSMVUweC1oYUJNM3FlaW83UmsyWWVjOXk4YzNlODhNTzVNdUZBSFdEUnozbFgwcTVXX3dPWW4xdmdlOTNtRUh2NU8zVWk3M1ExUThWcjdlS1BKdHpzcHIyRzhiT3FmUDJHeS1YNl83a1JYMmNMbXJWSF9aejJTYTBzcC0yYk9iTHBfaE9fQ2ZXS2M?oc=5",
-     "published": "2026-12-30T10:47:47+00:00",
+     "published": "2026-12-30T10:16:00+00:00",
      "summary": "",
      "publisher": "AP News",
      "via": "google-news"
@@ -4184,17 +4201,9 @@
      "via": "google-news"
     },
     {
-     "title": "Hyundai and Kia settle with 50 states and DC over engine fire risk",
-     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNcUhFRFpLXy1oTGU3QnJ0Qm9QZWVYX2hkQk13b204MS1lT3A5dXpUY1JrcnBaWVp0LXpFaWNDTUtoTS1PWDZ5djJPSUZzYkVDNmFhckVnRWh4UjBkRUtubVdKVTI3clc0b2w0UWlKRmNFV3JReUowNWNiU2thR3hhMHJfeV9fMmZncnFMTnhtZ0hKQ0pwUDNzYnNVd3NCTEVaX2FF?oc=5",
-     "published": "2026-12-30T00:21:00+00:00",
-     "summary": "",
-     "publisher": "AP News",
-     "via": "google-news"
-    },
-    {
      "title": "Honda CR-V vs Nissan Rogue, an Edmunds hybrid SUV comparison",
      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPNVNTdWViVmJIcUNET1pnS1pEWUQ2ZHNxZTlNRTFLUFdpRjFsLUlNY2RuSkhFT01teFk0NFVubXZpdk85cVY3dlNfWERVNFkwT2Q0WjNURVBOMnhnS2ptdVhKbWNBRHpobzBnTmgzX1VYTFVva1RpaEJ2bEQ5TVhHSDZrS1VQOFM5Y2EwNVpTNll3ZFptTkNkOQ?oc=5",
-     "published": "2026-12-30T11:43:29+00:00",
+     "published": "2026-12-30T11:26:00+00:00",
      "summary": "",
      "publisher": "AP News",
      "via": "google-news"
@@ -4211,14 +4220,6 @@
      "title": "Meta AI chief apologizes for using a slur at a private event",
      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNOUhJQTlZN2tFVWZWUUZwT2NTU01mSWVnX0RWcXZpWDc1R01xTl83djc4N2tUMVZtdjVQR0hPdnNHNmZQOTZIT1hkTEhBWWJ0aEduSzlmdG5rcDlIYTdVdnZFQVU5RS15SlVEUXlybF9vVl9ZR2owRDUyVXRaUkNNWjJpd19YUlFCRlZibi00YUgyZkkyenc?oc=5",
      "published": "2026-12-30T15:28:00+00:00",
-     "summary": "",
-     "publisher": "AP News",
-     "via": "google-news"
-    },
-    {
-     "title": "NBA Scores & Daily News | NBA Stats, Scores & News Today",
-     "url": "https://news.google.com/rss/articles/CBMiP0FVX3lxTFBwMFNyak8wbjBIcmRoX2hyLUNMU3o2NzFoa3UtTFl4UUFQU18tWnVzUWxhZGsxRS1IRXFWdWhoVQ?oc=5",
-     "published": "2026-12-30T21:07:02+00:00",
      "summary": "",
      "publisher": "AP News",
      "via": "google-news"
@@ -4243,6 +4244,22 @@
      "title": "Democrats’ promises to get tough on data centers face a big test in booming Texas",
      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPeC1NRi1VQjlFTVhfVEN5UFF3NlBiSWtPUmtBcV9PN1ZmVXhBWUoyQzVzSzFscHMtYVhPdUpiLXJ2SExnQnE5OTM2SXdWZkdCZ1pGVWlGbDh3QUQ3M19PN2paX1BvQUdPQV81Q1BXMGZITmh0bGVZbnVfRFhwaG1jZ0pLOXdONjhsTU9kYnNQUDJDRUtONmowUU9ETHRrakhfYWhQUzJpQWw4SlBaSHJCNXd4OHE?oc=5",
      "published": "2026-12-30T18:51:00+00:00",
+     "summary": "",
+     "publisher": "AP News",
+     "via": "google-news"
+    },
+    {
+     "title": "In Havana neighborhood, doors pocked by shrapnel and a sleepless night after the US strike",
+     "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOR29CZDBZaGRTZUtSV1V6SlQzblJxQkV4dmQ2bDVtYWJCc25mSjFsNC1wZVJLRF94Y3ozOHZtOVc3LTdYbjZQZ092QlhaaVY0STZzN3hhQUpQeTlDV0pMbHc3SnZ5RXk0MU5iTTZsa2J2LWZRZ2NMU01Wb2drRHNUS3pPMDJHbDlsUFJQVUlQaFc?oc=5",
+     "published": "2026-12-30T03:21:00+00:00",
+     "summary": "",
+     "publisher": "AP News",
+     "via": "google-news"
+    },
+    {
+     "title": "Blizzard conditions and flooding hit Northern California while rain moves into southern areas",
+     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQTk96S1FSWEFpSUdIOG9OZUNTaUpaNUQwUl9MX0U0UC1FQnhJeWxKQkdfOTJfOHpSRjdaLTFpaXlia2dpMzQ4eUJrdjBUcGxtZHhQNWVCbEZVdW5BVEV6X1VxTHo4WEdiZFhLNmY4bjN0N09XNjFHZ19DSnFBUjUtVXdlSHJsX2NwVV83d2F2bFJRclNhMzEycmZkWkNVVDZRVWxfUlVwal80SFZoV25F?oc=5",
+     "published": "2026-12-31T01:27:00+00:00",
      "summary": "",
      "publisher": "AP News",
      "via": "google-news"
@@ -4346,7 +4363,7 @@
    "note": "google news ok (0 results)",
    "fallback": "",
    "tier": "commentary",
-   "seconds": 0.6,
+   "seconds": 1.0,
    "items": []
   },
   {
@@ -4357,10 +4374,10 @@
    "access": "paywalled",
    "home": "https://feeds.bloomberg.com/technology/news.rss",
    "status": "ok",
-   "note": "feed ok (16 entries)",
+   "note": "feed ok (15 entries)",
    "fallback": "",
    "tier": "news",
-   "seconds": 0.2,
+   "seconds": 0.3,
    "items": [
     {
      "title": "Joe Gatto and Syntilay Launch 3D-Printed Shoe",
@@ -4451,6 +4468,12 @@
    "seconds": 0.1,
    "items": [
     {
+     "title": "OpenAI, Tesla Run Out of Time on Year-End Deadlines",
+     "url": "https://www.theinformation.com/articles/openai-tesla-run-time-year-end-deadlines",
+     "published": "2027-01-01T00:02:25+00:00",
+     "summary": "By the time this newsletter publishes, there will be less than five hours before the ball drops in New York’s Times Square. That means time is quickly running out on various vows and deadlines tech leaders have said they’re trying to meet by year-end. The list, sourced from our reporters, is a window on the industry’s …"
+    },
+    {
      "title": "Virginia Declares State of Emergency From ‘Ongoing Cyberattacks’ From AI",
      "url": "https://www.theinformation.com/briefings/virginia-declares-state-emergency-ongoing-cyberattacks-ai",
      "published": "2026-12-31T21:49:54+00:00",
@@ -4515,12 +4538,6 @@
      "url": "https://www.theinformation.com/briefings/coinbase-says-deposit-bug-led-87-5-million-corporate-fund-loss",
      "published": "2026-12-30T22:44:03+00:00",
      "summary": "Coinbase said an attacker on Christmas Day used a flaw in how the company processes Solana transactions, allowing the attacker to withdraw money they never truly deposited with the crypto firm. Coinbase estimated it lost $87.5 million corporate funds as a result. In a blog late Tuesday, Coinbase ..."
-    },
-    {
-     "title": "I Tried to Track Insurers’ AI Debt Holdings—It Wasn’t Easy",
-     "url": "https://www.theinformation.com/articles/tried-track-insurers-ai-debt-holdings-it-easy",
-     "published": "2026-12-30T20:49:26+00:00",
-     "summary": "I hope your holidays, whatever they may be, were festive and spent with family and friends. As you know if you’ve been reading our work this year, we have been busy tracking how Wall Street is borrowing hundreds of billions of dollars to pay for AI chips and data centers. These debt sales are getting more complicated, …"
     }
    ]
   },
@@ -4538,14 +4555,6 @@
    "seconds": 0.5,
    "items": [
     {
-     "title": "Microsoft AI chief predicts major rogue AI incident, medical breakthroughs in 2027",
-     "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQMzVEX3hHTWwwSktBdkpTQy1lU2tZWHRVNXZGVUN3dE9hRmxQRmRzcjFoLTVWUWR0TUsyY1NrRkxOWkE5S3k2aEpZdWNwLS1SUk42d1AtQ0JLYzgwMGRtRVo1X0JPRXB6Z1Q1QzNlSkpJVjhORWh2cUVidzlER1ZXOTE1NVFMZF8yMk5KTml2ODB2Y09VN3lnSkhwbjRiazgzVk1FcDBLbTV5NW56M001NC1mVGk4THc5anhvN2o0OFJxREQ5cTRDcHdCcw?oc=5",
-     "published": "2026-12-30T20:53:31+00:00",
-     "summary": "",
-     "publisher": "Reuters",
-     "via": "google-news"
-    },
-    {
      "title": "Asian financial firms sacrifice speed, efficiency as cyber threats mount",
      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNZk9HYVVTbENXMU9qaWl3amg2NUdQeGxSTFpnU0lULVluNjYwc2hCMEdSTFhiVHI5QzM2STJPeUJmUVVTLVJfWTlycF96OVk1S2d1MldmeHZiSUd2cjZuQmNyQVE4VjZ3Y3dHOXptLXgwc2QzMElINVlMNkpUenE1THIwZXI2SFhPcHhNLXpxVVUzRktnbDNTeG50dTRCTk1CaS1tZnRUYXVyRF9UeWY4N2VTWWtkbTdUdVRqM1lR?oc=5",
      "published": "2026-12-31T09:10:42+00:00",
@@ -4554,9 +4563,9 @@
      "via": "google-news"
     },
     {
-     "title": "Meta drops appeal against €25 million fine for Italy election data collection",
-     "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNSHE5Si0xWjM5SnJpNWpMT2YyX1lHVjZRbFhoVkI1X2JpeHAzVThmYWo2R3lRcnAzNU5nak9NMnhwYmZYZTI3UGNIZXIxT01OcVItYVcyOFp4bmZjREtsb2NpZ3B3MHdlSS1jV0ZpWjdlb1dwaUtyX3ExUW0zd0dfbFRhRDVCamk5ODVXcFE0cTJpSWlQWmhmN2NCY1d1S3JkaDBiWC1wa055dXI2dk5Xb3lhR016Y2NBWVBZ?oc=5",
-     "published": "2026-12-30T17:22:54+00:00",
+     "title": "FAA finalizes deal for potential stake in AI startup Air Space Intelligence",
+     "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNZFpSV3FoYkJXbE5wVktEMUVvN3RrZncwSnItOTVrS3JBc0p5WGE3VXlZVE5vdVFjSndzYm5LRzUtcnd0OGlFZDFXWXVXdUdPcjVOOTh3MnBFem1LSVV5RmxWZ0dKN3NRVkVlcm5XNUp2eVVZVWg3QnNKekJXQ2xtb28wUXVrSlRyZW5zR1ZvbXowelRhZVU4QnRCYWlqa2RaNWhnWlNIV05YeXpvWDNnYjFKQlZUcXRxWkNGX2RLTXRDamJTSGo3N3NZVUM3LVk3bFJjVg?oc=5",
+     "published": "2026-12-31T20:26:07+00:00",
      "summary": "",
      "publisher": "Reuters",
      "via": "google-news"
@@ -4586,6 +4595,14 @@
      "via": "google-news"
     },
     {
+     "title": "Cybersecurity firm Datadog says partner network issue resolved after leaked employee credentials",
+     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNNGl4SGxwNllSZWk1TENmSU1EVGNGbkR5WF9tQVlRalJzdi1ZUUI4SDctV1hKcS1KdnhwaEtuZVJNaGI5SndUYmZkTGdDZlZiRDhoT2dkSml6YVNEMDFJMGM5VmZ2X1gzR2h6eGtyZy0wVHFMYXBoU0VacGZVRElZOWVOSnNuSXBfRV93eHlXdFY5aUxoaDJ3S29CRUJ6SG04UzVlSzJmZ1Vpc2QwcFl3VzY1WTNyZGU4NFNKbA?oc=5",
+     "published": "2026-12-31T22:27:29+00:00",
+     "summary": "",
+     "publisher": "Reuters",
+     "via": "google-news"
+    },
+    {
      "title": "Musk says he cut off Anthropic at SpaceX, Tesla over 'tainted data' dispute",
      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPOGU0OFkwd29QRjd0blh2REdMOC1sZGItYWcyeU02NlZ3OEdWaHZIbU9DOUE3ZzZSa3k1Tm9EdGMtUm9JLVdiTDhVaE1IazFWc001WnJ5enl5c3V4ZnhpX2FHQmlFanJyc1NwaXpabVVMV3dIcWplRmdZemdxWmlUTUtKaXNxanFhMDhSMEdfRjF5WjVMRXhaYTgyOEQ1ZmxucVg1UHNGWHNuNXhCWkx0NS04VHVzNzRSYWlEN2J4SWUwU3Bw?oc=5",
      "published": "2026-12-30T19:48:36+00:00",
@@ -4602,17 +4619,17 @@
      "via": "google-news"
     },
     {
-     "title": "Chinese display chip designer Chipone seeks $750 million in Shanghai IPO",
-     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPdl90NG43Nl94MnFiekFnZ0Y3TGcwYTFETmNPdEhUeXI1TFpISExydjZrNUVHNDJyZ0FYNzB1UHNsRGZHc2dJeXVSbGh0UXZyRnZfajJ5ME5nMnExdzhSUXM0a1FGV1FMOTA2UWFFTjJtaElhWUhHaVRSWnlLaXYtUHM5cDUxRnVEdzdlaWI4SWdaYURjV1I5eTR1VlBrM1ZKMmVDZFdiTEFsN296UFNmT3dZMWJpZnc?oc=5",
-     "published": "2026-12-31T10:13:25+00:00",
+     "title": "Hackers race to weaponize recently discovered iOS vulnerabilities, researchers say",
+     "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNM01jdXR0aXUxbGd2bVc2Z21sbG14RmZHM2dtNW9udFQxT1gyLUNYSm9PUUlob0NNS2ZkWTFhTGtFeGhxdXZDT0w3TVhHMzlPSkVqaHpfOTdZSkFCcWFCOVVxY3NQSVVSZ3V5eHdWd0FkR1VkRnlSWFY5blJfUl85UjJFeWRRQUpOZThvRk9GUlhXZG1sZm5uM2tPZzdBQTVIRm5iSzFrcVFSNHdBZzN4b3hMMmU2MURpZXlsTzBSemZsbnM?oc=5",
+     "published": "2026-12-31T17:44:15+00:00",
      "summary": "",
      "publisher": "Reuters",
      "via": "google-news"
     },
     {
-     "title": "Spain arrests man suspected of AI-powered cyberattack on traffic authority",
-     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNSUNzMklHNWJyVVlWSDlTbFdhYXpCSUdsOEd2M0dzRzdWQ2Y5WkFLWGNYc3o2VENDQzdKVUI3R3BjYWtYeldFVk14c01OdU9UTWdHV05MRnVvSDV3WW1vLXM2ZTJ1bUk3d0xuUWExZGtLRFRWZE5OSjlLTi1FUkVicUx1ZXBVWkJUaWVLbHZac0w2bkxBR05ZdmkwUVZpNkUxcW5XTkpOVXJTdzRkd1o5M18zVzIxQQ?oc=5",
-     "published": "2026-12-30T15:13:50+00:00",
+     "title": "Chinese display chip designer Chipone seeks $750 million in Shanghai IPO",
+     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPdl90NG43Nl94MnFiekFnZ0Y3TGcwYTFETmNPdEhUeXI1TFpISExydjZrNUVHNDJyZ0FYNzB1UHNsRGZHc2dJeXVSbGh0UXZyRnZfajJ5ME5nMnExdzhSUXM0a1FGV1FMOTA2UWFFTjJtaElhWUhHaVRSWnlLaXYtUHM5cDUxRnVEdzdlaWI4SWdaYURjV1I5eTR1VlBrM1ZKMmVDZFdiTEFsN296UFNmT3dZMWJpZnc?oc=5",
+     "published": "2026-12-31T10:13:25+00:00",
      "summary": "",
      "publisher": "Reuters",
      "via": "google-news"
@@ -4626,9 +4643,9 @@
      "via": "google-news"
     },
     {
-     "title": "Oracle borrowing up to $16 billion to buy OpenAI's Jalapeño chips, the Information reports",
-     "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPYWE4UTVHdE9tWDYyRm8xOG5QTk9oOXFIYnZzXzY0a3VEbVRZUkZqWFFENmthTzRuWVdEUUQ0cEgzcTVaSzgtTVZnQmZjUmstd2JUajNoaHgweFhoNzZ3RWlLc2FCQXBINzhVV3I2d3lDdHlCRWxCampvNElTWi03dG05OUJ6ZVo4aHVPS1IxQlVZcmR1aldmZHVqaFpfcGRpakVnN2tVSjRzeGIxdjJGYXNrczhKWGZXN3RmUXFEM2o?oc=5",
-     "published": "2026-12-30T03:53:38+00:00",
+     "title": "Spain arrests man suspected of AI-powered cyberattack on traffic authority",
+     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNSUNzMklHNWJyVVlWSDlTbFdhYXpCSUdsOEd2M0dzRzdWQ2Y5WkFLWGNYc3o2VENDQzdKVUI3R3BjYWtYeldFVk14c01OdU9UTWdHV05MRnVvSDV3WW1vLXM2ZTJ1bUk3d0xuUWExZGtLRFRWZE5OSjlLTi1FUkVicUx1ZXBVWkJUaWVLbHZac0w2bkxBR05ZdmkwUVZpNkUxcW5XTkpOVXJTdzRkd1o5M18zVzIxQQ?oc=5",
+     "published": "2026-12-30T15:13:50+00:00",
      "summary": "",
      "publisher": "Reuters",
      "via": "google-news"
@@ -4644,10 +4661,10 @@
    "access": "free",
    "home": "",
    "status": "ok",
-   "note": "google news ok (64 results)",
+   "note": "google news ok (62 results)",
    "fallback": "",
    "tier": "research",
-   "seconds": 1.3,
+   "seconds": 1.2,
    "items": [
     {
      "title": "[News] Samsung Reportedly Plans High-NA EUV Validation in 2027, Targets Industry-First DRAM Mass Production in 2028",
@@ -4682,19 +4699,19 @@
      "via": "google-news"
     },
     {
-     "title": "TrendForce sees slower DRAM price gains and cheaper NAND flash in Q1",
-     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPTEFoWTZFQjNHVnoyVFU3YmVjNUhham5DX3BGcnNhYnFpZjFNOEIzUzMyR0Nzd3pfNWgzT0FOZ0xVTXd5ejNWUF9XMlJ1MEVNMzBBNmNoSTU3NHBWNi0yaE14ZDRhdi1veWlwMnhoVFRWNFZTNE9HU19xbndKNU92VGctZ0ltajVtQl83dXIxY2dvY0NyMVg2QW13SDRVRTk4UGVvRk8wdDFFWWJFb2Fsdw?oc=5",
-     "published": "2026-12-31T05:19:30+00:00",
-     "summary": "",
-     "publisher": "Inven Global",
-     "via": "google-news"
-    },
-    {
      "title": "Chamath Palihapitiya Says Micron CEO Sanjay Mehrotra Made Investors Almost $600 Billion. Shares Are Down 11% in a Week as TrendForce Warns of Weaker Gadget Demand",
      "url": "https://news.google.com/rss/articles/CBMiqwJBVV95cUxQaXB3RkJJX1NVSkQ0M0lPRjg3cU05NURHRTVzeDZnVUNKUnpPMlBFSXdzaVNZblREZWowem1pdTdad1NndjhDd29qVkJpbUhwTDJlaXlkeUx0TFd6OFdGbU12OGJ2OVdIbEs2NlF6UVNBbjZRRm1hQlc3UjkwYm5Xbm1NdlN1S1U5by1XSmZiZF9vb1JmbTIxT3Njcnpnei1ReWc3NFhxZXVrbXR5bkh5aERpekpJNFJtMDBqUWQ4WkVYd0daVG9rZHZUVGVVNjhvRUdYR0w3ZkxsMk01d3ZTS3JRdGg2c2lMRUNmMEVxQ0VJZmxTNFJzMkxhOEpXM19xUk1hREs4bng4U0JKR1diQU9uUlBMZlNzQV9ReFI1V1ozUmYtNVZZOE1tNA?oc=5",
      "published": "2026-12-31T14:18:00+00:00",
      "summary": "",
      "publisher": "24/7 Wall St.",
+     "via": "google-news"
+    },
+    {
+     "title": "TrendForce sees slower DRAM price gains and cheaper NAND flash in Q1",
+     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPTEFoWTZFQjNHVnoyVFU3YmVjNUhham5DX3BGcnNhYnFpZjFNOEIzUzMyR0Nzd3pfNWgzT0FOZ0xVTXd5ejNWUF9XMlJ1MEVNMzBBNmNoSTU3NHBWNi0yaE14ZDRhdi1veWlwMnhoVFRWNFZTNE9HU19xbndKNU92VGctZ0ltajVtQl83dXIxY2dvY0NyMVg2QW13SDRVRTk4UGVvRk8wdDFFWWJFb2Fsdw?oc=5",
+     "published": "2026-12-31T05:19:30+00:00",
+     "summary": "",
+     "publisher": "Inven Global",
      "via": "google-news"
     },
     {
@@ -4714,6 +4731,22 @@
      "via": "google-news"
     },
     {
+     "title": "‘Rice of electronics’ faces mixed fortunes in 2027 as AI server demand grows",
+     "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPNk1UUXcxMUUwaDNnMGJob0FMU1RwbEZyV01ZNl9WVjFiRk5HVXNwNjVuaFNHSm9rbkdpUkxDRGxrVkMzUVlUbEFobjhBWVc3NTRFTmVVSVlBQU1Fb04wSkVCWm15ZWxWdVhNU1VtSnk4TGp3ZHRrcVNWUlV0eThjRU84RVc3WmFONXZPNFUtalB5Ykw4S2ZYNVBKankwdWFidkloRlVRV2llbl9hbzRnZDhOSEo4MHBDazh30gG7AUFVX3lxTFBQczZLTVZ5Q1lDZkVtelFOXy1NcnZTMXpuLUNVaHZ0NFY3QmdHSFpIekR5YllncUlQT2wyRnpKQTd2Y18xMkdEYTVpNklTT2ZGNkVkZ1QxT2hVYTZEeTE2U2VTaFJUcW9Lek9rSTdRaTZfMmp0SXlCN1FKZExtYjRPZ3FMTktxRTZCS2NmZm5rSUhVSDJBTU1uMC1OZjJxRXNoSGw1M3hUS3NaX0FzLU1lUU9lNUpMSG9Mekk?oc=5",
+     "published": "2026-12-31T13:30:09+00:00",
+     "summary": "",
+     "publisher": "South China Morning Post",
+     "via": "google-news"
+    },
+    {
+     "title": "General-Purpose NAND Plunges 14% in December; PC DRAM Also Ends 8-Month Rally",
+     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5KZTJFZmNqdmxQelZucWhlTHBXNXhSWEMxbmhkV1Uxamc4N3NHd0p0cWNKZFhtSGpELXBTcXlJbXpoWGU4OEw3c1poYXJETlZRUWM1S3NFWEhKWW5nOER3bnJCVll1TjVFQVBuV2ZxMmpvNmtsMHc?oc=5",
+     "published": "2026-12-31T10:05:00+00:00",
+     "summary": "",
+     "publisher": "BigGo Finance",
+     "via": "google-news"
+    },
+    {
      "title": "NVIDIA’s Financing Loop Is under Pressure from Both Ends",
      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9GdUROekNydGFmUjV3SmJReUppU0R4dE96eDRiR3pTcEF0SWdJczI0UVZIbWZ5VHhCTm5sUDdQZ05EQUhGUTdmVDE1X2xRWW52Nk8xbHB2WVd1SE4tdWpFM1hjbW1xWWpzaUFiQ3ROVUZ1S2EtLUtDMDJhbjkzREU?oc=5",
      "published": "2026-12-31T03:21:58+00:00",
@@ -4722,25 +4755,9 @@
      "via": "google-news"
     },
     {
-     "title": "[News] SK hynix Reportedly Orders €6.53B in DUV Tools Through 2028, Pushing 2026 ASML Orders Past €13B",
-     "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxONXpNWU5fcjRwdkxVVXhReHVqMGlycEZPVFNYM19JWXpfclZLcHpRX0xmZDZHS29QTTFRcmxSRjlaOER6VFBEcnRqVWVEeElicWpyVEpVa0JINU5pYlEyTkJWSTVUaWpoc3lnUmdSLXFJUnAxUGcxR3puVDNKdnRhN2t2VWEyVmNqbzBUZkFpR1VXeGpuOU1vYllhMDlHQ0JTLWw5N1NoMXlNaGo2UDJEX3NuTHVZWnYxai1Cd3c0c2xkdFI3TDVrdUlnUHRoSGI5UkYxd0hvVFZRYjg?oc=5",
-     "published": "2026-12-31T05:09:23+00:00",
-     "summary": "",
-     "publisher": "TrendForce",
-     "via": "google-news"
-    },
-    {
      "title": "Widespread Optical Communication Component Shortages Drive Up 1.6T Optical Transceiver Costs, Setting Stage for Price Hikes on Next-Generation Products, Says TrendForce",
      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBzMnIxRHdwZS13VlFZUVBDMXNNRWIyd2FSaVQ3Qi1uQmdVTWJfZ2NZSmVmUHFpVXNVN2xESEhMQzNMUE1xMGlMc1EwcE5MTWptaFNqMkozVlp3a0YyZUlqMFNIYnJleFhfbE01NzExeG4?oc=5",
      "published": "2026-12-31T06:48:02+00:00",
-     "summary": "",
-     "publisher": "TrendForce",
-     "via": "google-news"
-    },
-    {
-     "title": "[News] AI Compute Race Drives Unlikely Deals in 2026, From SpaceX and Google to NVIDIA and Cerebras",
-     "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOUHhRd2YyQWdld3h0dTZGQXg2V2xtY0wycmVqbzBKcEt4bkF5b1NrTUhJaUtUa0JhQ3dPdS1HQWtMcS1rcGtIUmtlSHJLek1wVnhTVEU5Y1VWWkg5Mi1DbFBLdEpXMlZYQV9BMHhDa295RmU2R2swcllSQi0yb2g3MVMybjZZZTBkT0sxMmVOMXpHZzR2QzQxemJXdnRIUkRLeVIwMTFpZXMwd3Voc2hMc2k0YjVlZkZVc2hQX2xZVWxSOHJzRlRJNWpFRQ?oc=5",
-     "published": "2026-12-31T02:18:22+00:00",
      "summary": "",
      "publisher": "TrendForce",
      "via": "google-news"
@@ -4756,23 +4773,23 @@
    "access": "paywalled",
    "home": "",
    "status": "ok",
-   "note": "google news ok (100 results)",
+   "note": "google news ok (98 results)",
    "fallback": "",
    "tier": "news",
-   "seconds": 0.3,
+   "seconds": 0.4,
    "items": [
     {
-     "title": "Google could match Nvidia's AI chip output in 2027",
-     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNQjljemh1S0c4UThrTGxsYWo4RWZmcWl6amtTUV9SQWNPQ2F0SjZldE43VkVGdWlEUVB3SVVDUnVqUlQ5WUpTVnpMbHFPb05BNFpYS2FvOXp5TV9yM1lZaGNSUTB4RDdla0hVYTdvcjRWRGQtTDdUeFhaYWZhQzFjZ0FoQjB2MTBTai1yUTc2NzM2dw?oc=5",
-     "published": "2026-12-30T08:06:08+00:00",
+     "title": "CXMT backs plasma light-source developer as Huawei explores DUV multipatterning",
+     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPWXczb3hlR2pZRjFla0hVS1pJeEZCQ1B0NDAtT2hDczUweWphWDRBMVZPT2pCVk93Mm15OWlfYjc0bl9yOWprc0tjdVN0S1g1QTFLd2dXeVdHbkx6SWpMT05QQXE4dFNnMVA0Q3NfTWhwTm95YUVLWDgydS1YWnp0a0RMVG9PbVVmOEtIakNhUjlYY1AxclFYMFNn?oc=5",
+     "published": "2026-12-31T03:12:51+00:00",
      "summary": "",
      "publisher": "digitimes",
      "via": "google-news"
     },
     {
-     "title": "Samsung, SK Hynix favor NAND upgrades over expansion in 2027",
-     "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQS2t0MU9jWHJjUWM4NERKUk5wMmtkQmZKS1VJTVNkVjVsRzRpU3Qybk43Z29SbUhDcnh5ZGtaX0RoMUlzMDFld05GV1gtU1p0anVnTVFlNGRRRkR3MGQwTEF2S1pvRzNnYWxNM2wtSVB1TW9jWmNZZkpXY0l1bzgtdHpiaFZKSGZPOXdLQVhYTzM?oc=5",
-     "published": "2026-12-30T03:26:09+00:00",
+     "title": "Google could match Nvidia's AI chip output in 2027",
+     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNQjljemh1S0c4UThrTGxsYWo4RWZmcWl6amtTUV9SQWNPQ2F0SjZldE43VkVGdWlEUVB3SVVDUnVqUlQ5WUpTVnpMbHFPb05BNFpYS2FvOXp5TV9yM1lZaGNSUTB4RDdla0hVYTdvcjRWRGQtTDdUeFhaYWZhQzFjZ0FoQjB2MTBTai1yUTc2NzM2dw?oc=5",
+     "published": "2026-12-30T08:06:08+00:00",
      "summary": "",
      "publisher": "digitimes",
      "via": "google-news"
@@ -4786,9 +4803,9 @@
      "via": "google-news"
     },
     {
-     "title": "2026 review: Custom AI chips could outship Nvidia GPUs in 2027, but outearning them is harder",
-     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQcmtadEhzckRxdDQ5VFJ3dVhUMG84V2V1c3lLS29xUHpoRzhGVlFCYmhxendPMzl4bU5oTGwxSGtHX1FZM3kxdEdRVnZmZ04xck1yOWtUUjU1ODJQMnBIdGtncENjNndIUUQ5dWFlVXZQYjZXVHFGT0Q0MkNsVGF5ZHhRTzYxdVA1?oc=5",
-     "published": "2026-12-30T00:57:10+00:00",
+     "title": "Samsung, SK Hynix favor NAND upgrades over expansion in 2027",
+     "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQS2t0MU9jWHJjUWM4NERKUk5wMmtkQmZKS1VJTVNkVjVsRzRpU3Qybk43Z29SbUhDcnh5ZGtaX0RoMUlzMDFld05GV1gtU1p0anVnTVFlNGRRRkR3MGQwTEF2S1pvRzNnYWxNM2wtSVB1TW9jWmNZZkpXY0l1bzgtdHpiaFZKSGZPOXdLQVhYTzM?oc=5",
+     "published": "2026-12-30T03:26:09+00:00",
      "summary": "",
      "publisher": "digitimes",
      "via": "google-news"
@@ -4805,14 +4822,6 @@
      "title": "South Korea to deploy homegrown security AI early as cyberattacks spread",
      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPTnE0RUlINmxMZWJTUmRybzFocFpoVmRvM01wMkg4ajh0OF9wWnhDQ18zMVpjQU1mODVxa1FRTm04T01XVlBXdzY0VlBxNkpoRzJHOHkycXpXVExkRzlJVWpEVmVoRkZkWW5MVWlIZGI2LUNFQjF4TDdWODZ0by1IT29wbXhCeHAzN0x3a0ExaWltX25Ncmp6X3JqanJpdlk5OTFucmF0NWp4WG5KWmc?oc=5",
      "published": "2026-12-30T23:47:58+00:00",
-     "summary": "",
-     "publisher": "digitimes",
-     "via": "google-news"
-    },
-    {
-     "title": "TrendAI puts preemptive defense at center of 2027 plan as AI speeds up cyberattacks",
-     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPUTl4c2xnS19lTXROUEhXd1JLeG5JZ2twbFB5WldpYXBDSDNjajFxUlpSS3dVY0hTYWpscUZwb0Q3VzBGM0JJZW5DeUFyT0M4WlR5VFI5OTBWOXpic0hDWVlERnlXTmRvd3E3RDdVQ0tJOV9sQTctUWNUcWJES003Um0zVWRFMzB5a1ZqcGtDaU5IOUJwN2I2QkRPZnlvX00?oc=5",
-     "published": "2026-12-30T00:20:06+00:00",
      "summary": "",
      "publisher": "digitimes",
      "via": "google-news"
@@ -4850,9 +4859,17 @@
      "via": "google-news"
     },
     {
-     "title": "CXMT backs plasma light-source developer as Huawei explores DUV multipatterning",
-     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPWXczb3hlR2pZRjFla0hVS1pJeEZCQ1B0NDAtT2hDczUweWphWDRBMVZPT2pCVk93Mm15OWlfYjc0bl9yOWprc0tjdVN0S1g1QTFLd2dXeVdHbkx6SWpMT05QQXE4dFNnMVA0Q3NfTWhwTm95YUVLWDgydS1YWnp0a0RMVG9PbVVmOEtIakNhUjlYY1AxclFYMFNn?oc=5",
-     "published": "2026-12-31T03:12:51+00:00",
+     "title": "Taiwan taps 137 supply chain firms to help 70 startups land global orders at CES 2027",
+     "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOc3l0RWFFSFFPdnY2V01qdDFsa0lMVFN5dWxYdmdxOGlpNzZaN0tJYmZrV1ZqOXpwYjRVaF9uSWpTeGRQSFk1QnBQZGlKR3RVWHFQcW5XM0VZRUhCU1lRS2ZSTFlySGdhVWU2enJhbXdZb1ZkOXo4WGo4UDkxNm1reXpBTFU1UVRhazJj?oc=5",
+     "published": "2026-12-30T08:15:00+00:00",
+     "summary": "",
+     "publisher": "digitimes",
+     "via": "google-news"
+    },
+    {
+     "title": "BIS rules slow server demand; Apaq sees orders pushed back to at least first quarter of 2027",
+     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQV2wyd2FrOGZRTjVzc3JVY1JNMTc4OFFjM3RJQTVWeTlLSVZtZ3E3Wk1lMUJrZkJ6UEJGUno3MGktbWF6TUw1WlJFZEE1dHZWTHB2REMxVk5VU0JhUnpjS05tY0xTRC1vT2NVQXBRdEg5RUY4U2RJaDZvQkZza09hNHNJdW9hcXh0RVhYV0ZDSWlPS3FOU3RBVmhxVUY?oc=5",
+     "published": "2026-12-31T02:41:11+00:00",
      "summary": "",
      "publisher": "digitimes",
      "via": "google-news"
@@ -4902,7 +4919,7 @@
    "note": "google news ok (7 results)",
    "fallback": "search",
    "tier": "primary",
-   "seconds": 40.6,
+   "seconds": 40.8,
    "items": [
     {
      "title": "Fortune favours the bold photographers",
@@ -4918,14 +4935,6 @@
      "published": "2026-12-31T22:49:45+00:00",
      "summary": "",
      "publisher": "Defence News",
-     "via": "google-news"
-    },
-    {
-     "title": "Initial training resources",
-     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxORHhob2NrMHR6R1VwUjRZNnN4YlZ2OGpUVTJMeVV2Um84QzUzdklsazlXYjV4cVVpNEwzWTBlaGliZW1RaUNZMkNDdnpQdGM0UWpkVjNFVUo0TmM1QVNDejBHU3k1UFNCanBWX1lxYXFTNFU5VWlDVU5xNk0zUk9DbE1xbDBFSENnblQ0VzQ2ODNkT0RBLWlZVnJMR1Zjb2VPYUdCUnBiY3R2NXctR3JhdDZJdw?oc=5",
-     "published": "2026-12-30T00:18:37+00:00",
-     "summary": "",
-     "publisher": "defence.gov.au",
      "via": "google-news"
     },
     {
@@ -4951,6 +4960,14 @@
      "summary": "",
      "publisher": "news.defence.gov.au",
      "via": "google-news"
+    },
+    {
+     "title": "Air Force News: From the archives",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE90SG9nMUxSSXpPSDJoTVhVZl9aXzJyU21IdGNucjhrTVY0aDVraXhKUExoaVhPbFE5MVBMWTBHdWdTRHVkck1aYjVNRS0wajVncjF0dElFMFU2YVdsaUwzN1RWTk5qc1k4UUJlZQ?oc=5",
+     "published": "2026-12-31T23:58:53+00:00",
+     "summary": "",
+     "publisher": "news.defence.gov.au",
+     "via": "google-news"
     }
    ]
   },
@@ -4966,14 +4983,14 @@
    "note": "google news ok (1 results)",
    "fallback": "",
    "tier": "news",
-   "seconds": 0.6,
+   "seconds": 0.9,
    "items": [
     {
      "title": "Top 5 of 2026: Defence Connect’s best geopolitics and policy stories",
      "url": "https://news.google.com/rss/articles/CBMiigRBVV95cUxPT2k1ZnBSUDBkaURjRzgwS3hWRFhvNHVTOHMtS0EzSnNNLWYxLWJsQjlfNHFGRWZKaUh5WWFzZ0Z6ZGNBVzlVWkpzX0lxWk13Ri00WFk5aEYwMFZvak5uRy15ZnU1cHF1b2ZkcUpPaVJ4ZGJEMWRVS19POE40Z0pOa1FPSkNmMG5aTUhnOU82NjBMMjlUR293WWVXUUR3ejkzSEpWVjFuQW9ObmRVZFY2N0ZtUkhWbjBvTms5M3FsRGxyal9oeWFUN3BicnI1Z0ZEX1VzaGZUUm04WVVzcXQ2QmZ3c2dCXzlseEtCWFl4WWZOOWtTWE85bVlDMm42NjhXZVpFMFhZRUVScWVOd3NkbXJ6eE0xUGRmdjZFb1poRVBNMGFxN1ZFQlV3MmpnV2NBdHNiVHI5V0hNVlYtQlBydWdyWlNLb1hLQjRmUFljRWF1LUJBSjdTUUlDVFFqZFhzZVcxTDNzZTFoUzQ5d0MxSHVmcDd6ZE9rSFBaMVVOUThUS3pmeGdvNjFDZWd1R2ZrOWRBdjRybFlzbWVydWNRVDFJZ0MwYWV0dXR5WVpwNlR5OEJEaDY2V1YxLVdBbUlNTm1lbm1TaXN2WV9VWFNGYjN3bTBKOWNJa0UwQWRuRExBVnVtQ2h3OC1vb1NhREd0XzBoOUVOQnhOU2hseXk4REp2RDJQS3RMMUE?oc=5",
      "published": "2026-12-30T20:01:37+00:00",
      "summary": "",
-     "publisher": "Defence Connect",
+     "publisher": "www.defenceconnect.com.au",
      "via": "google-news"
     }
    ]
@@ -4987,80 +5004,14 @@
    "access": "free",
    "home": "",
    "status": "ok",
-   "note": "page ok (16 links, 16 new)",
+   "note": "page ok (17 links, 1 new)",
    "fallback": "",
    "tier": "news",
-   "seconds": 0.1,
+   "seconds": 1.2,
    "items": [
     {
-     "title": "Sovereign helium supply critical for Australia’s defence and industry",
-     "url": "https://www.australiandefence.com.au/news/news/sovereign-helium-supply-critical-for-australia-s-defence-and-industry",
-     "published": null,
-     "summary": ""
-    },
-    {
-     "title": "Boeing’s Australian MQ-28 production facility set to open in 2027",
-     "url": "https://www.australiandefence.com.au/news/news/boeing-s-australian-mq-28-production-facility-set-to-open-in-2027",
-     "published": null,
-     "summary": ""
-    },
-    {
-     "title": "Government awards Defence Industry Development Grants to 35 businesses",
-     "url": "https://www.australiandefence.com.au/news/news/government-awards-defence-industry-development-grants-to-35-businesses",
-     "published": null,
-     "summary": ""
-    },
-    {
-     "title": "A year of Land 8116 Huntsman highlights",
-     "url": "https://www.australiandefence.com.au/news/news/a-year-of-land-8116-huntsman-highlights",
-     "published": null,
-     "summary": ""
-    },
-    {
-     "title": "Austal awarded contract to commence strategic planning for Mogami on-shoring",
-     "url": "https://www.australiandefence.com.au/news/news/austal-awarded-contract-to-commence-strategic-planning-for-mogami-on-shoring",
-     "published": null,
-     "summary": ""
-    },
-    {
-     "title": "Record growth in Defence exports catalogue drives call for 2027 submissions",
-     "url": "https://www.australiandefence.com.au/news/news/record-growth-in-defence-exports-catalogue-drives-call-for-2027-submissions",
-     "published": null,
-     "summary": ""
-    },
-    {
-     "title": "Lockheed Martin demonstrates HIMARS launch of PrSM Increment 4",
-     "url": "https://www.australiandefence.com.au/news/news/lockheed-martin-demonstrates-himars-launch-of-prsm-increment-4",
-     "published": null,
-     "summary": ""
-    },
-    {
-     "title": "New ASA director announced",
-     "url": "https://www.australiandefence.com.au/news/news/new-asa-director-announced",
-     "published": null,
-     "summary": ""
-    },
-    {
-     "title": "Australian Defence Technologies Academy signs agreement with DEWC Services",
-     "url": "https://www.australiandefence.com.au/news/news/australian-defence-technologies-academy-signs-agreement-with-dewc-services",
-     "published": null,
-     "summary": ""
-    },
-    {
-     "title": "THeMIS UGV on show at Army Innovation Day",
-     "url": "https://www.australiandefence.com.au/news/news/themis-ugv-on-show-at-army-innovation-day",
-     "published": null,
-     "summary": ""
-    },
-    {
-     "title": "Production begins on Australia’s new C-130J Super Hercules",
-     "url": "https://www.australiandefence.com.au/news/news/production-begins-on-australia-s-new-c-130j-super-hercules",
-     "published": null,
-     "summary": ""
-    },
-    {
-     "title": "Embraer delivers C-390 Millennium to South Korea",
-     "url": "https://www.australiandefence.com.au/news/news/embraer-delivers-c-390-millennium-to-south-korea",
+     "title": "Read more Merry Christmas and a Happy New Year!",
+     "url": "https://www.australiandefence.com.au/news/news/merry-christmas-and-a-happy-new-year1",
      "published": null,
      "summary": ""
     }
@@ -5093,7 +5044,7 @@
    "note": "feed ok (100 entries)",
    "fallback": "",
    "tier": "research",
-   "seconds": 0.1,
+   "seconds": 0.5,
    "items": [
     {
      "title": "Most Read War on the Rocks Articles of 2026",
@@ -5112,10 +5063,10 @@
    "access": "free",
    "home": "",
    "status": "ok",
-   "note": "google news ok (22 results)",
+   "note": "google news ok (23 results)",
    "fallback": "",
    "tier": "research",
-   "seconds": 0.3,
+   "seconds": 0.2,
    "items": [
     {
      "title": "Beyond Parallel",
@@ -5123,6 +5074,22 @@
      "published": "2026-12-31T10:03:19+00:00",
      "summary": "",
      "publisher": "Beyond Parallel",
+     "via": "google-news"
+    },
+    {
+     "title": "ppRadicalGroups_inspanish.pdf - CSIS",
+     "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOMlhiRlNrT0Vpd2NlcnBWQTdUdHFwNlRiQ1JfS1JadnF0UE1jZFQzbTdIUkFEZDJWcGZrLWphUTNBS3o0Vjk4aTZYNlpDX3V1MVo4aVJGUEpHMUdtWHh5NEQ0dGVNSGdpNlVCRjhwVk1xOEU5MHlPRW9RM0xmcHhrQXJWNzFNRUwxZUFmX1kwRnZxRGJsYUs5V3FnZnlqaFFFQlZaX01WQnFnSTdYYy1JNGs3d3phckZEYkNMbkhZZTFYdktMNFNOQXZRcEhCdDV5aW5nbklqUW42eXBxaHhDUXo1RHpia2tIZkl5UUJKaw?oc=5",
+     "published": "2026-12-31T00:37:35+00:00",
+     "summary": "",
+     "publisher": "CSIS | Center for Strategic and International Studies",
+     "via": "google-news"
+    },
+    {
+     "title": "ppRadicalGroups_inspanish.pdf - CSIS",
+     "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNbzBFLXo0QlozQWM3MHczUzBXS3RiM3BmTk5IaXRyaG51ZTdUb1JVTmUyWklrNHdOZE5jT2lFWGZMQTg4YlhJZEF2NkRxRXhqUDdwb2NLSFZYYjRnWHFNQ3pNX2JfRDhoaktBeUZKTW9aMW95OHFYVTEydWR4aUNRZVYzZUNISUVMeXlVYzRCVi1ON2JaQ0hLNGgxaG5JeEY3S0pLOXQ0Y3l4SlU0V2pKeVJ0b2t2U3NKWVhsM2owZ2szeTFadVpCVlRfZ1hEWUN2VUt0RGdZY2psVXFWWUtMQkYtSXU2WmRJdEpsTTI4N1hudw?oc=5",
+     "published": "2026-12-31T10:38:50+00:00",
+     "summary": "",
+     "publisher": "CSIS | Center for Strategic and International Studies",
      "via": "google-news"
     },
     {
@@ -5151,14 +5118,6 @@
     },
     {
      "title": "ppRadicalGroups_inspanish.pdf - CSIS",
-     "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNaHBEY0JFTWZnRWhrZzBNa0NNOFVLSF9iM1I0dF9IRUVEdHR2NzVpQ0JZcnlsdE82bFJFVGxsZW5RYTE2ZGdRYk54NUQxQVppQVhnVEpaaW1ocjV4TlRCeDF6N1F0eExMZUFlNjdwYVl4eVg4REJNT3VOcjUzVGpfWVc4WTk2QnFVaktaaWdrRU9nNWZLdW96VkpTUzJlcjdUdF81NUNlVG5velV1NlZFclV1QWd1aU1BYktyOWJwQlB0TWdNRE1PNU5EZkRaWGhPbklucEFra1I5dkJwcEswbmZMX0Y4WHZMcmd6YjItRldiZw?oc=5",
-     "published": "2026-12-31T15:06:54+00:00",
-     "summary": "",
-     "publisher": "CSIS | Center for Strategic and International Studies",
-     "via": "google-news"
-    },
-    {
-     "title": "ppRadicalGroups_inspanish.pdf - CSIS",
      "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQdzU3NDNfd1FrZ3NuZmhacUxLRng3UWZqTFZuRUdDNnlSWlJhVG9iYjZJaWZkek5oMkxZR0llUVV6VWxyclMxR3FyLU1EbHB1UmgyWTFhX1BjTHRNSWlOcnZYc05FUW81d19RWmw1RTJ1YXo4V1Z3R1FjMTh0eHk2U2t3NmVnaXljTHBTSkszSW1SMDZpUDRoak1oSEpKWkUzZDl1bEFBTjZDM3JBWnpBbm5fRHhRZDd2TUdPUFlrWmNsbHpLQWdHZjF1YjRxcjlqY3V1aVhsZWNuQmpCZWdyV1hNaUFBbUZMYkxyQktuVQ?oc=5",
      "published": "2026-12-31T10:44:37+00:00",
      "summary": "",
@@ -5174,25 +5133,9 @@
      "via": "google-news"
     },
     {
-     "title": "ppRadicalGroups_inspanish.pdf - CSIS",
-     "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQOXBDY3M2TE1SRnpnTWwwRTVISUNkcVY1eDVhaTh1RHBXMjFjU1F5b3k1TklTU0NmeGNwWUgzVXZMcGxfc3BjR211cTU0bFZmNWp3R1p0Nl9RWkozeEZjWVozdlFzM2pXWUY5VnI0R19YRFI4aGUxLTNTYWhlTjFHUXFhZDBDWUQtMzNlUUN4cUpTV292T05QX2ltNWV2S3Mxd2V2X2w1bUZRTnRFY1NneGRnZy1IRzYteDhXTW15UGJHNXIybGZnWTM5S2ZiTmRKXzJiblV0Y3FOa29TVGJuREJOS0pkREdtNDQwa1Z2Z05OZw?oc=5",
-     "published": "2026-12-31T10:44:38+00:00",
-     "summary": "",
-     "publisher": "CSIS | Center for Strategic and International Studies",
-     "via": "google-news"
-    },
-    {
      "title": "- CSIS | Center for Strategic and International Studies",
      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQT3BHWGxXY0NjSjk4UkQ1WnRWLUVRYktGSjJFaDl0d0hUbG1rbkZ3YnhCQ3kxS01BMTZnNTNMT0loOWpBZlhrdmRzbXdiUVRGRDFGNDdFcWlkRWNEdmxSNEZzM2wyWVZ0RFZfajJGQ1c1VnBUakpmTVhvaTV4eFBDS25xZ05PTUhnZUFKc0NHUGgyeDg?oc=5",
      "published": "2026-12-31T05:43:27+00:00",
-     "summary": "",
-     "publisher": "CSIS | Center for Strategic and International Studies",
-     "via": "google-news"
-    },
-    {
-     "title": "ppRadicalGroups_inspanish.pdf - CSIS",
-     "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOSXlKay1qZ29xVW5TejFkTkV5aGZJUHdVZzJHZWN1QXBERU94Q19fRmhFNTJZSWYwQnZ2M2VLRUQtU1pzRTd4Z3JybVBQZ3FDSXV5MjNJbjBmb19NZ204cGdYQzkxNjRyM0ZGaHB6cUluSWFIS284T0MtcmFFb0RrLTlKSnQ5U2VYMDNUbmZGQnBuR1ZXMkpQX3d2dzVUUlhUV2RhUzFOb0VxQ2J2b1dNSTBFSmhKdmpzN0NkTnFISW1WZlAyUmRNT2pHQURpV3NpRXRiOUFGUU1mRzFiVEN5ZzdWMjEyTXM1eDZiWjl5dw?oc=5",
-     "published": "2026-12-31T15:05:14+00:00",
      "summary": "",
      "publisher": "CSIS | Center for Strategic and International Studies",
      "via": "google-news"
@@ -5207,8 +5150,16 @@
     },
     {
      "title": "ppRadicalGroups_inspanish.pdf - CSIS",
-     "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxORUNZeS1zSFQzVno5WDdHdGRXcEtWMlhfcWFyT0tvdWhmYVg1b0MzMG1jY1gxUDBVV3VSbTNSMWFUS05SeGk0ZWxCVy1BNDF4WXRvaWh1LWg1emZHVTBNZ0tFRzJZTnJPd0dZUE5vOHoxVE5xYXJqVG1DTG5USERuOW9YaTE5WkJqZmRQTGUtbDlvajRzWm50clRzRF9vcENLU1VUYU9id3hTQkttRU11RjBaanNmdjJZQkpia3ZyQktKdV9LekRyRHZtRDdWaTUxZDA1WU4xZm9IUl9oUHFncHFvb3JvQWdaaHVDMDBSVQ?oc=5",
-     "published": "2026-12-31T10:53:29+00:00",
+     "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQTWNFRFNqU1FMcE41T21iSHlUTTBidnI3ZnpjZkZsWjVwYVVaanF3WFVHOUdHZldabHR2UE4wTUp0RklwNDM4Y3lrbFhQT3VQclpUQy1sYUJjNFpSWGswcGRwdkVWM2FoNGNYWnh4Um9sZ0ZfaElfcFNjTjIzTjhpOEpFcFFlX2FJaGdTSVktcFc2UW9sS3dFcDZ0TXFSRHlvSDdrM3Y1S09zckxIa21IOU50eWM1Tm9zZi01djBoQVk4bE9WMm9jT2dHaWFhLUljdW5LZmRFTGNNSUdia2FVNXhsRGNNMU5pR1ZDc19R?oc=5",
+     "published": "2026-12-30T22:39:25+00:00",
+     "summary": "",
+     "publisher": "CSIS | Center for Strategic and International Studies",
+     "via": "google-news"
+    },
+    {
+     "title": "ppRadicalGroups_inspanish.pdf - CSIS",
+     "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOLWxhMzB1Y2htZGdJQ0hYNDFRRkx0aDlTdXd1aW1aSzNoekc1UE1rMkMtNFBzZDAxZVNhZ1o0TXVRWHBtOW50eVhMTlBXWFREMEo0bHdCNEU1Rm15MU1vWlV0YkhNSkxBTF9DSno5YzJoSHVUbXpzaUViQ0VVR2NWZXpxajlFYlVrM1BPNEVpUWk5QmpfZVFYY1V1enZlUkRxVjh2dWJpSkdiUzNPZUlsN3hQaURiN1JtSldIa3JKVXlPLXVFMkdONkY2YVk1a1ZzckpaX3lINi1IWDN2NzRJOWNxb0wyLXhydDhuZlRpRVJMZw?oc=5",
+     "published": "2026-12-31T00:37:13+00:00",
      "summary": "",
      "publisher": "CSIS | Center for Strategic and International Studies",
      "via": "google-news"
@@ -5225,15 +5176,23 @@
    "access": "free",
    "home": "",
    "status": "ok",
-   "note": "google news ok (1 results)",
+   "note": "google news ok (2 results)",
    "fallback": "",
    "tier": "primary",
-   "seconds": 40.7,
+   "seconds": 40.9,
    "items": [
     {
      "title": "EPR 177 - Hollow structural sections from China, Korea, Malaysia, Taiwan, Thailand",
      "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPek5Pc1RaeEVBRDB1U2Q4bW1tb3dyZFAzQkF5TkpMaHFIc1ZQTHQyVzJqMGJpSFBZZkNUa1RvVFQ0ZW9sWFBpVGpWRUNlZ2VlM3hzR25acDlGWHhFV2NmaFd4OUd1alRZaDVPVm92ZzZXOUFVcDNxUTlSYWlEQU1WWS1HNWlMZjlua0UwT05zZmRuMXFmNFEyMG9mYUlyajlESHIyRWJ1LVZzWWFJWjVEM25qT3kyVFM0LVpQTlVERzhyYTlhQlRFdFpOSWZVeFRMTnBGNTFycDdBOG1zSDZkXzNlX093RTZz?oc=5",
      "published": "2026-12-30T07:37:10+00:00",
+     "summary": "",
+     "publisher": "Department of Industry Science and Resources",
+     "via": "google-news"
+    },
+    {
+     "title": "- Department of Industry Science and Resources",
+     "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE4yaldlby1xb25PS2dKYlVyOVF6RFZfTl9uX2FuUnVfOFpraTRrelNCcWQ2MHRkWkNPSERRT0pHYkVOaktWb2FjNHJSSWM4TXc?oc=5",
+     "published": "2026-12-31T22:44:30+00:00",
      "summary": "",
      "publisher": "Department of Industry Science and Resources",
      "via": "google-news"
@@ -5252,7 +5211,20 @@
    "fallback": "",
    "tier": "news",
    "seconds": 0.1,
-   "items": []
+   "items": [
+    {
+     "title": "US to install 15% tariff on refined copper starting Jan. 1",
+     "url": "https://www.supplychaindive.com/news/us-to-install-15-tariff-on-refined-copper-starting-jan-1/886822/",
+     "published": "2027-01-01T00:43:00+00:00",
+     "summary": "The levy, which will increase to 30% in 2028, is the latest step the White House is taking to address overreliance on imports of the metal, per a proclamation signed Wednesday."
+    },
+    {
+     "title": "Trump hikes tariffs on cars, auto parts from Canada",
+     "url": "https://www.supplychaindive.com/news/trump-hikes-tariffs-on-cars-auto-parts-from-canada/886823/",
+     "published": "2026-12-31T23:24:49+00:00",
+     "summary": "The president said he would increase levies to 35% on passenger vehicles and auto parts from the U.S.’ northern neighbor in a proclamation signed Thursday."
+    }
+   ]
   },
   {
    "name": "Manufacturing Dive",
@@ -5336,7 +5308,7 @@
    "access": "free",
    "home": "",
    "status": "ok",
-   "note": "google news ok (3 results)",
+   "note": "google news ok (2 results)",
    "fallback": "",
    "tier": "expert",
    "seconds": 6.3,
@@ -5356,14 +5328,6 @@
      "summary": "",
      "publisher": "EnergyNow",
      "via": "google-news"
-    },
-    {
-     "title": "🇺🇸 Doomberg shared a rather comforting analogy for what life under superintelligence might look like. Dogs have been living alongside a vastly superior intelligence for thousands of years. Free food, daily walks, unlimit…",
-     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE50ZkhMRGgyZU1tRkpVVkNXTVhZdUlSSG5XZUh6amVDeHhuSThzbkhVYWFCTzFXRkxaU3M0R09IakJuSWxpWUVBVV91VzRnMDg1RTZzbE5DZ09fZUFMNUlfUjM4dlpJeUtFTkdkbQ?oc=5",
-     "published": "2026-12-29T23:56:39+00:00",
-     "summary": "",
-     "publisher": "X",
-     "via": "google-news"
     }
    ]
   },
@@ -5379,7 +5343,7 @@
    "note": "google news ok (0 results)",
    "fallback": "",
    "tier": "expert",
-   "seconds": 6.3,
+   "seconds": 6.4,
    "items": []
   },
   {
@@ -5396,8 +5360,26 @@
    "note": "feed ok (50 entries)",
    "fallback": "",
    "tier": "news",
-   "seconds": 0.3,
+   "seconds": 0.6,
    "items": [
+    {
+     "title": "Xiaomi Auto delivers over 430,000 cars in 2026, implying over 42,000 in December",
+     "url": "https://cnevpost.com/2027/01/01/xiaomi-auto-deliveries-dec-2026/?ref=rss",
+     "published": "2027-01-01T01:35:31+00:00",
+     "summary": "Based on the lower limit of 430,000 vehicles, Xiaomi Auto achieved about 78% of its 2026 annual delivery target of 550,000 vehicles. Read the full article on CnEVPost ."
+    },
+    {
+     "title": "BYD Electronic says executive director held in criminal custody, matter unrelated to operations",
+     "url": "https://cnevpost.com/2027/01/01/byd-electronic-executive-director-held-in-criminal-custody/?ref=rss",
+     "published": "2027-01-01T01:02:54+00:00",
+     "summary": "BYD Electronic said the matter is unrelated to the group's operations or finances, and is not expected to have a material adverse impact. Read the full article on CnEVPost ."
+    },
+    {
+     "title": "Nio Onvo drops 60-kWh option for L60 SUV, making 85-kWh battery standard across lineup",
+     "url": "https://cnevpost.com/2027/01/01/nio-onvo-drops-60-kwh-option-l60-85-kwh-standard/?ref=rss",
+     "published": "2027-01-01T00:18:45+00:00",
+     "summary": "Onvo L60 dropped the 60-kWh battery option, raising its starting price for whole-vehicle purchase by 15.04% to 221,800 yuan ($33,110). Read the full article on CnEVPost ."
+    },
     {
      "title": "Xpeng flying car unit Aridge reportedly to cut about 60% of staff after missing mass production goal",
      "url": "https://cnevpost.com/2026/12/31/xpeng-aridge-cut-staff-missing-production-goal-report/?ref=rss",
@@ -5451,24 +5433,6 @@
      "url": "https://cnevpost.com/2026/12/31/li-auto-chip-business-gets-follow-on-investment/?ref=rss",
      "published": "2026-12-31T00:15:45+00:00",
      "summary": "The latest deal implies a valuation of 16.8 billion yuan ($2.5 billion) for Li Auto's chip business. Read the full article on CnEVPost ."
-    },
-    {
-     "title": "Tesla Giga Shanghai rolls off 1 millionth vehicle of 2026, hitting annual milestone for first time",
-     "url": "https://cnevpost.com/2026/12/30/tesla-giga-shanghai-rolls-off-1-millionth-vehicle-2026/?ref=rss",
-     "published": "2026-12-30T11:05:53+00:00",
-     "summary": "Tesla's Shanghai factory rolled off its 1 millionth vehicle of the year in just 364 days, compared with 32 months for its first 1 million units. Read the full article on CnEVPost ."
-    },
-    {
-     "title": "China's MIIT inspects supplier payment practices at BYD, Seres, SAIC, Sunwoda, and CALB",
-     "url": "https://cnevpost.com/2026/12/30/china-miit-inspects-supplier-payment-byd-seres-saic-sunwoda-calb/?ref=rss",
-     "published": "2026-12-30T10:27:11+00:00",
-     "summary": "Chinese regulators have urged automakers and battery giants to pay their suppliers on time. Read the full article on CnEVPost ."
-    },
-    {
-     "title": "China NEV retail sales fall 6% year-on-year in December 1-27, penetration at 69.5%",
-     "url": "https://cnevpost.com/2026/12/30/china-nev-retail-dec-1-27-2026/?ref=rss",
-     "published": "2026-12-30T09:41:08+00:00",
-     "summary": "China's overall passenger vehicle retail sales dropped 17% year-on-year during December 1-27. Read the full article on CnEVPost ."
     }
    ]
   },
@@ -5496,7 +5460,7 @@
    "access": "free",
    "home": "",
    "status": "ok",
-   "note": "google news ok (3 results)",
+   "note": "google news ok (4 results)",
    "fallback": "",
    "tier": "news",
    "seconds": 0.3,
@@ -5515,6 +5479,14 @@
      "published": "2026-12-30T21:00:00+00:00",
      "summary": "",
      "publisher": "CarExpert",
+     "via": "google-news"
+    },
+    {
+     "title": "Australia’s Emissions Rules Just Got a Lot Tougher for Cars, SUVs and Utes",
+     "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQLXFZSUk1V0E5aDBtaFFQVlg2RGRRNVQ5ZEhJQ0dBSWlHLWtvWWFaQWtPSC1RQVdta0o4cElRaV9pZDNlV2xnLWNMZi0zc1haeTdTMU9tSUdWYUlJc3FKaVJBWDV2X3dVSHpObjlObkNLOHVBTTM3Z0pjWm4yT05CQlBoRQ?oc=5",
+     "published": "2027-01-01T00:21:20+00:00",
+     "summary": "",
+     "publisher": "CarSauce",
      "via": "google-news"
     },
     {
@@ -5540,7 +5512,7 @@
    "note": "feed ok (10 entries), nothing in the last 48h",
    "fallback": "",
    "tier": "primary",
-   "seconds": 1.7,
+   "seconds": 2.0,
    "items": []
   },
   {
@@ -5555,7 +5527,7 @@
    "note": "google news ok (0 results)",
    "fallback": "",
    "tier": "primary",
-   "seconds": 1.8,
+   "seconds": 1.4,
    "items": []
   },
   {
@@ -5571,7 +5543,7 @@
    "note": "asx ok (306 announcements, 56 kept, 40 shown)",
    "fallback": "search",
    "tier": "primary",
-   "seconds": 3.7,
+   "seconds": 3.2,
    "items": [
     {
      "title": "TML: Completion of Acquisition",
@@ -5944,10 +5916,10 @@
    "access": "free",
    "home": "",
    "status": "ok",
-   "note": "clinicaltrials.gov ok (18 studies)",
+   "note": "clinicaltrials.gov ok (5 studies)",
    "fallback": "",
    "tier": "primary",
-   "seconds": 0.1,
+   "seconds": 0.2,
    "items": [
     {
      "title": "NS Pharma, Inc.: Study to Assess the Safety and Efficacy of Viltolarsen in Ambulant Boys With DMD (RACER53-X) (results posted)",
@@ -5960,30 +5932,6 @@
      "url": "https://clinicaltrials.gov/study/NCT06694389",
      "published": null,
      "summary": "COVID-19, Influenza"
-    },
-    {
-     "title": "Renibus Therapeutics, Inc.: Effect of RBT-1 on Reducing the Risk of Post-Operative Complications in Subjects Undergoing Cardiac Surgery (results posted)",
-     "url": "https://clinicaltrials.gov/study/NCT06021457",
-     "published": null,
-     "summary": "Post-Operative Complications in Cardiac Surgery"
-    },
-    {
-     "title": "Boehringer Ingelheim: A Study to Test Whether Survodutide (BI 456906) Helps People Living With Overweight or Obesity Who do Not Have Diabetes to Lose Weight (results posted)",
-     "url": "https://clinicaltrials.gov/study/NCT06066515",
-     "published": null,
-     "summary": "Obesity"
-    },
-    {
-     "title": "Karyopharm Therapeutics Inc: Maintenance With Selinexor/Placebo After Combination Chemotherapy in Participants With Endometrial Cancer [SIENDO] (results posted)",
-     "url": "https://clinicaltrials.gov/study/NCT03555422",
-     "published": null,
-     "summary": "Endometrial Cancer"
-    },
-    {
-     "title": "LG Chem: Tigulixostat, Phase 3 Study, Placebo Controlled in Gout Patients (results posted)",
-     "url": "https://clinicaltrials.gov/study/NCT05586958",
-     "published": null,
-     "summary": "Gout, Hyperuricemia, Gout Flare"
     },
     {
      "title": "Genmab: Study to Assess the Efficacy and Safety of Rina-S Plus Pembrolizumab Versus Chemotherapy Plus Pembrolizumab for First-line (1L) Treatment of Participants With Primary Advanced or Recurrent Proficient Mismatch Repair (pMMR) Endometrial Cancer (EC) (new phase 3 trial)",
@@ -6002,60 +5950,6 @@
      "url": "https://clinicaltrials.gov/study/NCT08016775",
      "published": null,
      "summary": "Obstructive HCM (oHCM), HCM, HCM - Hypertrophic Cardiomyopathy"
-    },
-    {
-     "title": "Volumina Medical S.A.: Safety and Effectiveness of an Injectable Scaffold in the Mid-face (new phase 3 trial)",
-     "url": "https://clinicaltrials.gov/study/NCT08009326",
-     "published": null,
-     "summary": "Midface Contour Deficiencies"
-    },
-    {
-     "title": "UroGen Pharma Ltd.: A Trial to Investigate Disease-free Survival With Adjuvant Intravesical UGN-103 Compared With Aqueous Gemcitabine in Participants With Recurrent Papillary-only High-risk Non-muscle Invasive Bladder Cancer (new phase 3 trial)",
-     "url": "https://clinicaltrials.gov/study/NCT08015410",
-     "published": null,
-     "summary": "Bladder Cancer, Urothelial Carcinoma Bladder, Urothelial Carcinoma (UC)"
-    },
-    {
-     "title": "Suzhou Suncadia Biopharmaceuticals Co., Ltd.: A Trial of Trastuzumab Rezetecan Plus Bevacizumab Versus Platinum-Based Chemotherapy Plus Bevacizumab in Platinum-Sensitive Recurrent Epithelial Ovarian Cancer (new phase 3 trial)",
-     "url": "https://clinicaltrials.gov/study/NCT08016216",
-     "published": null,
-     "summary": "Platinum-sensitive Recurrent Epithelial Ovarian Cancer"
-    },
-    {
-     "title": "Shandong Suncadia Medicine Co., Ltd.: HRS-2189 Combined With Fulvestrant for Advanced Breast Cancer (new phase 3 trial)",
-     "url": "https://clinicaltrials.gov/study/NCT08012732",
-     "published": null,
-     "summary": "Unresectable Locally Advanced or Metastatic Breast Cancer"
-    },
-    {
-     "title": "Eli Lilly and Company: A Study of LY4052031 Versus Gemcitabine Plus Cisplatin or Carboplatin in Participants With Previously Treated Advanced Urothelial Cancer That Has Spread to Other Parts of the Body (new phase 3 trial)",
-     "url": "https://clinicaltrials.gov/study/NCT08012667",
-     "published": null,
-     "summary": "Urinary Bladder Neoplasms, Ureteral Neoplasms, Carcinoma, Transitional Cell"
-    },
-    {
-     "title": "Biogen: A Study to Learn About the Safety and Effects of Salanersen (BIIB115) in Participants With Spinal Muscular Atrophy (SMA) Who Were Previously Treated With High-Dose Nusinersen (new phase 3 trial)",
-     "url": "https://clinicaltrials.gov/study/NCT08014136",
-     "published": null,
-     "summary": "Spinal Muscular Atrophy"
-    },
-    {
-     "title": "Shanghai Minwei Biotechnology Co., Ltd: Phase Ⅲ Study of MWN109 Tablet in Participants With Overweight or Obesity (new phase 3 trial)",
-     "url": "https://clinicaltrials.gov/study/NCT08016073",
-     "published": null,
-     "summary": "Overweight , Obesity"
-    },
-    {
-     "title": "Guangzhou Realbenefitspot Pharmaceutical Co., Ltd.: Immunogenicity and Safety of Freeze-Dried Rabies Vaccine for Human Use (Vero Cell) and Immune Responses to Simplified Four-Dose Vaccination Schedules (new phase 3 trial)",
-     "url": "https://clinicaltrials.gov/study/NCT08013161",
-     "published": null,
-     "summary": "Rabies"
-    },
-    {
-     "title": "ViiV Healthcare: A Study to Investigate Treatment-related Quality of Life (TRQoL), Efficacy, Safety, and Patient-reported Outcomes (PROs) of Cabotegravir Long-acting (CAB LA) + Rilpivirine Long-acting (RPV LA) Compared With Oral ART in Adult Participants With HIV-1 Who Are Virologically Suppressed (AMPLIFY) (new phase 3 trial)",
-     "url": "https://clinicaltrials.gov/study/NCT08012771",
-     "published": null,
-     "summary": "HIV Infections"
     }
    ]
   },
@@ -6068,10 +5962,10 @@
    "access": "free",
    "home": "",
    "status": "ok",
-   "note": "google news ok (12 results)",
+   "note": "google news ok (11 results)",
    "fallback": "",
    "tier": "primary",
-   "seconds": 0.4,
+   "seconds": 0.3,
    "items": [
     {
      "title": "Gascó Industrial Corp. Issues Voluntary Recall of Five Lots of Ethyl Alcohol 70% Products Due to the Possible Presence of Methanol",
@@ -6090,25 +5984,9 @@
      "via": "google-news"
     },
     {
-     "title": "Outbreak Investigation of Listeria monocytogenes: Soft Cheese (12/26)",
-     "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQX2JubEtmT1k5MGZTaGUxVXhsZV96TWJZMnp2dnlZUjFORGczV2FsMGFZZVlWZjloU0MxUXNDZThGUjlkbnQ2VHRlb0k0MG5MVXlHSnAtYldMd1ZoT2t0VFNOdUwwdEFzY3FxNnFheC1kVENmY2NFVkF2U3ZUWFFDN1EwVFZCYnFSOFkta1hhRWtzbWNPLUhPRTh2LXRraFY2aHFLd19UZHhjX0RoakZ1dDl3UUR4T2taOW5aR1IxZm80QQ?oc=5",
-     "published": "2026-12-30T00:00:00+00:00",
-     "summary": "",
-     "publisher": "U.S. Food and Drug Administration (.gov)",
-     "via": "google-news"
-    },
-    {
      "title": "July - September 2026 | New Safety Information or Potential Signals of",
      "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPSUdkVjlWRzBKa0lLdUFVenhCSnpJYldVRmVkaWl3YzU5eWlEekRMUDVPTWdoRzlMYnZ2M3lSdGtBOEh3Q3lfYk5memV1dkxEMVNaWVNkbGtiY25iTTFpck82NE4wSlByUm05Wm51MDhucFhQZVJ0VGFaOTgtTW9jZV9ieHlkSXhFUHM5Skh0VGxjeElIOWkybHdNc1ZFMlQydk9GWVgwT0h5RDhKQS13UEU5Rmx6RFI0dk5FVU5WM294dmZmY1FXbG5NdlY4dXNKMWgtaHRzbHV1UTN5YzI0WGs3YVhHeTIyVWlsZ2FYQWcyTDVLUTlTWnk3UQ?oc=5",
      "published": "2026-12-31T00:00:00+00:00",
-     "summary": "",
-     "publisher": "U.S. Food and Drug Administration (.gov)",
-     "via": "google-news"
-    },
-    {
-     "title": "CVM GFI #170 Animal Drug User Fees and Fee Waivers and Reductions | Draft Guidance for Industry",
-     "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxOQ2tMeV9mQ0xzazJ3NFoxeEZ4Vy11SmdPMHNYMWFXTzgzYzBwcmpIZDlpSWZ2SEVRdllNVTVrZXRFRTBjRTl4MDVIbzYtdWJnek1ObGlVNUI4M2lVbHh6MFV1V2pMWEdCby1kVXllTFpCNEtlaUVuV3REeUI0ZHlJSmI2Z3NnOVRRblRtc0FQd1ZkbkRJNkZkR2Y4eUFSem55QVgtMTNjRlRucUo0NkdKN0h5dlVVT1VUS0EtYTZfN29fV29iZFVJVE5BNFpOYThIazR2SzNzWjdyWFZNb1V0ajhvY0otdFlucWhZdkJXREMxT3M?oc=5",
-     "published": "2026-12-30T00:00:00+00:00",
      "summary": "",
      "publisher": "U.S. Food and Drug Administration (.gov)",
      "via": "google-news"
@@ -6175,12 +6053,12 @@
    "note": "feed ok (100 entries)",
    "fallback": "",
    "tier": "news",
-   "seconds": 0.4,
+   "seconds": 0.6,
    "items": [
     {
      "title": "Trump revives a Red Scare law that sought to outlaw an American political party",
      "url": "https://www.axios.com/2026/12/31/trump-cuba-communist-control-act-red-scare",
-     "published": "2026-12-31T23:14:38+00:00",
+     "published": "2026-12-31T23:44:32+00:00",
      "summary": "President Trump on Thursday directed the Justice Department to revive enforcement of a largely dormant Red Scare -era law against people and organizations with alleged ties to Cuba's communist government. Why it matters: Trump is using the response to his attacks on Cuba to escalate his campaign against domestic politi…"
     },
     {
